@@ -1,0 +1,1916 @@
+{
+"paper": 15,
+"figures": 74,
+"figure_edits": {
+"30": [
+[
+"utt; stroke-linejoin: miter; fill: #C9A04F;' />\n",
+"<text x='493.66' y='28.28' style='font-size: 8.5",
+"",
+512
+],
+[
+"px' lengthAdjust='spacingAndGlyphs'>4.1%</text>\n",
+"</g>\n<g clip-path='url(#cpMC4wMHw1NzYuMDB8MC4wMH",
+"",
+512
+],
+[
+"stroke-width: 0.75; stroke-linecap: square;' />\n",
+"<text x='76.95' y='157.44' text-anchor='end' sty",
+"",
+512
+]
+],
+"43": [
+[
+"'url(#cpNDMuMzZ8NTU4LjA3fDUuOTh8MjU5LjIy)'>\n<rect x='43.36' y='5.98' width='514.70' height='253.24' style='stroke-width: 1.16; stroke: none; fill: #FFFFFF;' />\n",
+"<polygon points='66.76,247.71 76.68,95.88 86.61,63.45 109.30,54.64 151.83,49.73 194.37,47.77 236.91,46.78 279.45,46.18 321.98,43.92 321.98,55.00 279.45,60.39 23",
+"",
+2048
+],
+[
+"91,122.75 194.37,131.70 151.83,144.14 109.30,185.44 86.61,213.16 76.68,235.92 66.76,247.71 ' style='stroke-width: 1.16; stroke: none; stroke-linecap: butt;' />\n",
+"<polyline points='66.76,247.71 76.68,103.81 86.61,70.66 109.30,61.68 151.83,56.57 194.37,54.56 236.91,53.55 279.45,52.95 321.98,49.22 ' style='stroke-width: 2.1",
+"",
+512
+],
+[
+"'stroke-width: 0.77; stroke: #1E3A5F; fill: #1E3A5F;' />\n<circle cx='66.76' cy='247.71' r='2.09' style='stroke-width: 0.77; stroke: #C9A04F; fill: #C9A04F;' />\n",
+"<circle cx='66.76' cy='247.71' r='2.09' style='stroke-width: 0.77; stroke: #C06A3D; fill: #C06A3D;' />\n<circle cx='76.68' cy='221.47' r='2.09' style='stroke-wid",
+"",
+256
+],
+[
+"stroke-width: 0.77; stroke: #C9A04F; fill: #C9A04F;' />\n<circle cx='321.98' cy='106.60' r='2.09' style='stroke-width: 0.77; stroke: #C9A04F; fill: #C9A04F;' />\n",
+"<circle cx='76.68' cy='103.81' r='2.09' style='stroke-width: 0.77; stroke: #C06A3D; fill: #C06A3D;' />\n<circle cx='86.61' cy='70.66' r='2.09' style='stroke-widt",
+"",
+2048
+],
+[
+"style='stroke-width: 0.64; stroke: #C9A04F;' />\n",
+"<line x1='337.23' y1='49.22' x2='323.05' y2='49.",
+"",
+256
+],
+[
+" 61.3 (57.8 to 64.8)</text>\n<text x='339.05' y='",
+"' style='font-size: 8.54px;fill: #64748B; font-f",
+"250.76",
+128
+],
+[
+"ze: 8.54px;fill: #64748B; font-family: \"Arial\";'",
+"</text>\n<text x='339.03' y='52.27' style='font-s",
+">Chronic-disease programme test (PRB), n&lt;10",
+256
+]
+],
+"46": [
+[
+"46,179.38 146.80,181.92 127.15,195.18 107.50,193.68 87.84,186.00 68.19,185.18 48.54,189.64 ' style='stroke-width: 1.16; stroke: none; stroke-linecap: butt;' />\n",
+"<polyline points='48.54,171.93 68.19,171.36 87.84,170.34 107.50,183.77 127.15,186.32 146.80,167.42 166.46,155.06 186.11,183.93 ' style='stroke-width: 1.92; stro",
+"",
+2048
+],
+[
+".92; stroke: #1E3A5F; stroke-linecap: butt;' />\n",
+"<polyline points='48.54,174.39 68.19,168.89 87.8",
+"",
+512
+],
+[
+"'stroke-width: 0.77; stroke: #1E3A5F; fill: #1E3A5F;' />\n<circle cx='87.84' cy='170.34' r='2.31' style='stroke-width: 0.77; stroke: #1E3A5F; fill: #1E3A5F;' />\n",
+"<circle cx='107.50' cy='183.77' r='2.31' style='stroke-width: 0.77; stroke: #1E3A5F; fill: #1E3A5F;' />\n",
+"",
+256
+],
+[
+"idth: 0.77; stroke: #1E3A5F; fill: #1E3A5F;' />\n",
+"<circle cx='127.15' cy='186.32' r='2.31' style='",
+"",
+256
+],
+[
+"idth: 0.77; stroke: #1E3A5F; fill: #1E3A5F;' />\n",
+"<circle cx='146.80' cy='167.42' r='2.31' style='",
+"",
+256
+],
+[
+"idth: 0.77; stroke: #1E3A5F; fill: #1E3A5F;' />\n",
+"<circle cx='166.46' cy='155.06' r='2.31' style='",
+"",
+256
+],
+[
+"idth: 0.77; stroke: #1E3A5F; fill: #1E3A5F;' />\n",
+"<circle cx='186.11' cy='183.93' r='2.31' style='",
+"",
+256
+],
+[
+"idth: 0.77; stroke: #1E3A5F; fill: #1E3A5F;' />\n",
+"<line x1='196.05' y1='170.72' x2='186.75' y2='18",
+"",
+256
+],
+[
+"just='spacingAndGlyphs'>6.2 (4.4 to 8.7)</text>\n",
+"</g>\n<g clip-path='url(#cpMC4wMHw1NzYuMDB8MC4wMH",
+"",
+1024
+],
+[
+"174.34 419.02,186.03 399.37,182.89 379.72,175.97 360.06,170.76 340.41,169.71 320.76,171.35 ' style='stroke-width: 1.16; stroke: none; stroke-linecap: butt;' />\n",
+"<polyline points='320.76,150.75 340.41,150.68 360.06,156.32 379.72,153.98 399.37,169.04 419.02,177.71 438.67,161.23 ' style='stroke-width: 1.92; stroke: #1E3A5F",
+"",
+2048
+],
+[
+".92; stroke: #1E3A5F; stroke-linecap: butt;' />\n",
+"<polyline points='320.76,151.83 340.41,152.37 36",
+"",
+512
+],
+[
+"stroke-width: 0.77; stroke: #1E3A5F; fill: #1E3A5F;' />\n<circle cx='360.06' cy='156.32' r='2.31' style='stroke-width: 0.77; stroke: #1E3A5F; fill: #1E3A5F;' />\n",
+"<circle cx='379.72' cy='153.98' r='2.31' style='stroke-width: 0.77; stroke: #1E3A5F; fill: #1E3A5F;' />\n",
+"",
+256
+],
+[
+"idth: 0.77; stroke: #1E3A5F; fill: #1E3A5F;' />\n",
+"<circle cx='399.37' cy='169.04' r='2.31' style='",
+"",
+256
+],
+[
+"idth: 0.77; stroke: #1E3A5F; fill: #1E3A5F;' />\n",
+"<circle cx='419.02' cy='177.71' r='2.31' style='",
+"",
+256
+],
+[
+"idth: 0.77; stroke: #1E3A5F; fill: #1E3A5F;' />\n",
+"<circle cx='438.67' cy='161.23' r='2.31' style='",
+"",
+256
+],
+[
+"idth: 0.77; stroke: #1E3A5F; fill: #1E3A5F;' />\n",
+"<line x1='448.61' y1='160.36' x2='439.74' y2='16",
+"",
+256
+],
+[
+"t='spacingAndGlyphs'>15.4 (10.8 to 21.3)</text>\n",
+"</g>\n<g clip-path='url(#cpMC4wMHw1NzYuMDB8MC4wMH",
+"",
+1024
+]
+],
+"65": [
+[
+"ect x='370.13' y='33.75' width='46.06' height='16.23' style='stroke-width: 0.97; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #C06A3D;' />\n",
+"<rect x='370.13' y='114.93' width='29.76' height='16.23' style='stroke-width: 0.97; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #C06A3D;' ",
+"",
+512
+],
+[
+" stroke: #333333; stroke-linecap: butt;' />\n<polyline points='386.69,45.66 386.69,38.08 ' style='stroke-width: 0.96; stroke: #333333; stroke-linecap: butt;' />\n",
+"<polyline points='443.10,126.83 443.10,119.25 ' style='stroke-width: 0.96; stroke: #333333; stroke-linecap: butt;' />\n<polyline points='443.10,123.04 380.71,123",
+"",
+1024
+],
+[
+"ngAndGlyphs'>18.7 (6.7 to 42.4)</text>\n<text x='",
+"' y='207.27' style='font-size: 8.54px;fill: #1E3",
+"374.13",
+128
+],
+[
+"ze: 8.54px;fill: #1E3A5F; font-family: \"Arial\";'",
+"</text>\n<text x='447.01' y='126.10' style='font-",
+">n&lt;10",
+256
+]
+],
+"66": [
+[
+"e: none; fill: #FFFFFF;' />\n<rect x='394.88' y='",
+"' width='74.10' height='16.23' style='stroke-wid",
+"33.75",
+128
+],
+[
+": miter; fill: #1E3A5F;' />\n<rect x='394.88' y='",
+"' width='69.64' height='16.23' style='stroke-wid",
+"87.87",
+128
+],
+[
+": miter; fill: #C06A3D;' />\n<rect x='394.88' y='",
+"' width='68.42' height='16.23' style='stroke-wid",
+"141.98",
+128
+],
+[
+": miter; fill: #C06A3D;' />\n<rect x='394.88' y='",
+"' width='61.44' height='16.23' style='stroke-wid",
+"169.04",
+128
+],
+[
+": miter; fill: #C06A3D;' />\n<rect x='394.88' y='",
+"' width='68.85' height='16.23' style='stroke-wid",
+"114.92",
+512
+],
+[
+": miter; fill: #C06A3D;' />\n<rect x='394.88' y='",
+"' width='69.78' height='16.23' style='stroke-wid",
+"60.81",
+128
+],
+[
+"in: miter; fill: #C06A3D;' />\n<polyline points='",
+" ' style='stroke-width: 0.96; stroke: #333333; s",
+"475.50,45.66 475.50,38.08",
+128
+],
+[
+"33; stroke-linecap: butt;' />\n<polyline points='",
+" ' style='stroke-width: 0.96; stroke: #333333; s",
+"475.50,41.87 458.78,41.87",
+128
+],
+[
+"33; stroke-linecap: butt;' />\n<polyline points='",
+" ' style='stroke-width: 0.96; stroke: #333333; s",
+"458.78,45.66 458.78,38.08",
+128
+],
+[
+"33; stroke-linecap: butt;' />\n<polyline points='",
+" ' style='stroke-width: 0.96; stroke: #333333; s",
+"467.57,99.77 467.57,92.19",
+128
+],
+[
+"33; stroke-linecap: butt;' />\n<polyline points='",
+" ' style='stroke-width: 0.96; stroke: #333333; s",
+"467.57,95.98 461.03,95.98",
+128
+],
+[
+"33; stroke-linecap: butt;' />\n<polyline points='",
+" ' style='stroke-width: 0.96; stroke: #333333; s",
+"461.03,99.77 461.03,92.19",
+128
+],
+[
+"33; stroke-linecap: butt;' />\n<polyline points='",
+" ' style='stroke-width: 0.96; stroke: #333333; s",
+"470.81,153.88 470.81,146.31",
+128
+],
+[
+"33; stroke-linecap: butt;' />\n<polyline points='",
+" ' style='stroke-width: 0.96; stroke: #333333; s",
+"470.81,150.10 452.76,150.10",
+128
+],
+[
+"33; stroke-linecap: butt;' />\n<polyline points='",
+" ' style='stroke-width: 0.96; stroke: #333333; s",
+"452.76,153.88 452.76,146.31",
+128
+],
+[
+"33; stroke-linecap: butt;' />\n<polyline points='",
+" ' style='stroke-width: 0.96; stroke: #333333; s",
+"469.84,180.94 469.84,173.37",
+128
+],
+[
+"33; stroke-linecap: butt;' />\n<polyline points='",
+" ' style='stroke-width: 0.96; stroke: #333333; s",
+"469.84,177.15 435.49,177.15",
+128
+],
+[
+"33; stroke-linecap: butt;' />\n<polyline points='",
+" ' style='stroke-width: 0.96; stroke: #333333; s",
+"435.49,180.94 435.49,173.37",
+128
+],
+[
+"33; stroke-linecap: butt;' />\n<polyline points='",
+" ' style='stroke-width: 0.96; stroke: #333333; s",
+"472.59,126.83 472.59,119.25",
+128
+],
+[
+"33; stroke-linecap: butt;' />\n<polyline points='",
+" ' style='stroke-width: 0.96; stroke: #333333; s",
+"472.59,123.04 450.14,123.04",
+128
+],
+[
+"33; stroke-linecap: butt;' />\n<polyline points='",
+" ' style='stroke-width: 0.96; stroke: #333333; s",
+"450.14,126.83 450.14,119.25",
+128
+],
+[
+"33; stroke-linecap: butt;' />\n<polyline points='",
+" ' style='stroke-width: 0.96; stroke: #333333; s",
+"469.12,72.71 469.12,65.14",
+128
+],
+[
+"33; stroke-linecap: butt;' />\n<polyline points='",
+" ' style='stroke-width: 0.96; stroke: #333333; s",
+"469.12,68.93 459.19,68.93",
+128
+],
+[
+" ' style='stroke-width: 0.96; stroke: #333333; stroke-linecap: butt;' />\n<polyline points='",
+" ' style='stroke-width: 0.96; stroke: #333333; stroke-linecap: butt;' />\n<text x='479.69' y='",
+"459.19,72.71 459.19,65.14",
+1024
+],
+[
+"; stroke-linecap: butt;' />\n<text x='479.69' y='",
+"' style='font-size: 8.54px;fill: #1E3A5F; font-f",
+"44.92",
+128
+],
+[
+">82.2 (70.9 to 89.5)</text>\n<text x='471.76' y='",
+"' style='font-size: 8.54px;fill: #1E3A5F; font-f",
+"99.04",
+128
+],
+[
+">77.3 (73.4 to 80.7)</text>\n<text x='475.00' y='",
+"' style='font-size: 8.54px;fill: #1E3A5F; font-f",
+"153.15",
+128
+],
+[
+">75.9 (64.2 to 84.3)</text>\n<text x='474.03' y='",
+"' style='font-size: 8.54px;fill: #1E3A5F; font-f",
+"180.21",
+128
+],
+[
+"gAndGlyphs'>68.2 (45.1 to 83.2)</text>\n<text x='",
+"' style='font-size: 8.54px;fill: #1E3A5F; font-f",
+"398.88' y='207.28",
+128
+],
+[
+"ze: 8.54px;fill: #1E3A5F; font-family: \"Arial\";'",
+"' style='font-size: 8.54px;fill: #1E3A5F; font-f",
+">n&lt;10</text>\n<text x='476.78' y='126.10",
+256
+],
+[
+">76.4 (61.3 to 86.2)</text>\n<text x='473.31' y='",
+"' style='font-size: 8.54px;fill: #1E3A5F; font-f",
+"71.98",
+128
+],
+[
+"stroke-linecap: square;' />\n<text x='390.40' y='",
+"' text-anchor='end' style='font-size: 9.00px; fo",
+"180.38",
+128
+],
+[
+"ingAndGlyphs'>Maluku</text>\n<text x='390.40' y='",
+"' text-anchor='end' style='font-size: 9.00px; fo",
+"153.32",
+128
+],
+[
+"ndGlyphs'>Kalimantan</text>\n<text x='390.40' y='",
+"' text-anchor='end' style='font-size: 9.00px; fo",
+"126.26",
+128
+],
+[
+"gAndGlyphs'>Sulawesi</text>\n<text x='390.40' y='",
+"' text-anchor='end' style='font-size: 9.00px; fo",
+"99.20",
+128
+],
+[
+"acingAndGlyphs'>Java</text>\n<text x='390.40' y='",
+"' text-anchor='end' style='font-size: 9.00px; fo",
+"72.15",
+128
+],
+[
+"ngAndGlyphs'>Sumatra</text>\n<text x='390.40' y='",
+"' text-anchor='end' style='font-size: 9.00px; fo",
+"45.09",
+128
+],
+[
+"li and Nusa Tenggara</text>\n<text x='390.40' y='",
+"' text-anchor='end' style='font-size: 9.00px; fo",
+"207.44",
+128
+]
+],
+"68": [
+[
+"4wN3wyMi45NnwxOTkuNTE=)'>\n<rect x='475.24' y='22.96' width='82.83' height='176.55' style='stroke-width: 1.16; stroke: none; fill: #FFFFFF;' />\n<polygon points='",
+"496.30,130.51 506.48,116.29 516.65,105.01 526.83,129.81 537.00,149.62 547.18,77.75 547.18,154.35 537.00,181.98 526.83,182.76 516.65,185.37 506.48,181.22 496.30,",
+"",
+128
+],
+[
+"182.76 516.65,185.37 506.48,181.22 496.30,181.91",
+" ' style='stroke-width: 0.00; stroke: none; stro",
+"",
+128
+],
+[
+"A3B8; fill-opacity: 0.15;' />\n<polyline points='",
+"496.30,130.51 506.48,116.29 516.65,105.01 526.83",
+"",
+128
+],
+[
+"82.76 516.65,185.37 506.48,181.22 496.30,181.91 ",
+"' style='stroke-width: 1.16; stroke: none; strok",
+"",
+128
+],
+[
+"ne; stroke-linecap: butt;' />\n<polyline points='",
+"496.30,156.21 506.48,148.75 516.65,145.19 526.83",
+"",
+128
+],
+[
+"1.92; stroke: #94A3B8; stroke-linecap: butt;' />",
+"<circle cx='496.30' cy='156.21' r='2.73' style='",
+"\n\n",
+256
+],
+[
+"ze: 6.54px;fill: #262626; font-family: \"Arial\";'",
+"</text>\n<text x='478.81' y='36.53' style='font-s",
+">2017: n&lt;10",
+256
+]
+]
+},
+"text_edits": [
+[
+"t gt_striped\" headers=\"people\">3,400</td>\n</tr>\n",
+"<tr class=\"even\">\n<td class=\"gt_row gt_left gt_s",
+"",
+512
+],
+[
+"lass=\"gt_row gt_left gt_striped\" headers=\"step\">",
+" death year recorded before the admission</td>\n<",
+"Aged 18 or over at admission, with no",
+128
+],
+[
+"_row gt_right\" headers=\"Value\">11.32</td>\n</tr>\n",
+"<tr class=\"odd\">\n<td class=\"gt_row gt_left\" head",
+"",
+1024
+],
+[
+"AMI, Recalculated in This Paper. Unit: As stated",
+"\n</figcaption>\n<div aria-describedby=\"tbl-k08-ca",
+". Counts under 10 are shown as &lt;10 and values derived from them as n&lt;10; a further cell is withheld where it would reveal one.",
+128
+],
+[
+"class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"Figure\">Admission claim naming a primary-care facility, %</td>\n<td class=\"gt_row gt_right\" headers=\"Published\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"This_folder\">",
+"n&lt;10",
+128
+],
+[
+"d class=\"gt_row gt_right\" headers=\"This_folder\">",
+"</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row ",
+"n&lt;10",
+128
+],
+[
+". Unit: Patients who died at the first admission",
+"\n</figcaption>\n<div aria-describedby=\"tbl-k05-ca",
+". The years 2017 to 2019 are shown together, because single years would reveal fewer than 10 deaths without a death year.",
+128
+],
+[
+"\"gt_row gt_right gt_striped\" headers=\"year\">2017",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"-2019",
+128
+],
+[
+"s=\"gt_row gt_right gt_striped\" headers=\"deaths\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"79",
+128
+],
+[
+" gt_right gt_striped\" headers=\"with_death_year\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"66",
+128
+],
+[
+"</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"pct\">",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_right\" headers=\"year\">2020</td>\n<td class=\"gt_row gt_right\" headers=\"deaths\">30</td>\n<td class=\"gt_row gt_right\" hea",
+"83.5</td>\n",
+2048
+],
+[
+">). Almost all links were in outpatient claims. ",
+", while the share of outpatient claims with a li",
+"Fewer than 10 inpatient episodes a year carried a link",
+128
+],
+[
+"igure class=\"quarto-float quarto-float-fig figure\">\n<div aria-describedby=\"fig-c37-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca\">\n<a href=\"AMI_JKN_Analysis_files/figure-html/fig-c37-1.svg\" class=\"lightbox\" data-gallery=\"quarto-lightbox-gallery-14\" title=\"Figure 14. Recorded Referral Link (FKP02) by Care Setting. Unit: FKRTL episodes. Share of hospital episodes that carry a referral number, by setting. Source: BPJS Kesehatan Sample Data 2017-2024 (member-joined FKRTL cohort) | regular sample (households ~1%) | AMI I21/I22 (FKL15A or SDX) | weighted PSTV15 (national projection of JKN members)\"><",
+"></a>\n</div>\n<figcaption class=\"quarto-float-caption-bottom quarto-float-caption quarto-float-fig\" id=\"fig-c37-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca\">\nFigure 14. <strong>Recorded Referral Link (FKP02) by Care Setting.</strong> Unit: FKRTL episodes. Share of hospital episodes that carry a referral number, by setting. Source: BPJS Kesehatan Sample Data 2017-2024 (member-joined FKRTL cohort) | regular sample (households ~1%) | AMI I21/I22 (FKL15A or SDX) | weighted PSTV15 (national projection of JKN members)\n</figcaption>\n</figure>\n</div>\n</div>\n</div>\n<p><strong>Most referrals stay within",
+"p class=\"figure-withheld\"><em>Figure withheld: the inpatient shares rest on fewer than 10 episodes a year. The outpatient shares are in Table 34.</em></p",
+256
+],
+[
+"associations, not the effect of primary care.\"><",
+"></a>\n</div>\n<figcaption class=\"quarto-float-cap",
+"p class=\"figure-withheld\"><em>Figure withheld: several flows of the diagram rest on fewer than 10 patients and are drawn to scale. The pathways are in Figure 16 and Table 72.</em></p",
+256
+],
+[
+"kage descriptions name a percutaneous procedure ",
+" episodes, catheterisation without intervention ",
+"or bypass surgery in 751",
+128
+],
+[
+"isodes, catheterisation without intervention in ",
+" episodes and intensive care in 52 episodes (<a ",
+"215",
+128
+],
+[
+"p, the share is 17.5% in Java, 13.7% in Sulawesi",
+" (<a href=\"#fig-c86\" class=\"quarto-xref\">Figure ",
+" and 4.1% in Kalimantan, while fewer than 10 episodes in Maluku and Papua record one",
+128
+],
+[
+"ref=\"#fig-c40\" class=\"quarto-xref\">Figure 31</a>",
+"). By package severity, the rate is 5.4% for mil",
+"",
+128
+],
+[
+"ge-sex-standardised). Unit: inpatient episodes. ",
+" in hospital only, not the age-sex-standardised ",
+"Deaths",
+256
+],
+[
+"d PSTV15 (national projection of JKN members)\"><",
+"></a>\n</div>\n<figcaption class=\"quarto-float-cap",
+"p class=\"figure-withheld\"><em>Figure withheld: the episode-level 30-day death rate differs from the case fatality rate of Figure 31 by fewer than 10 deaths, which the two charts together would reveal.</em></p",
+256
+],
+[
+"andardised).</strong> Unit: inpatient episodes. ",
+" in hospital only, not the age-sex-standardised ",
+"Deaths",
+256
+],
+[
+"r the discharge day; the three parts add up to the total. Parts under 7% are not labelled (Table 65). Groups resting on fewer than 30 patients are not shown.\"><",
+"></a>\n</div>\n<figcaption class=\"quarto-float-caption-bottom quarto-float-caption quarto-float-fig\" id=\"fig-k10a-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca\">\nF",
+"p class=\"figure-withheld\"><em>Figure withheld: small parts of the bars rest on fewer than 10 patients and are drawn to scale. The values are in Table 65.</em></p",
+256
+],
+[
+"me medicines are dispensed outside these claims.",
+"\"><img role=\"img\" src=\"@@ARCSVG43@@\" class=\"img-",
+" The programme line is not drawn, because it rests on fewer than 10 patients (n&lt;10).",
+128
+],
+[
+"me medicines are dispensed outside these claims.",
+"\n</figcaption>\n</figure>\n</div>\n</div>\n</div>\n<p",
+" The programme line is not drawn, because it rests on fewer than 10 patients (n&lt;10).",
+128
+],
+[
+"I admission since 2015; repeat = any later one; ",
+". Deaths recorded in hospital within a stay of 3",
+"repeat admissions are not drawn, because most years rest on fewer than 10 deaths or readmissions",
+256
+],
+[
+"I admission since 2015; repeat = any later one; ",
+". Deaths recorded in hospital within a stay of 3",
+"repeat admissions are not drawn, because most years rest on fewer than 10 deaths or readmissions",
+256
+],
+[
+"0</a>). By procedure, percutaneous intervention ",
+" million per episode, catheterisation alone IDR ",
+"or bypass costs IDR 41.7",
+128
+],
+[
+"e without a recorded procedure IDR 8.4 million (",
+"). Mean amount per claim is IDR 2.72 million und",
+"Table 48",
+128
+],
+[
+"-float-fig figure\">\n<div aria-describedby=\"fig-c61-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca\">\n<a href=\"AMI_JKN_Analysis_files/figure-html/fig-c61-1.svg\" class=\"lightbox\" data-gallery=\"quarto-lightbox-gallery-51\" title=\"Figure 51. Mean Cost per AMI Inpatient Episode by Procedure Modality. Unit: inpatient episodes. Mean verified amount per inpatient episode, in million rupiah, by procedure modality. Source: BPJS Kesehatan Sample Data 2017-2024 (member-joined FKRTL cohort) | regular sample (households ~1%) | AMI I21/I22 (FKL15A or SDX) | weighted PSTV15 (national projection of JKN members)\"><",
+"></a>\n</div>\n<figcaption class=\"quarto-float-caption-bottom quarto-float-caption quarto-float-fig\" id=\"fig-c61-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca\">\nFigure 51. <strong>Mean Cost per AMI Inpatient Episode by Procedure Modality.</strong> Unit: inpatient episodes. Mean verified amount per inpatient episode, in million rupiah, by procedure modality. Source: BPJS Kesehatan Sample Data 2017-2024 (member-joined FKRTL cohort) | regular sample (households ~1%) | AMI I21/I22 (FKL15A or SDX) | weighted PSTV15 (national projection of JKN members)\n</figcaption>\n</figure>\n</div>\n</div>\n</div>\n<div ",
+"p class=\"figure-withheld\"><em>Figure withheld: one procedure group rests on fewer than 10 episodes, and the scale of the chart would reveal its cost. The values are in Table 48.</em></p",
+256
+],
+[
+"t’s death record is 72% complete, compared with ",
+", so survival in the centrally subsidised segmen",
+"96% for the other segments combined",
+128
+],
+[
+"groups with few admissions carry wide intervals.",
+"\"><img role=\"img\" src=\"@@ARCSVG65@@\" class=\"img-",
+" Papua (n&lt;10) is placed last.",
+128
+],
+[
+"groups with few admissions carry wide intervals.",
+"\n</figcaption>\n</figure>\n</div>\n</div>\n</div>\n<d",
+" Papua (n&lt;10) is placed last.",
+128
+],
+[
+"ear for 71.8% of its in-hospital deaths against ",
+" (Table 75), so its recorded survival is likely ",
+"96.1% in the other segments combined",
+128
+],
+[
+". Groups of fewer than 30 patients are not shown",
+".\"><img role=\"img\" src=\"@@ARCSVG66@@\" class=\"img",
+". Papua (n&lt;10) is placed last",
+128
+],
+[
+"ear for 71.8% of its in-hospital deaths against ",
+" (<a href=\"#tbl-m09\" class=\"quarto-xref\">Table 7",
+"96.1% in the other segments combined",
+128
+],
+[
+" Groups of fewer than 30 patients are not shown.",
+"\n</figcaption>\n</figure>\n</div>\n</div>\n</div>\n<d",
+" Papua (n&lt;10) is placed last.",
+128
+],
+[
+"intervals for the two ratios overlap (<a href=\"#",
+"</a>). <a href=\"#fig-n01\" class=\"quarto-xref\">Fi",
+"tbl-n04\" class=\"quarto-xref\">Table 15",
+128
+],
+[
+" 68</a> shows the yearly rate for each segment. ",
+". The rate in the centrally subsidised segment m",
+"Death within 30 days by segment is shown for two periods only, because yearly cells are small",
+256
+],
+[
+"e self-paying segment moved from 6.4% to 12.3% (",
+"<a href=\"#fig-n06\" class=\"quarto-xref\">Figure 71",
+"",
+128
+],
+[
+"n years (Table 15). A ratio of one is no gap.\"><",
+"></a>\n</div>\n<figcaption class=\"quarto-float-cap",
+"p class=\"figure-withheld\"><em>Figure withheld: the ratio of death rates rests on fewer than 10 deaths in several years. The ratios of admission rates are in Table 15.</em></p",
+256
+],
+[
+",000 adult members (admission), per cent (death)",
+"\n</figcaption>\n<div aria-describedby=\"tbl-n04-ca",
+". Death within 30 days by segment and year is not shown, because the yearly cells rest on fewer than 10 deaths.",
+128
+],
+[
+" gt_right\" headers=\"low\">21.8</td>\n<td class=\"gt_row gt_right\" headers=\"ratio\">8.3 (4.8 to 14.4)</td>\n<td class=\"gt_row gt_right\" headers=\"groups\">5</td>\n</tr>\n",
+"</tbody><tfoot>\n<tr class=\"gt_sourcenotes odd\">\n<td colspan=\"8\" class=\"gt_sourcenote\">Source: BPJS Kesehatan Sample Data, regular sample (households ~1%) | firs",
+"",
+8192
+],
+[
+"Cells of fewer than 30 patients are left out.\"><",
+"></a>\n</div>\n<figcaption class=\"quarto-float-cap",
+"p class=\"figure-withheld\"><em>Figure withheld: the yearly death rates by segment rest on fewer than 10 deaths in most cells. Figure 71 and Table 77 compare two periods.</em></p",
+256
+],
+[
+"rent admitted population.\"><img role=\"img\" src=\"",
+"\" class=\"img-fluid quarto-figure quarto-figure-c",
+"data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0nVVRGLTgnID8+CjxzdmcgeG1sbnM9J2h0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnJyB4bWxuczp4bGluaz0naHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluaycgd2lkdGg9JzU3Ni4wMHB0JyBoZWlnaHQ9JzI0My4yMHB0JyB2aWV3Qm94PScwIDAgNTc2LjAwIDI0My4yMCc+CjxnIGNsYXNzPSdzdmdsaXRlJz4KPGRlZnM+CiAgPHN0eWxlIHR5cGU9J3RleHQvY3NzJz48IVtDREFUQVsKICAgIC5zdmdsaXRlIGxpbmUsIC5zdmdsaXRlIHBvbHlsaW5lLCAuc3ZnbGl0ZSBwb2x5Z29uLCAuc3ZnbGl0ZSBwYXRoLCAuc3ZnbGl0ZSByZWN0LCAuc3ZnbGl0ZSBjaXJjbGUgewogICAgICBmaWxsOiBub25lOwogICAgICBzdHJva2U6ICMwMDAwMDA7CiAgICAgIHN0cm9rZS1saW5lY2FwOiByb3VuZDsKICAgICAgc3Ryb2tlLWxpbmVqb2luOiByb3VuZDsKICAgICAgc3Ryb2tlLW1pdGVybGltaXQ6IDEwLjAwOwogICAgfQogICAgLnN2Z2xpdGUgdGV4dCB7CiAgICAgIHdoaXRlLXNwYWNlOiBwcmU7CiAgICB9CiAgICAuc3ZnbGl0ZSBnLmdseXBoZ3JvdXAgcGF0aCB7CiAgICAgIGZpbGw6IGluaGVyaXQ7CiAgICAgIHN0cm9rZTogbm9uZTsKICAgIH0KICBdXT48L3N0eWxlPgo8L2RlZnM+CjxyZWN0IHdpZHRoPScxMDAlJyBoZWlnaHQ9JzEwMCUnIHN0eWxlPSdzdHJva2U6IG5vbmU7IGZpbGw6ICNGRkZGRkY7Jy8+CjxkZWZzPgogIDxjbGlwUGF0aCBpZD0nY3BNQzR3TUh3MU56WXVNREI4TUM0d01Id3lORE11TWpBPSc+CiAgICA8cmVjdCB4PScwLjAwJyB5PScwLjAwJyB3aWR0aD0nNTc2LjAwJyBoZWlnaHQ9JzI0My4yMCcgLz4KICA8L2NsaXBQYXRoPgo8L2RlZnM+CjxnIGNsaXAtcGF0aD0ndXJsKCNjcE1DNHdNSHcxTnpZdU1EQjhNQzR3TUh3eU5ETXVNakE9KSc+CjxyZWN0IHg9JzAuMDAnIHk9JzAuMDAnIHdpZHRoPSc1NzYuMDAnIGhlaWdodD0nMjQzLjIwJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAxLjE2OyBzdHJva2U6IG5vbmU7IGZpbGw6ICNGRkZGRkY7JyAvPgo8L2c+CjxkZWZzPgogIDxjbGlwUGF0aCBpZD0nY3BNVEk1TGprNGZEVTFPQzR3TjN3MUxqazRmREUzTXk0NU1RPT0nPgogICAgPHJlY3QgeD0nMTI5Ljk4JyB5PSc1Ljk4JyB3aWR0aD0nNDI4LjA4JyBoZWlnaHQ9JzE2Ny45MycgLz4KICA8L2NsaXBQYXRoPgo8L2RlZnM+CjxnIGNsaXAtcGF0aD0ndXJsKCNjcE1USTVMams0ZkRVMU9DNHdOM3cxTGprNGZERTNNeTQ1TVE9PSknPgo8cmVjdCB4PScxMjkuOTgnIHk9JzUuOTgnIHdpZHRoPSc0MjguMDgnIGhlaWdodD0nMTY3LjkzJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAxLjE2OyBzdHJva2U6IG5vbmU7IGZpbGw6ICNGRkZGRkY7JyAvPgo8cG9seWxpbmUgcG9pbnRzPScyODMuODksMzMuMDIgMjgzLjg5LDI5LjgwICcgc3R5bGU9J3N0cm9rZS13aWR0aDogMS4xNjsgc3Ryb2tlOiAjN0Y3RjdGOyBzdHJva2UtbGluZWNhcDogYnV0dDsnIC8+Cjxwb2x5bGluZSBwb2ludHM9JzI4My44OSwzMS40MSAxNzguMDAsMzEuNDEgJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAxLjE2OyBzdHJva2U6ICM3RjdGN0Y7IHN0cm9rZS1saW5lY2FwOiBidXR0OycgLz4KPHBvbHlsaW5lIHBvaW50cz0nMTc4LjAwLDMzLjAyIDE3OC4wMCwyOS44MCAnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDEuMTY7IHN0cm9rZTogIzdGN0Y3Rjsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7JyAvPgo8cG9seWxpbmUgcG9pbnRzPScyNDEuNjcsNjUuMzIgMjQxLjY3LDYyLjA5ICcgc3R5bGU9J3N0cm9rZS13aWR0aDogMS4xNjsgc3Ryb2tlOiAjN0Y3RjdGOyBzdHJva2UtbGluZWNhcDogYnV0dDsnIC8+Cjxwb2x5bGluZSBwb2ludHM9JzI0MS42Nyw2My43MCAxNzYuMDEsNjMuNzAgJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAxLjE2OyBzdHJva2U6ICM3RjdGN0Y7IHN0cm9rZS1saW5lY2FwOiBidXR0OycgLz4KPHBvbHlsaW5lIHBvaW50cz0nMTc2LjAxLDY1LjMyIDE3Ni4wMSw2Mi4wOSAnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDEuMTY7IHN0cm9rZTogIzdGN0Y3Rjsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7JyAvPgo8cG9seWxpbmUgcG9pbnRzPSczODguMDcsOTcuNjEgMzg4LjA3LDk0LjM5ICcgc3R5bGU9J3N0cm9rZS13aWR0aDogMS4xNjsgc3Ryb2tlOiAjN0Y3RjdGOyBzdHJva2UtbGluZWNhcDogYnV0dDsnIC8+Cjxwb2x5bGluZSBwb2ludHM9JzM4OC4wNyw5Ni4wMCAxODcuNjMsOTYuMDAgJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAxLjE2OyBzdHJva2U6ICM3RjdGN0Y7IHN0cm9rZS1saW5lY2FwOiBidXR0OycgLz4KPHBvbHlsaW5lIHBvaW50cz0nMTg3LjYzLDk3LjYxIDE4Ny42Myw5NC4zOSAnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDEuMTY7IHN0cm9rZTogIzdGN0Y3Rjsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7JyAvPgo8cG9seWxpbmUgcG9pbnRzPSczNjguNzgsMTI5LjkxIDM2OC43OCwxMjYuNjggJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAxLjE2OyBzdHJva2U6ICM3RjdGN0Y7IHN0cm9rZS1saW5lY2FwOiBidXR0OycgLz4KPHBvbHlsaW5lIHBvaW50cz0nMzY4Ljc4LDEyOC4yOSAyMTguNjMsMTI4LjI5ICcgc3R5bGU9J3N0cm9rZS13aWR0aDogMS4xNjsgc3Ryb2tlOiAjN0Y3RjdGOyBzdHJva2UtbGluZWNhcDogYnV0dDsnIC8+Cjxwb2x5bGluZSBwb2ludHM9JzIxOC42MywxMjkuOTEgMjE4LjYzLDEyNi42OCAnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDEuMTY7IHN0cm9rZTogIzdGN0Y3Rjsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7JyAvPgo8cG9seWxpbmUgcG9pbnRzPScyNjAuMTIsMjAuOTEgMjYwLjEyLDE3LjY4ICcgc3R5bGU9J3N0cm9rZS13aWR0aDogMS4xNjsgc3Ryb2tlOiAjMUUzQTVGOyBzdHJva2UtbGluZWNhcDogYnV0dDsnIC8+Cjxwb2x5bGluZSBwb2ludHM9JzI2MC4xMiwxOS4zMCAxNzYuOTksMTkuMzAgJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAxLjE2OyBzdHJva2U6ICMxRTNBNUY7IHN0cm9rZS1saW5lY2FwOiBidXR0OycgLz4KPHBvbHlsaW5lIHBvaW50cz0nMTc2Ljk5LDIwLjkxIDE3Ni45OSwxNy42OCAnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDEuMTY7IHN0cm9rZTogIzFFM0E1Rjsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7JyAvPgo8cG9seWxpbmUgcG9pbnRzPSczMDkuMzMsNTMuMjEgMzA5LjMzLDQ5Ljk4ICcgc3R5bGU9J3N0cm9rZS13aWR0aDogMS4xNjsgc3Ryb2tlOiAjMUUzQTVGOyBzdHJva2UtbGluZWNhcDogYnV0dDsnIC8+Cjxwb2x5bGluZSBwb2ludHM9JzMwOS4zMyw1MS41OSAyMDQuOTMsNTEuNTkgJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAxLjE2OyBzdHJva2U6ICMxRTNBNUY7IHN0cm9rZS1saW5lY2FwOiBidXR0OycgLz4KPHBvbHlsaW5lIHBvaW50cz0nMjA0LjkzLDUzLjIxIDIwNC45Myw0OS45OCAnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDEuMTY7IHN0cm9rZTogIzFFM0E1Rjsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7JyAvPgo8cG9seWxpbmUgcG9pbnRzPScyOTQuMTMsODUuNTAgMjk0LjEzLDgyLjI3ICcgc3R5bGU9J3N0cm9rZS13aWR0aDogMS4xNjsgc3Ryb2tlOiAjMUUzQTVGOyBzdHJva2UtbGluZWNhcDogYnV0dDsnIC8+Cjxwb2x5bGluZSBwb2ludHM9JzI5NC4xMyw4My44OSAxNzYuMzEsODMuODkgJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAxLjE2OyBzdHJva2U6ICMxRTNBNUY7IHN0cm9rZS1saW5lY2FwOiBidXR0OycgLz4KPHBvbHlsaW5lIHBvaW50cz0nMTc2LjMxLDg1LjUwIDE3Ni4zMSw4Mi4yNyAnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDEuMTY7IHN0cm9rZTogIzFFM0E1Rjsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7JyAvPgo8cG9seWxpbmUgcG9pbnRzPSc0ODAuODIsMTE3LjgwIDQ4MC44MiwxMTQuNTcgJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAxLjE2OyBzdHJva2U6ICMxRTNBNUY7IHN0cm9rZS1saW5lY2FwOiBidXR0OycgLz4KPHBvbHlsaW5lIHBvaW50cz0nNDgwLjgyLDExNi4xOCAyMjYuNzAsMTE2LjE4ICcgc3R5bGU9J3N0cm9rZS13aWR0aDogMS4xNjsgc3Ryb2tlOiAjMUUzQTVGOyBzdHJva2UtbGluZWNhcDogYnV0dDsnIC8+Cjxwb2x5bGluZSBwb2ludHM9JzIyNi43MCwxMTcuODAgMjI2LjcwLDExNC41NyAnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDEuMTY7IHN0cm9rZTogIzFFM0E1Rjsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7JyAvPgo8Y2lyY2xlIGN4PScyMTMuMTcnIGN5PSczMS40MScgcj0nMi45NScgc3R5bGU9J3N0cm9rZS13aWR0aDogMC43Nzsgc3Ryb2tlOiAjN0Y3RjdGOyBmaWxsOiAjN0Y3RjdGOycgLz4KPGNpcmNsZSBjeD0nMTk5LjYzJyBjeT0nNjMuNzAnIHI9JzIuOTUnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDAuNzc7IHN0cm9rZTogIzdGN0Y3RjsgZmlsbDogIzdGN0Y3RjsnIC8+CjxjaXJjbGUgY3g9JzI1MS41OCcgY3k9Jzk2LjAwJyByPScyLjk1JyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAwLjc3OyBzdHJva2U6ICM3RjdGN0Y7IGZpbGw6ICM3RjdGN0Y7JyAvPgo8Y2lyY2xlIGN4PScyNzYuODEnIGN5PScxMjguMjknIHI9JzIuOTUnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDAuNzc7IHN0cm9rZTogIzdGN0Y3RjsgZmlsbDogIzdGN0Y3RjsnIC8+CjxjaXJjbGUgY3g9JzIwNS43NicgY3k9JzE5LjMwJyByPScyLjk1JyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAwLjc3OyBzdHJva2U6ICMxRTNBNUY7IGZpbGw6ICMxRTNBNUY7JyAvPgo8Y2lyY2xlIGN4PScyNDUuNTUnIGN5PSc1MS41OScgcj0nMi45NScgc3R5bGU9J3N0cm9rZS13aWR0aDogMC43Nzsgc3Ryb2tlOiAjMUUzQTVGOyBmaWxsOiAjMUUzQTVGOycgLz4KPGNpcmNsZSBjeD0nMjEzLjk0JyBjeT0nODMuODknIHI9JzIuOTUnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDAuNzc7IHN0cm9rZTogIzFFM0E1RjsgZmlsbDogIzFFM0E1RjsnIC8+CjxjaXJjbGUgY3g9JzMyMi40NicgY3k9JzExNi4xOCcgcj0nMi45NScgc3R5bGU9J3N0cm9rZS13aWR0aDogMC43Nzsgc3Ryb2tlOiAjMUUzQTVGOyBmaWxsOiAjMUUzQTVGOycgLz4KPHRleHQgeD0nMjg4LjU1JyB5PSczNC4zNycgc3R5bGU9J2ZvbnQtc2l6ZTogOC4yNXB4O2ZpbGw6ICM3RjdGN0Y7IGZvbnQtZmFtaWx5OiAiQXJpYWwiOycgdGV4dExlbmd0aD0nNTguMzNweCcgbGVuZ3RoQWRqdXN0PSdzcGFjaW5nQW5kR2x5cGhzJz44LjIgKDMuNyB0byAxNy4zKTwvdGV4dD4KPHRleHQgeD0nMjQ2LjI4JyB5PSc2Ni42Nicgc3R5bGU9J2ZvbnQtc2l6ZTogOC4yNXB4O2ZpbGw6ICM3RjdGN0Y7IGZvbnQtZmFtaWx5OiAiQXJpYWwiOycgdGV4dExlbmd0aD0nNTcuNzJweCcgbGVuZ3RoQWRqdXN0PSdzcGFjaW5nQW5kR2x5cGhzJz42LjQgKDMuNCB0byAxMS44KTwvdGV4dD4KPHRleHQgeD0nMzkzLjExJyB5PSc5OC45Nicgc3R5bGU9J2ZvbnQtc2l6ZTogOC4yNXB4O2ZpbGw6ICM3RjdGN0Y7IGZvbnQtZmFtaWx5OiAiQXJpYWwiOycgdGV4dExlbmd0aD0nNjIuOTJweCcgbGVuZ3RoQWRqdXN0PSdzcGFjaW5nQW5kR2x5cGhzJz4xMy4xICg0LjkgdG8gMzAuNyk8L3RleHQ+Cjx0ZXh0IHg9JzM3My44MScgeT0nMTMxLjI1JyBzdHlsZT0nZm9udC1zaXplOiA4LjI1cHg7ZmlsbDogIzdGN0Y3RjsgZm9udC1mYW1pbHk6ICJBcmlhbCI7JyB0ZXh0TGVuZ3RoPSc2Mi45MnB4JyBsZW5ndGhBZGp1c3Q9J3NwYWNpbmdBbmRHbHlwaHMnPjE2LjQgKDguOSB0byAyOC4yKTwvdGV4dD4KPHRleHQgeD0nMTUzLjQ0JyB5PScxNjMuNTUnIHN0eWxlPSdmb250LXNpemU6IDguMjVweDtmaWxsOiAjN0Y3RjdGOyBmb250LWZhbWlseTogIkFyaWFsIjsnPm4mbHQ7MTA8L3RleHQ+Cjx0ZXh0IHg9JzI2NC43OScgeT0nMjIuMjUnIHN0eWxlPSdmb250LXNpemU6IDguMjVweDtmaWxsOiAjMUUzQTVGOyBmb250LWZhbWlseTogIkFyaWFsIjsnIHRleHRMZW5ndGg9JzU4LjMzcHgnIGxlbmd0aEFkanVzdD0nc3BhY2luZ0FuZEdseXBocyc+Ny4yICgzLjUgdG8gMTQuMik8L3RleHQ+Cjx0ZXh0IHg9JzMxNC4zNicgeT0nNTQuNTUnIHN0eWxlPSdmb250LXNpemU6IDguMjVweDtmaWxsOiAjMUUzQTVGOyBmb250LWZhbWlseTogIkFyaWFsIjsnIHRleHRMZW5ndGg9JzYyLjkycHgnIGxlbmd0aEFkanVzdD0nc3BhY2luZ0FuZEdseXBocyc+MTIuMyAoNy4xIHRvIDIwLjUpPC90ZXh0Pgo8dGV4dCB4PScyOTguNzknIHk9Jzg2Ljg0JyBzdHlsZT0nZm9udC1zaXplOiA4LjI1cHg7ZmlsbDogIzFFM0E1RjsgZm9udC1mYW1pbHk6ICJBcmlhbCI7JyB0ZXh0TGVuZ3RoPSc1OC4zM3B4JyBsZW5ndGhBZGp1c3Q9J3NwYWNpbmdBbmRHbHlwaHMnPjguMyAoMy41IHRvIDE4LjYpPC90ZXh0Pgo8dGV4dCB4PSc0ODUuODYnIHk9JzExOS4xNCcgc3R5bGU9J2ZvbnQtc2l6ZTogOC4yNXB4O2ZpbGw6ICMxRTNBNUY7IGZvbnQtZmFtaWx5OiAiQXJpYWwiOycgdGV4dExlbmd0aD0nNjIuOTJweCcgbGVuZ3RoQWRqdXN0PSdzcGFjaW5nQW5kR2x5cGhzJz4yMi4yICg5LjkgdG8gNDIuNik8L3RleHQ+Cjx0ZXh0IHg9JzE1My40NCcgeT0nMTUxLjQzJyBzdHlsZT0nZm9udC1zaXplOiA4LjI1cHg7ZmlsbDogIzFFM0E1RjsgZm9udC1mYW1pbHk6ICJBcmlhbCI7Jz5uJmx0OzEwPC90ZXh0Pgo8L2c+CjxnIGNsaXAtcGF0aD0ndXJsKCNjcE1DNHdNSHcxTnpZdU1EQjhNQzR3TUh3eU5ETXVNakE9KSc+Cjxwb2x5bGluZSBwb2ludHM9JzEyOS45OCwxNzMuOTEgMTI5Ljk4LDUuOTggJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAwLjc1OyBzdHJva2UtbGluZWNhcDogc3F1YXJlOycgLz4KPHRleHQgeD0nMTI0LjYwJyB5PScxNTguNDcnIHRleHQtYW5jaG9yPSdlbmQnIHN0eWxlPSdmb250LXNpemU6IDExLjAwcHg7IGZvbnQtZmFtaWx5OiAiQXJpYWwiOycgdGV4dExlbmd0aD0nOTkuMTJweCcgbGVuZ3RoQWRqdXN0PSdzcGFjaW5nQW5kR2x5cGhzJz5TdWJzaWRpc2VkLCByZWdpb25hbDwvdGV4dD4KPHRleHQgeD0nMTI0LjYwJyB5PScxMjYuMTgnIHRleHQtYW5jaG9yPSdlbmQnIHN0eWxlPSdmb250LXNpemU6IDExLjAwcHg7IGZvbnQtZmFtaWx5OiAiQXJpYWwiOycgdGV4dExlbmd0aD0nOTMuMDBweCcgbGVuZ3RoQWRqdXN0PSdzcGFjaW5nQW5kR2x5cGhzJz5TdWJzaWRpc2VkLCBjZW50cmFsPC90ZXh0Pgo8dGV4dCB4PScxMjQuNjAnIHk9JzkzLjg4JyB0ZXh0LWFuY2hvcj0nZW5kJyBzdHlsZT0nZm9udC1zaXplOiAxMS4wMHB4OyBmb250LWZhbWlseTogIkFyaWFsIjsnIHRleHRMZW5ndGg9JzU2Ljg0cHgnIGxlbmd0aEFkanVzdD0nc3BhY2luZ0FuZEdseXBocyc+Tm9uLXdvcmtlcjwvdGV4dD4KPHRleHQgeD0nMTI0LjYwJyB5PSc2MS41OScgdGV4dC1hbmNob3I9J2VuZCcgc3R5bGU9J2ZvbnQtc2l6ZTogMTEuMDBweDsgZm9udC1mYW1pbHk6ICJBcmlhbCI7JyB0ZXh0TGVuZ3RoPSc5Ni4wM3B4JyBsZW5ndGhBZGp1c3Q9J3NwYWNpbmdBbmRHbHlwaHMnPkluZm9ybWFsIHNlbGYtcGF5aW5nPC90ZXh0Pgo8dGV4dCB4PScxMjQuNjAnIHk9JzI5LjI5JyB0ZXh0LWFuY2hvcj0nZW5kJyBzdHlsZT0nZm9udC1zaXplOiAxMS4wMHB4OyBmb250LWZhbWlseTogIkFyaWFsIjsnIHRleHRMZW5ndGg9JzExOC42MnB4JyBsZW5ndGhBZGp1c3Q9J3NwYWNpbmdBbmRHbHlwaHMnPkZvcm1hbC1zZWN0b3IgZW1wbG95ZWU8L3RleHQ+Cjxwb2x5bGluZSBwb2ludHM9JzEyNi45OSwxNTQuNTMgMTI5Ljk4LDE1NC41MyAnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDAuNjQ7IHN0cm9rZS1saW5lY2FwOiBidXR0OycgLz4KPHBvbHlsaW5lIHBvaW50cz0nMTI2Ljk5LDEyMi4yNCAxMjkuOTgsMTIyLjI0ICcgc3R5bGU9J3N0cm9rZS13aWR0aDogMC42NDsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7JyAvPgo8cG9seWxpbmUgcG9pbnRzPScxMjYuOTksODkuOTQgMTI5Ljk4LDg5Ljk0ICcgc3R5bGU9J3N0cm9rZS13aWR0aDogMC42NDsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7JyAvPgo8cG9seWxpbmUgcG9pbnRzPScxMjYuOTksNTcuNjUgMTI5Ljk4LDU3LjY1ICcgc3R5bGU9J3N0cm9rZS13aWR0aDogMC42NDsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7JyAvPgo8cG9seWxpbmUgcG9pbnRzPScxMjYuOTksMjUuMzUgMTI5Ljk4LDI1LjM1ICcgc3R5bGU9J3N0cm9rZS13aWR0aDogMC42NDsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7JyAvPgo8cG9seWxpbmUgcG9pbnRzPScxMjkuOTgsMTczLjkxIDU1OC4wNywxNzMuOTEgJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAwLjc1OyBzdHJva2UtbGluZWNhcDogc3F1YXJlOycgLz4KPHBvbHlsaW5lIHBvaW50cz0nMTQ5LjQ0LDE3Ni45MCAxNDkuNDQsMTczLjkxICcgc3R5bGU9J3N0cm9rZS13aWR0aDogMC42NDsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7JyAvPgo8cG9seWxpbmUgcG9pbnRzPScyMjcuMjcsMTc2LjkwIDIyNy4yNywxNzMuOTEgJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAwLjY0OyBzdHJva2UtbGluZWNhcDogYnV0dDsnIC8+Cjxwb2x5bGluZSBwb2ludHM9JzMwNS4xMSwxNzYuOTAgMzA1LjExLDE3My45MSAnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDAuNjQ7IHN0cm9rZS1saW5lY2FwOiBidXR0OycgLz4KPHBvbHlsaW5lIHBvaW50cz0nMzgyLjk0LDE3Ni45MCAzODIuOTQsMTczLjkxICcgc3R5bGU9J3N0cm9rZS13aWR0aDogMC42NDsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7JyAvPgo8cG9seWxpbmUgcG9pbnRzPSc0NjAuNzgsMTc2LjkwIDQ2MC43OCwxNzMuOTEgJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAwLjY0OyBzdHJva2UtbGluZWNhcDogYnV0dDsnIC8+Cjxwb2x5bGluZSBwb2ludHM9JzUzOC42MSwxNzYuOTAgNTM4LjYxLDE3My45MSAnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDAuNjQ7IHN0cm9rZS1saW5lY2FwOiBidXR0OycgLz4KPHRleHQgeD0nMTQ5LjQ0JyB5PScxODcuMTcnIHRleHQtYW5jaG9yPSdtaWRkbGUnIHN0eWxlPSdmb250LXNpemU6IDExLjAwcHg7IGZvbnQtZmFtaWx5OiAiQXJpYWwiOycgdGV4dExlbmd0aD0nNi4xMnB4JyBsZW5ndGhBZGp1c3Q9J3NwYWNpbmdBbmRHbHlwaHMnPjA8L3RleHQ+Cjx0ZXh0IHg9JzIyNy4yNycgeT0nMTg3LjE3JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBzdHlsZT0nZm9udC1zaXplOiAxMS4wMHB4OyBmb250LWZhbWlseTogIkFyaWFsIjsnIHRleHRMZW5ndGg9JzEyLjI1cHgnIGxlbmd0aEFkanVzdD0nc3BhY2luZ0FuZEdseXBocyc+MTA8L3RleHQ+Cjx0ZXh0IHg9JzMwNS4xMScgeT0nMTg3LjE3JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBzdHlsZT0nZm9udC1zaXplOiAxMS4wMHB4OyBmb250LWZhbWlseTogIkFyaWFsIjsnIHRleHRMZW5ndGg9JzEyLjI1cHgnIGxlbmd0aEFkanVzdD0nc3BhY2luZ0FuZEdseXBocyc+MjA8L3RleHQ+Cjx0ZXh0IHg9JzM4Mi45NCcgeT0nMTg3LjE3JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBzdHlsZT0nZm9udC1zaXplOiAxMS4wMHB4OyBmb250LWZhbWlseTogIkFyaWFsIjsnIHRleHRMZW5ndGg9JzEyLjI1cHgnIGxlbmd0aEFkanVzdD0nc3BhY2luZ0FuZEdseXBocyc+MzA8L3RleHQ+Cjx0ZXh0IHg9JzQ2MC43OCcgeT0nMTg3LjE3JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBzdHlsZT0nZm9udC1zaXplOiAxMS4wMHB4OyBmb250LWZhbWlseTogIkFyaWFsIjsnIHRleHRMZW5ndGg9JzEyLjI1cHgnIGxlbmd0aEFkanVzdD0nc3BhY2luZ0FuZEdseXBocyc+NDA8L3RleHQ+Cjx0ZXh0IHg9JzUzOC42MScgeT0nMTg3LjE3JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBzdHlsZT0nZm9udC1zaXplOiAxMS4wMHB4OyBmb250LWZhbWlseTogIkFyaWFsIjsnIHRleHRMZW5ndGg9JzEyLjI1cHgnIGxlbmd0aEFkanVzdD0nc3BhY2luZ0FuZEdseXBocyc+NTA8L3RleHQ+Cjx0ZXh0IHg9JzM0NC4wMicgeT0nMjAwLjcwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBzdHlsZT0nZm9udC1zaXplOiAxMS41MHB4OyBmb250LWZhbWlseTogIkFyaWFsIjsnIHRleHRMZW5ndGg9JzEzNy45N3B4JyBsZW5ndGhBZGp1c3Q9J3NwYWNpbmdBbmRHbHlwaHMnPlBlciBjZW50IG9mIGZpcnN0IGFkbWlzc2lvbnM8L3RleHQ+CjxyZWN0IHg9JzI0MS43MycgeT0nMjE1LjA3JyB3aWR0aD0nMjA0LjU5JyBoZWlnaHQ9JzIyLjE1JyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAxLjE2OyBzdHJva2U6IG5vbmU7IGZpbGw6ICNGRkZGRkY7JyAvPgo8cmVjdCB4PScyNDcuNzEnIHk9JzIyMS4wNScgd2lkdGg9JzIzLjA0JyBoZWlnaHQ9JzEwLjIwJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAxLjE2OyBzdHJva2U6IG5vbmU7IGZpbGw6ICNGRkZGRkY7JyAvPgo8bGluZSB4MT0nMjUwLjAxJyB5MT0nMjI2LjE1JyB4Mj0nMjY4LjQ0JyB5Mj0nMjI2LjE1JyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAxLjE2OyBzdHJva2U6ICM3RjdGN0Y7IHN0cm9rZS1saW5lY2FwOiBidXR0OycgLz4KPGNpcmNsZSBjeD0nMjU5LjIzJyBjeT0nMjI2LjE1JyByPScyLjk1JyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAwLjc3OyBzdHJva2U6ICM3RjdGN0Y7IGZpbGw6ICM3RjdGN0Y7JyAvPgo8cmVjdCB4PSczNDcuMDEnIHk9JzIyMS4wNScgd2lkdGg9JzIzLjA0JyBoZWlnaHQ9JzEwLjIwJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAxLjE2OyBzdHJva2U6IG5vbmU7IGZpbGw6ICNGRkZGRkY7JyAvPgo8bGluZSB4MT0nMzQ5LjMyJyB5MT0nMjI2LjE1JyB4Mj0nMzY3Ljc1JyB5Mj0nMjI2LjE1JyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAxLjE2OyBzdHJva2U6ICMxRTNBNUY7IHN0cm9rZS1saW5lY2FwOiBidXR0OycgLz4KPGNpcmNsZSBjeD0nMzU4LjUzJyBjeT0nMjI2LjE1JyByPScyLjk1JyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAwLjc3OyBzdHJva2U6ICMxRTNBNUY7IGZpbGw6ICMxRTNBNUY7JyAvPgo8dGV4dCB4PScyNzYuNzInIHk9JzIzMC4wOScgc3R5bGU9J2ZvbnQtc2l6ZTogMTEuMDBweDsgZm9udC1mYW1pbHk6ICJBcmlhbCI7JyB0ZXh0TGVuZ3RoPSc2NC4zMXB4JyBsZW5ndGhBZGp1c3Q9J3NwYWNpbmdBbmRHbHlwaHMnPjIwMTcgdG8gMjAxOTwvdGV4dD4KPHRleHQgeD0nMzc2LjAzJyB5PScyMzAuMDknIHN0eWxlPSdmb250LXNpemU6IDExLjAwcHg7IGZvbnQtZmFtaWx5OiAiQXJpYWwiOycgdGV4dExlbmd0aD0nNjQuMzFweCcgbGVuZ3RoQWRqdXN0PSdzcGFjaW5nQW5kR2x5cGhzJz4yMDIyIHRvIDIwMjM8L3RleHQ+CjwvZz4KPC9nPgo8L3N2Zz4K",
+128
+],
+[
+"rojection of JKN members)\"><img role=\"img\" src=\"",
+"\" class=\"img-fluid quarto-figure quarto-figure-c",
+"data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0nVVRGLTgnID8+CjxzdmcgeG1sbnM9J2h0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnJyB4bWxuczp4bGluaz0naHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluaycgd2lkdGg9JzU3Ni4wMHB0JyBoZWlnaHQ9JzMxMi4wMHB0JyB2aWV3Qm94PScwIDAgNTc2LjAwIDMxMi4wMCc+CjxnIGNsYXNzPSdzdmdsaXRlJz4KPGRlZnM+CiAgPHN0eWxlIHR5cGU9J3RleHQvY3NzJz48IVtDREFUQVsKICAgIC5zdmdsaXRlIGxpbmUsIC5zdmdsaXRlIHBvbHlsaW5lLCAuc3ZnbGl0ZSBwb2x5Z29uLCAuc3ZnbGl0ZSBwYXRoLCAuc3ZnbGl0ZSByZWN0LCAuc3ZnbGl0ZSBjaXJjbGUgewogICAgICBmaWxsOiBub25lOwogICAgICBzdHJva2U6ICMwMDAwMDA7CiAgICAgIHN0cm9rZS1saW5lY2FwOiByb3VuZDsKICAgICAgc3Ryb2tlLWxpbmVqb2luOiByb3VuZDsKICAgICAgc3Ryb2tlLW1pdGVybGltaXQ6IDEwLjAwOwogICAgfQogICAgLnN2Z2xpdGUgdGV4dCB7CiAgICAgIHdoaXRlLXNwYWNlOiBwcmU7CiAgICB9CiAgICAuc3ZnbGl0ZSBnLmdseXBoZ3JvdXAgcGF0aCB7CiAgICAgIGZpbGw6IGluaGVyaXQ7CiAgICAgIHN0cm9rZTogbm9uZTsKICAgIH0KICBdXT48L3N0eWxlPgo8L2RlZnM+CjxyZWN0IHdpZHRoPScxMDAlJyBoZWlnaHQ9JzEwMCUnIHN0eWxlPSdzdHJva2U6IG5vbmU7IGZpbGw6ICNGRkZGRkY7Jy8+CjxkZWZzPgogIDxjbGlwUGF0aCBpZD0nY3BNQzR3TUh3MU56WXVNREI4TUM0d01Id3pNVEl1TURBPSc+CiAgICA8cmVjdCB4PScwLjAwJyB5PScwLjAwJyB3aWR0aD0nNTc2LjAwJyBoZWlnaHQ9JzMxMi4wMCcgLz4KICA8L2NsaXBQYXRoPgo8L2RlZnM+CjxnIGNsaXAtcGF0aD0ndXJsKCNjcE1DNHdNSHcxTnpZdU1EQjhNQzR3TUh3ek1USXVNREE9KSc+CjxyZWN0IHg9JzAuMDAnIHk9JzAuMDAnIHdpZHRoPSc1NzYuMDAnIGhlaWdodD0nMzEyLjAwJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAxLjE2OyBzdHJva2U6IG5vbmU7IGZpbGw6ICNGRkZGRkY7JyAvPgo8L2c+CjxkZWZzPgogIDxjbGlwUGF0aCBpZD0nY3BNVEUzTGpJMmZEVTFPQzR3TjN3MUxqazRmREkwTWk0M01RPT0nPgogICAgPHJlY3QgeD0nMTE3LjI2JyB5PSc1Ljk4JyB3aWR0aD0nNDQwLjgwJyBoZWlnaHQ9JzIzNi43MycgLz4KICA8L2NsaXBQYXRoPgo8L2RlZnM+CjxnIGNsaXAtcGF0aD0ndXJsKCNjcE1URTNMakkyZkRVMU9DNHdOM3cxTGprNGZESTBNaTQzTVE9PSknPgo8cmVjdCB4PScxMTcuMjYnIHk9JzUuOTgnIHdpZHRoPSc0NDAuODAnIGhlaWdodD0nMjM2LjczJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAxLjE2OyBzdHJva2U6IG5vbmU7IGZpbGw6ICNGRkZGRkY7JyAvPgo8cmVjdCB4PScxMTcuMjYnIHk9JzEzLjAxJyB3aWR0aD0nNDAwLjczJyBoZWlnaHQ9JzQuMTAnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDEuMTY7IHN0cm9rZTogbm9uZTsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7IHN0cm9rZS1saW5lam9pbjogbWl0ZXI7IGZpbGw6ICNDOUEwNEY7JyAvPgo8cmVjdCB4PScxMTcuMjYnIHk9JzguOTEnIHdpZHRoPScyNS4yMicgaGVpZ2h0PSc0LjEwJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAxLjE2OyBzdHJva2U6IG5vbmU7IHN0cm9rZS1saW5lY2FwOiBidXR0OyBzdHJva2UtbGluZWpvaW46IG1pdGVyOyBmaWxsOiAjMUUzQTVGOycgLz4KPHJlY3QgeD0nMTE3LjI2JyB5PScyNC43Mycgd2lkdGg9JzM2Ni4xOScgaGVpZ2h0PSc0LjEwJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAxLjE2OyBzdHJva2U6IG5vbmU7IHN0cm9rZS1saW5lY2FwOiBidXR0OyBzdHJva2UtbGluZWpvaW46IG1pdGVyOyBmaWxsOiAjQzlBMDRGOycgLz4KPHJlY3QgeD0nMTE3LjI2JyB5PScyMC42Mycgd2lkdGg9JzIxLjc1JyBoZWlnaHQ9JzQuMTAnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDEuMTY7IHN0cm9rZTogbm9uZTsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7IHN0cm9rZS1saW5lam9pbjogbWl0ZXI7IGZpbGw6ICMxRTNBNUY7JyAvPgo8cmVjdCB4PScxMTcuMjYnIHk9JzM2LjQ1JyB3aWR0aD0nMzU3LjI0JyBoZWlnaHQ9JzQuMTAnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDEuMTY7IHN0cm9rZTogbm9uZTsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7IHN0cm9rZS1saW5lam9pbjogbWl0ZXI7IGZpbGw6ICNDOUEwNEY7JyAvPgo8cmVjdCB4PScxMTcuMjYnIHk9JzMyLjM1JyB3aWR0aD0nMTE2Ljc3JyBoZWlnaHQ9JzQuMTAnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDEuMTY7IHN0cm9rZTogbm9uZTsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7IHN0cm9rZS1saW5lam9pbjogbWl0ZXI7IGZpbGw6ICMxRTNBNUY7JyAvPgo8cmVjdCB4PScxMTcuMjYnIHk9JzQ4LjE3JyB3aWR0aD0nMzUxLjU4JyBoZWlnaHQ9JzQuMTAnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDEuMTY7IHN0cm9rZTogbm9uZTsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7IHN0cm9rZS1saW5lam9pbjogbWl0ZXI7IGZpbGw6ICNDOUEwNEY7JyAvPgo8cmVjdCB4PScxMTcuMjYnIHk9JzQ0LjA3JyB3aWR0aD0nMzEuNDMnIGhlaWdodD0nNC4xMCcgc3R5bGU9J3N0cm9rZS13aWR0aDogMS4xNjsgc3Ryb2tlOiBub25lOyBzdHJva2UtbGluZWNhcDogYnV0dDsgc3Ryb2tlLWxpbmVqb2luOiBtaXRlcjsgZmlsbDogIzFFM0E1RjsnIC8+CjxyZWN0IHg9JzExNy4yNicgeT0nNTkuODknIHdpZHRoPSczNDcuMDEnIGhlaWdodD0nNC4xMCcgc3R5bGU9J3N0cm9rZS13aWR0aDogMS4xNjsgc3Ryb2tlOiBub25lOyBzdHJva2UtbGluZWNhcDogYnV0dDsgc3Ryb2tlLWxpbmVqb2luOiBtaXRlcjsgZmlsbDogI0M5QTA0RjsnIC8+CjxyZWN0IHg9JzExNy4yNicgeT0nNTUuNzknIHdpZHRoPSc3OC41NycgaGVpZ2h0PSc0LjEwJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAxLjE2OyBzdHJva2U6IG5vbmU7IHN0cm9rZS1saW5lY2FwOiBidXR0OyBzdHJva2UtbGluZWpvaW46IG1pdGVyOyBmaWxsOiAjMUUzQTVGOycgLz4KPHJlY3QgeD0nMTE3LjI2JyB5PSc3MS42MScgd2lkdGg9JzM0My43MicgaGVpZ2h0PSc0LjEwJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAxLjE2OyBzdHJva2U6IG5vbmU7IHN0cm9rZS1saW5lY2FwOiBidXR0OyBzdHJva2UtbGluZWpvaW46IG1pdGVyOyBmaWxsOiAjQzlBMDRGOycgLz4KPHJlY3QgeD0nMTE3LjI2JyB5PSc2Ny41MCcgd2lkdGg9JzU0LjgyJyBoZWlnaHQ9JzQuMTAnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDEuMTY7IHN0cm9rZTogbm9uZTsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7IHN0cm9rZS1saW5lam9pbjogbWl0ZXI7IGZpbGw6ICMxRTNBNUY7JyAvPgo8cmVjdCB4PScxMTcuMjYnIHk9JzgzLjMzJyB3aWR0aD0nMzIzLjI1JyBoZWlnaHQ9JzQuMTAnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDEuMTY7IHN0cm9rZTogbm9uZTsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7IHN0cm9rZS1saW5lam9pbjogbWl0ZXI7IGZpbGw6ICNDOUEwNEY7JyAvPgo8cmVjdCB4PScxMTcuMjYnIHk9Jzc5LjIyJyB3aWR0aD0nMzQuNzInIGhlaWdodD0nNC4xMCcgc3R5bGU9J3N0cm9rZS13aWR0aDogMS4xNjsgc3Ryb2tlOiBub25lOyBzdHJva2UtbGluZWNhcDogYnV0dDsgc3Ryb2tlLWxpbmVqb2luOiBtaXRlcjsgZmlsbDogIzFFM0E1RjsnIC8+CjxyZWN0IHg9JzExNy4yNicgeT0nOTUuMDUnIHdpZHRoPScyOTUuODQnIGhlaWdodD0nNC4xMCcgc3R5bGU9J3N0cm9rZS13aWR0aDogMS4xNjsgc3Ryb2tlOiBub25lOyBzdHJva2UtbGluZWNhcDogYnV0dDsgc3Ryb2tlLWxpbmVqb2luOiBtaXRlcjsgZmlsbDogI0M5QTA0RjsnIC8+CjxyZWN0IHg9JzExNy4yNicgeT0nOTAuOTQnIHdpZHRoPSc0NC4wNCcgaGVpZ2h0PSc0LjEwJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAxLjE2OyBzdHJva2U6IG5vbmU7IHN0cm9rZS1saW5lY2FwOiBidXR0OyBzdHJva2UtbGluZWpvaW46IG1pdGVyOyBmaWxsOiAjMUUzQTVGOycgLz4KPHJlY3QgeD0nMTE3LjI2JyB5PScxMDYuNzcnIHdpZHRoPScyOTUuMjknIGhlaWdodD0nNC4xMCcgc3R5bGU9J3N0cm9rZS13aWR0aDogMS4xNjsgc3Ryb2tlOiBub25lOyBzdHJva2UtbGluZWNhcDogYnV0dDsgc3Ryb2tlLWxpbmVqb2luOiBtaXRlcjsgZmlsbDogI0M5QTA0RjsnIC8+CjxyZWN0IHg9JzExNy4yNicgeT0nMTAyLjY2JyB3aWR0aD0nNDMuODYnIGhlaWdodD0nNC4xMCcgc3R5bGU9J3N0cm9rZS13aWR0aDogMS4xNjsgc3Ryb2tlOiBub25lOyBzdHJva2UtbGluZWNhcDogYnV0dDsgc3Ryb2tlLWxpbmVqb2luOiBtaXRlcjsgZmlsbDogIzFFM0E1RjsnIC8+CjxyZWN0IHg9JzExNy4yNicgeT0nMTE4LjQ4JyB3aWR0aD0nMjg5LjI2JyBoZWlnaHQ9JzQuMTAnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDEuMTY7IHN0cm9rZTogbm9uZTsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7IHN0cm9rZS1saW5lam9pbjogbWl0ZXI7IGZpbGw6ICNDOUEwNEY7JyAvPgo8cmVjdCB4PScxMTcuMjYnIHk9JzExNC4zOCcgd2lkdGg9JzY3Ljc5JyBoZWlnaHQ9JzQuMTAnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDEuMTY7IHN0cm9rZTogbm9uZTsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7IHN0cm9rZS1saW5lam9pbjogbWl0ZXI7IGZpbGw6ICMxRTNBNUY7JyAvPgo8cmVjdCB4PScxMTcuMjYnIHk9JzEzMC4yMCcgd2lkdGg9JzI4NC4zMycgaGVpZ2h0PSc0LjEwJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAxLjE2OyBzdHJva2U6IG5vbmU7IHN0cm9rZS1saW5lY2FwOiBidXR0OyBzdHJva2UtbGluZWpvaW46IG1pdGVyOyBmaWxsOiAjQzlBMDRGOycgLz4KPHJlY3QgeD0nMTE3LjI2JyB5PScxMjYuMTAnIHdpZHRoPSc1OC40NycgaGVpZ2h0PSc0LjEwJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAxLjE2OyBzdHJva2U6IG5vbmU7IHN0cm9rZS1saW5lY2FwOiBidXR0OyBzdHJva2UtbGluZWpvaW46IG1pdGVyOyBmaWxsOiAjMUUzQTVGOycgLz4KPHJlY3QgeD0nMTE3LjI2JyB5PScxNDEuOTInIHdpZHRoPScyODEuMDQnIGhlaWdodD0nNC4xMCcgc3R5bGU9J3N0cm9rZS13aWR0aDogMS4xNjsgc3Ryb2tlOiBub25lOyBzdHJva2UtbGluZWNhcDogYnV0dDsgc3Ryb2tlLWxpbmVqb2luOiBtaXRlcjsgZmlsbDogI0M5QTA0RjsnIC8+CjxyZWN0IHg9JzExNy4yNicgeT0nMTM3LjgyJyB3aWR0aD0nMTMuNzAnIGhlaWdodD0nNC4xMCcgc3R5bGU9J3N0cm9rZS13aWR0aDogMS4xNjsgc3Ryb2tlOiBub25lOyBzdHJva2UtbGluZWNhcDogYnV0dDsgc3Ryb2tlLWxpbmVqb2luOiBtaXRlcjsgZmlsbDogIzFFM0E1RjsnIC8+CjxyZWN0IHg9JzExNy4yNicgeT0nMTUzLjY0JyB3aWR0aD0nMjc2LjI5JyBoZWlnaHQ9JzQuMTAnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDEuMTY7IHN0cm9rZTogbm9uZTsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7IHN0cm9rZS1saW5lam9pbjogbWl0ZXI7IGZpbGw6ICNDOUEwNEY7JyAvPgo8cmVjdCB4PScxMTcuMjYnIHk9JzE0OS41NCcgd2lkdGg9JzU1LjE4JyBoZWlnaHQ9JzQuMTAnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDEuMTY7IHN0cm9rZTogbm9uZTsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7IHN0cm9rZS1saW5lam9pbjogbWl0ZXI7IGZpbGw6ICMxRTNBNUY7JyAvPgo8cmVjdCB4PScxMTcuMjYnIHk9JzE2NS4zNicgd2lkdGg9JzI3My4zNycgaGVpZ2h0PSc0LjEwJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAxLjE2OyBzdHJva2U6IG5vbmU7IHN0cm9rZS1saW5lY2FwOiBidXR0OyBzdHJva2UtbGluZWpvaW46IG1pdGVyOyBmaWxsOiAjQzlBMDRGOycgLz4KPHJlY3QgeD0nMTE3LjI2JyB5PScxNjEuMjYnIHdpZHRoPSc0MC4zOCcgaGVpZ2h0PSc0LjEwJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAxLjE2OyBzdHJva2U6IG5vbmU7IHN0cm9rZS1saW5lY2FwOiBidXR0OyBzdHJva2UtbGluZWpvaW46IG1pdGVyOyBmaWxsOiAjMUUzQTVGOycgLz4KPHJlY3QgeD0nMTE3LjI2JyB5PScxNzcuMDgnIHdpZHRoPScyNzAuNDQnIGhlaWdodD0nNC4xMCcgc3R5bGU9J3N0cm9rZS13aWR0aDogMS4xNjsgc3Ryb2tlOiBub25lOyBzdHJva2UtbGluZWNhcDogYnV0dDsgc3Ryb2tlLWxpbmVqb2luOiBtaXRlcjsgZmlsbDogI0M5QTA0RjsnIC8+CjxyZWN0IHg9JzExNy4yNicgeT0nMTcyLjk4JyB3aWR0aD0nNTUuNTUnIGhlaWdodD0nNC4xMCcgc3R5bGU9J3N0cm9rZS13aWR0aDogMS4xNjsgc3Ryb2tlOiBub25lOyBzdHJva2UtbGluZWNhcDogYnV0dDsgc3Ryb2tlLWxpbmVqb2luOiBtaXRlcjsgZmlsbDogIzFFM0E1RjsnIC8+CjxyZWN0IHg9JzExNy4yNicgeT0nMTg4LjgwJyB3aWR0aD0nMjY2LjI0JyBoZWlnaHQ9JzQuMTAnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDEuMTY7IHN0cm9rZTogbm9uZTsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7IHN0cm9rZS1saW5lam9pbjogbWl0ZXI7IGZpbGw6ICNDOUEwNEY7JyAvPgo8cmVjdCB4PScxMTcuMjYnIHk9JzE4NC43MCcgd2lkdGg9JzMxLjYxJyBoZWlnaHQ9JzQuMTAnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDEuMTY7IHN0cm9rZTogbm9uZTsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7IHN0cm9rZS1saW5lam9pbjogbWl0ZXI7IGZpbGw6ICMxRTNBNUY7JyAvPgo8cmVjdCB4PScxMTcuMjYnIHk9JzIwMC41Micgd2lkdGg9JzI2NS44NycgaGVpZ2h0PSc0LjEwJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAxLjE2OyBzdHJva2U6IG5vbmU7IHN0cm9rZS1saW5lY2FwOiBidXR0OyBzdHJva2UtbGluZWpvaW46IG1pdGVyOyBmaWxsOiAjQzlBMDRGOycgLz4KPHJlY3QgeD0nMTE3LjI2JyB5PScxOTYuNDInIHdpZHRoPScyMS43NScgaGVpZ2h0PSc0LjEwJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAxLjE2OyBzdHJva2U6IG5vbmU7IHN0cm9rZS1saW5lY2FwOiBidXR0OyBzdHJva2UtbGluZWpvaW46IG1pdGVyOyBmaWxsOiAjMUUzQTVGOycgLz4KPHJlY3QgeD0nMTE3LjI2JyB5PScyMjMuOTYnIHdpZHRoPScyNTQuNTUnIGhlaWdodD0nNC4xMCcgc3R5bGU9J3N0cm9rZS13aWR0aDogMS4xNjsgc3Ryb2tlOiBub25lOyBzdHJva2UtbGluZWNhcDogYnV0dDsgc3Ryb2tlLWxpbmVqb2luOiBtaXRlcjsgZmlsbDogI0M5QTA0RjsnIC8+CjxyZWN0IHg9JzExNy4yNicgeT0nMjE5Ljg2JyB3aWR0aD0nMzkuMjknIGhlaWdodD0nNC4xMCcgc3R5bGU9J3N0cm9rZS13aWR0aDogMS4xNjsgc3Ryb2tlOiBub25lOyBzdHJva2UtbGluZWNhcDogYnV0dDsgc3Ryb2tlLWxpbmVqb2luOiBtaXRlcjsgZmlsbDogIzFFM0E1RjsnIC8+CjxyZWN0IHg9JzExNy4yNicgeT0nMjEyLjI0JyB3aWR0aD0nMjU0LjU1JyBoZWlnaHQ9JzQuMTAnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDEuMTY7IHN0cm9rZTogbm9uZTsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7IHN0cm9rZS1saW5lam9pbjogbWl0ZXI7IGZpbGw6ICNDOUEwNEY7JyAvPgo8cmVjdCB4PScxMTcuMjYnIHk9JzIwOC4xNCcgd2lkdGg9JzE1LjE3JyBoZWlnaHQ9JzQuMTAnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDEuMTY7IHN0cm9rZTogbm9uZTsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7IHN0cm9rZS1saW5lam9pbjogbWl0ZXI7IGZpbGw6ICMxRTNBNUY7JyAvPgo8cmVjdCB4PScxMTcuMjYnIHk9JzIzNS42OCcgd2lkdGg9JzI0My4wMycgaGVpZ2h0PSc0LjEwJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAxLjE2OyBzdHJva2U6IG5vbmU7IHN0cm9rZS1saW5lY2FwOiBidXR0OyBzdHJva2UtbGluZWpvaW46IG1pdGVyOyBmaWxsOiAjQzlBMDRGOycgLz4KPHJlY3QgeD0nMTE3LjI2JyB5PScyMzEuNTgnIHdpZHRoPSc1OS4wMicgaGVpZ2h0PSc0LjEwJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAxLjE2OyBzdHJva2U6IG5vbmU7IHN0cm9rZS1saW5lY2FwOiBidXR0OyBzdHJva2UtbGluZWpvaW46IG1pdGVyOyBmaWxsOiAjMUUzQTVGOycgLz4KPC9nPgo8ZyBjbGlwLXBhdGg9J3VybCgjY3BNQzR3TUh3MU56WXVNREI4TUM0d01Id3pNVEl1TURBPSknPgo8cG9seWxpbmUgcG9pbnRzPScxMTcuMjYsMjQyLjcxIDExNy4yNiw1Ljk4ICcgc3R5bGU9J3N0cm9rZS13aWR0aDogMC43NTsgc3Ryb2tlLWxpbmVjYXA6IHNxdWFyZTsnIC8+Cjx0ZXh0IHg9JzExMS44OCcgeT0nMjM5LjYyJyB0ZXh0LWFuY2hvcj0nZW5kJyBzdHlsZT0nZm9udC1zaXplOiAxMS4wMHB4OyBmb250LWZhbWlseTogIkFyaWFsIjsnIHRleHRMZW5ndGg9JzE4LjM0cHgnIGxlbmd0aEFkanVzdD0nc3BhY2luZ0FuZEdseXBocyc+QmFsaTwvdGV4dD4KPHRleHQgeD0nMTExLjg4JyB5PScyMjcuOTAnIHRleHQtYW5jaG9yPSdlbmQnIHN0eWxlPSdmb250LXNpemU6IDExLjAwcHg7IGZvbnQtZmFtaWx5OiAiQXJpYWwiOycgdGV4dExlbmd0aD0nMzQuOTFweCcgbGVuZ3RoQWRqdXN0PSdzcGFjaW5nQW5kR2x5cGhzJz5CYW50ZW48L3RleHQ+Cjx0ZXh0IHg9JzExMS44OCcgeT0nMjE2LjE4JyB0ZXh0LWFuY2hvcj0nZW5kJyBzdHlsZT0nZm9udC1zaXplOiAxMS4wMHB4OyBmb250LWZhbWlseTogIkFyaWFsIjsnIHRleHRMZW5ndGg9JzkyLjgwcHgnIGxlbmd0aEFkanVzdD0nc3BhY2luZ0FuZEdseXBocyc+U3VsYXdlc2kgVGVuZ2dhcmE8L3RleHQ+Cjx0ZXh0IHg9JzExMS44OCcgeT0nMjA0LjQ2JyB0ZXh0LWFuY2hvcj0nZW5kJyBzdHlsZT0nZm9udC1zaXplOiAxMS4wMHB4OyBmb250LWZhbWlseTogIkFyaWFsIjsnIHRleHRMZW5ndGg9JzM1LjQ3cHgnIGxlbmd0aEFkanVzdD0nc3BhY2luZ0FuZEdseXBocyc+TWFsdWt1PC90ZXh0Pgo8dGV4dCB4PScxMTEuODgnIHk9JzE5Mi43NCcgdGV4dC1hbmNob3I9J2VuZCcgc3R5bGU9J2ZvbnQtc2l6ZTogMTEuMDBweDsgZm9udC1mYW1pbHk6ICJBcmlhbCI7JyB0ZXh0TGVuZ3RoPSc4NC40NHB4JyBsZW5ndGhBZGp1c3Q9J3NwYWNpbmdBbmRHbHlwaHMnPlN1bGF3ZXNpIFNlbGF0YW48L3RleHQ+Cjx0ZXh0IHg9JzExMS44OCcgeT0nMTgxLjAyJyB0ZXh0LWFuY2hvcj0nZW5kJyBzdHlsZT0nZm9udC1zaXplOiAxMS4wMHB4OyBmb250LWZhbWlseTogIkFyaWFsIjsnIHRleHRMZW5ndGg9JzEwNS45MXB4JyBsZW5ndGhBZGp1c3Q9J3NwYWNpbmdBbmRHbHlwaHMnPktlcC4gQmFuZ2thIEJlbGl0dW5nPC90ZXh0Pgo8dGV4dCB4PScxMTEuODgnIHk9JzE2OS4zMCcgdGV4dC1hbmNob3I9J2VuZCcgc3R5bGU9J2ZvbnQtc2l6ZTogMTEuMDBweDsgZm9udC1mYW1pbHk6ICJBcmlhbCI7JyB0ZXh0TGVuZ3RoPSc1Ni4yM3B4JyBsZW5ndGhBZGp1c3Q9J3NwYWNpbmdBbmRHbHlwaHMnPkphd2EgVGltdXI8L3RleHQ+Cjx0ZXh0IHg9JzExMS44OCcgeT0nMTU3LjU4JyB0ZXh0LWFuY2hvcj0nZW5kJyBzdHlsZT0nZm9udC1zaXplOiAxMS4wMHB4OyBmb250LWZhbWlseTogIkFyaWFsIjsnIHRleHRMZW5ndGg9Jzc4LjM0cHgnIGxlbmd0aEFkanVzdD0nc3BhY2luZ0FuZEdseXBocyc+S2VwdWxhdWFuIFJpYXU8L3RleHQ+Cjx0ZXh0IHg9JzExMS44OCcgeT0nMTQ1Ljg2JyB0ZXh0LWFuY2hvcj0nZW5kJyBzdHlsZT0nZm9udC1zaXplOiAxMS4wMHB4OyBmb250LWZhbWlseTogIkFyaWFsIjsnIHRleHRMZW5ndGg9JzczLjQxcHgnIGxlbmd0aEFkanVzdD0nc3BhY2luZ0FuZEdseXBocyc+U3VsYXdlc2kgQmFyYXQ8L3RleHQ+Cjx0ZXh0IHg9JzExMS44OCcgeT0nMTM0LjE0JyB0ZXh0LWFuY2hvcj0nZW5kJyBzdHlsZT0nZm9udC1zaXplOiAxMS4wMHB4OyBmb250LWZhbWlseTogIkFyaWFsIjsnIHRleHRMZW5ndGg9JzY0LjY3cHgnIGxlbmd0aEFkanVzdD0nc3BhY2luZ0FuZEdseXBocyc+SmF3YSBUZW5nYWg8L3RleHQ+Cjx0ZXh0IHg9JzExMS44OCcgeT0nMTIyLjQyJyB0ZXh0LWFuY2hvcj0nZW5kJyBzdHlsZT0nZm9udC1zaXplOiAxMS4wMHB4OyBmb250LWZhbWlseTogIkFyaWFsIjsnIHRleHRMZW5ndGg9Jzc3LjA5cHgnIGxlbmd0aEFkanVzdD0nc3BhY2luZ0FuZEdseXBocyc+U3VtYXRlcmEgQmFyYXQ8L3RleHQ+Cjx0ZXh0IHg9JzExMS44OCcgeT0nMTEwLjcwJyB0ZXh0LWFuY2hvcj0nZW5kJyBzdHlsZT0nZm9udC1zaXplOiAxMS4wMHB4OyBmb250LWZhbWlseTogIkFyaWFsIjsnIHRleHRMZW5ndGg9JzU1LjA2cHgnIGxlbmd0aEFkanVzdD0nc3BhY2luZ0FuZEdseXBocyc+SmF3YSBCYXJhdDwvdGV4dD4KPHRleHQgeD0nMTExLjg4JyB5PSc5OC45OCcgdGV4dC1hbmNob3I9J2VuZCcgc3R5bGU9J2ZvbnQtc2l6ZTogMTEuMDBweDsgZm9udC1mYW1pbHk6ICJBcmlhbCI7JyB0ZXh0TGVuZ3RoPScyNS4wOXB4JyBsZW5ndGhBZGp1c3Q9J3NwYWNpbmdBbmRHbHlwaHMnPkFjZWg8L3RleHQ+Cjx0ZXh0IHg9JzExMS44OCcgeT0nODcuMjYnIHRleHQtYW5jaG9yPSdlbmQnIHN0eWxlPSdmb250LXNpemU6IDExLjAwcHg7IGZvbnQtZmFtaWx5OiAiQXJpYWwiOycgdGV4dExlbmd0aD0nNzQuMDBweCcgbGVuZ3RoQWRqdXN0PSdzcGFjaW5nQW5kR2x5cGhzJz5TdWxhd2VzaSBVdGFyYTwvdGV4dD4KPHRleHQgeD0nMTExLjg4JyB5PSc3NS41NScgdGV4dC1hbmNob3I9J2VuZCcgc3R5bGU9J2ZvbnQtc2l6ZTogMTEuMDBweDsgZm9udC1mYW1pbHk6ICJBcmlhbCI7JyB0ZXh0TGVuZ3RoPSc4NS42MXB4JyBsZW5ndGhBZGp1c3Q9J3NwYWNpbmdBbmRHbHlwaHMnPkthbGltYW50YW4gVGltdXI8L3RleHQ+Cjx0ZXh0IHg9JzExMS44OCcgeT0nNjMuODMnIHRleHQtYW5jaG9yPSdlbmQnIHN0eWxlPSdmb250LXNpemU6IDExLjAwcHg7IGZvbnQtZmFtaWx5OiAiQXJpYWwiOycgdGV4dExlbmd0aD0nNTcuNTBweCcgbGVuZ3RoQWRqdXN0PSdzcGFjaW5nQW5kR2x5cGhzJz5ES0kgSmFrYXJ0YTwvdGV4dD4KPHRleHQgeD0nMTExLjg4JyB5PSc1Mi4xMScgdGV4dC1hbmNob3I9J2VuZCcgc3R5bGU9J2ZvbnQtc2l6ZTogMTEuMDBweDsgZm9udC1mYW1pbHk6ICJBcmlhbCI7JyB0ZXh0TGVuZ3RoPSc4My4wMnB4JyBsZW5ndGhBZGp1c3Q9J3NwYWNpbmdBbmRHbHlwaHMnPlN1bGF3ZXNpIFRlbmdhaDwvdGV4dD4KPHRleHQgeD0nMTExLjg4JyB5PSc0MC4zOScgdGV4dC1hbmNob3I9J2VuZCcgc3R5bGU9J2ZvbnQtc2l6ZTogMTEuMDBweDsgZm9udC1mYW1pbHk6ICJBcmlhbCI7JyB0ZXh0TGVuZ3RoPSc2OC41M3B4JyBsZW5ndGhBZGp1c3Q9J3NwYWNpbmdBbmRHbHlwaHMnPkRJIFlvZ3lha2FydGE8L3RleHQ+Cjx0ZXh0IHg9JzExMS44OCcgeT0nMjguNjcnIHRleHQtYW5jaG9yPSdlbmQnIHN0eWxlPSdmb250LXNpemU6IDExLjAwcHg7IGZvbnQtZmFtaWx5OiAiQXJpYWwiOycgdGV4dExlbmd0aD0nNDguMzRweCcgbGVuZ3RoQWRqdXN0PSdzcGFjaW5nQW5kR2x5cGhzJz5Hb3JvbnRhbG88L3RleHQ+Cjx0ZXh0IHg9JzExMS44OCcgeT0nMTYuOTUnIHRleHQtYW5jaG9yPSdlbmQnIHN0eWxlPSdmb250LXNpemU6IDExLjAwcHg7IGZvbnQtZmFtaWx5OiAiQXJpYWwiOycgdGV4dExlbmd0aD0nODUuMDNweCcgbGVuZ3RoQWRqdXN0PSdzcGFjaW5nQW5kR2x5cGhzJz5LYWxpbWFudGFuIFV0YXJhPC90ZXh0Pgo8cG9seWxpbmUgcG9pbnRzPScxMTQuMjcsMjM1LjY4IDExNy4yNiwyMzUuNjggJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAwLjY0OyBzdHJva2UtbGluZWNhcDogYnV0dDsnIC8+Cjxwb2x5bGluZSBwb2ludHM9JzExNC4yNywyMjMuOTYgMTE3LjI2LDIyMy45NiAnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDAuNjQ7IHN0cm9rZS1saW5lY2FwOiBidXR0OycgLz4KPHBvbHlsaW5lIHBvaW50cz0nMTE0LjI3LDIxMi4yNCAxMTcuMjYsMjEyLjI0ICcgc3R5bGU9J3N0cm9rZS13aWR0aDogMC42NDsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7JyAvPgo8cG9seWxpbmUgcG9pbnRzPScxMTQuMjcsMjAwLjUyIDExNy4yNiwyMDAuNTIgJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAwLjY0OyBzdHJva2UtbGluZWNhcDogYnV0dDsnIC8+Cjxwb2x5bGluZSBwb2ludHM9JzExNC4yNywxODguODAgMTE3LjI2LDE4OC44MCAnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDAuNjQ7IHN0cm9rZS1saW5lY2FwOiBidXR0OycgLz4KPHBvbHlsaW5lIHBvaW50cz0nMTE0LjI3LDE3Ny4wOCAxMTcuMjYsMTc3LjA4ICcgc3R5bGU9J3N0cm9rZS13aWR0aDogMC42NDsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7JyAvPgo8cG9seWxpbmUgcG9pbnRzPScxMTQuMjcsMTY1LjM2IDExNy4yNiwxNjUuMzYgJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAwLjY0OyBzdHJva2UtbGluZWNhcDogYnV0dDsnIC8+Cjxwb2x5bGluZSBwb2ludHM9JzExNC4yNywxNTMuNjQgMTE3LjI2LDE1My42NCAnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDAuNjQ7IHN0cm9rZS1saW5lY2FwOiBidXR0OycgLz4KPHBvbHlsaW5lIHBvaW50cz0nMTE0LjI3LDE0MS45MiAxMTcuMjYsMTQxLjkyICcgc3R5bGU9J3N0cm9rZS13aWR0aDogMC42NDsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7JyAvPgo8cG9seWxpbmUgcG9pbnRzPScxMTQuMjcsMTMwLjIwIDExNy4yNiwxMzAuMjAgJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAwLjY0OyBzdHJva2UtbGluZWNhcDogYnV0dDsnIC8+Cjxwb2x5bGluZSBwb2ludHM9JzExNC4yNywxMTguNDggMTE3LjI2LDExOC40OCAnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDAuNjQ7IHN0cm9rZS1saW5lY2FwOiBidXR0OycgLz4KPHBvbHlsaW5lIHBvaW50cz0nMTE0LjI3LDEwNi43NyAxMTcuMjYsMTA2Ljc3ICcgc3R5bGU9J3N0cm9rZS13aWR0aDogMC42NDsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7JyAvPgo8cG9seWxpbmUgcG9pbnRzPScxMTQuMjcsOTUuMDUgMTE3LjI2LDk1LjA1ICcgc3R5bGU9J3N0cm9rZS13aWR0aDogMC42NDsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7JyAvPgo8cG9seWxpbmUgcG9pbnRzPScxMTQuMjcsODMuMzMgMTE3LjI2LDgzLjMzICcgc3R5bGU9J3N0cm9rZS13aWR0aDogMC42NDsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7JyAvPgo8cG9seWxpbmUgcG9pbnRzPScxMTQuMjcsNzEuNjEgMTE3LjI2LDcxLjYxICcgc3R5bGU9J3N0cm9rZS13aWR0aDogMC42NDsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7JyAvPgo8cG9seWxpbmUgcG9pbnRzPScxMTQuMjcsNTkuODkgMTE3LjI2LDU5Ljg5ICcgc3R5bGU9J3N0cm9rZS13aWR0aDogMC42NDsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7JyAvPgo8cG9seWxpbmUgcG9pbnRzPScxMTQuMjcsNDguMTcgMTE3LjI2LDQ4LjE3ICcgc3R5bGU9J3N0cm9rZS13aWR0aDogMC42NDsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7JyAvPgo8cG9seWxpbmUgcG9pbnRzPScxMTQuMjcsMzYuNDUgMTE3LjI2LDM2LjQ1ICcgc3R5bGU9J3N0cm9rZS13aWR0aDogMC42NDsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7JyAvPgo8cG9seWxpbmUgcG9pbnRzPScxMTQuMjcsMjQuNzMgMTE3LjI2LDI0LjczICcgc3R5bGU9J3N0cm9rZS13aWR0aDogMC42NDsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7JyAvPgo8cG9seWxpbmUgcG9pbnRzPScxMTQuMjcsMTMuMDEgMTE3LjI2LDEzLjAxICcgc3R5bGU9J3N0cm9rZS13aWR0aDogMC42NDsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7JyAvPgo8cG9seWxpbmUgcG9pbnRzPScxMTcuMjYsMjQyLjcxIDU1OC4wNywyNDIuNzEgJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAwLjc1OyBzdHJva2UtbGluZWNhcDogc3F1YXJlOycgLz4KPHBvbHlsaW5lIHBvaW50cz0nMTE3LjI2LDI0NS43MCAxMTcuMjYsMjQyLjcxICcgc3R5bGU9J3N0cm9rZS13aWR0aDogMC42NDsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7JyAvPgo8cG9seWxpbmUgcG9pbnRzPScyMDguNjMsMjQ1LjcwIDIwOC42MywyNDIuNzEgJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAwLjY0OyBzdHJva2UtbGluZWNhcDogYnV0dDsnIC8+Cjxwb2x5bGluZSBwb2ludHM9JzMwMC4wMCwyNDUuNzAgMzAwLjAwLDI0Mi43MSAnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDAuNjQ7IHN0cm9rZS1saW5lY2FwOiBidXR0OycgLz4KPHBvbHlsaW5lIHBvaW50cz0nMzkxLjM2LDI0NS43MCAzOTEuMzYsMjQyLjcxICcgc3R5bGU9J3N0cm9rZS13aWR0aDogMC42NDsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7JyAvPgo8cG9seWxpbmUgcG9pbnRzPSc0ODIuNzMsMjQ1LjcwIDQ4Mi43MywyNDIuNzEgJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAwLjY0OyBzdHJva2UtbGluZWNhcDogYnV0dDsnIC8+Cjx0ZXh0IHg9JzExNy4yNicgeT0nMjU1Ljk3JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBzdHlsZT0nZm9udC1zaXplOiAxMS4wMHB4OyBmb250LWZhbWlseTogIkFyaWFsIjsnIHRleHRMZW5ndGg9JzYuMTJweCcgbGVuZ3RoQWRqdXN0PSdzcGFjaW5nQW5kR2x5cGhzJz4wPC90ZXh0Pgo8dGV4dCB4PScyMDguNjMnIHk9JzI1NS45NycgdGV4dC1hbmNob3I9J21pZGRsZScgc3R5bGU9J2ZvbnQtc2l6ZTogMTEuMDBweDsgZm9udC1mYW1pbHk6ICJBcmlhbCI7JyB0ZXh0TGVuZ3RoPSc2LjEycHgnIGxlbmd0aEFkanVzdD0nc3BhY2luZ0FuZEdseXBocyc+NTwvdGV4dD4KPHRleHQgeD0nMzAwLjAwJyB5PScyNTUuOTcnIHRleHQtYW5jaG9yPSdtaWRkbGUnIHN0eWxlPSdmb250LXNpemU6IDExLjAwcHg7IGZvbnQtZmFtaWx5OiAiQXJpYWwiOycgdGV4dExlbmd0aD0nMTIuMjVweCcgbGVuZ3RoQWRqdXN0PSdzcGFjaW5nQW5kR2x5cGhzJz4xMDwvdGV4dD4KPHRleHQgeD0nMzkxLjM2JyB5PScyNTUuOTcnIHRleHQtYW5jaG9yPSdtaWRkbGUnIHN0eWxlPSdmb250LXNpemU6IDExLjAwcHg7IGZvbnQtZmFtaWx5OiAiQXJpYWwiOycgdGV4dExlbmd0aD0nMTIuMjVweCcgbGVuZ3RoQWRqdXN0PSdzcGFjaW5nQW5kR2x5cGhzJz4xNTwvdGV4dD4KPHRleHQgeD0nNDgyLjczJyB5PScyNTUuOTcnIHRleHQtYW5jaG9yPSdtaWRkbGUnIHN0eWxlPSdmb250LXNpemU6IDExLjAwcHg7IGZvbnQtZmFtaWx5OiAiQXJpYWwiOycgdGV4dExlbmd0aD0nMTIuMjVweCcgbGVuZ3RoQWRqdXN0PSdzcGFjaW5nQW5kR2x5cGhzJz4yMDwvdGV4dD4KPHRleHQgeD0nMzM3LjY3JyB5PScyNjkuNTAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIHN0eWxlPSdmb250LXNpemU6IDExLjUwcHg7IGZvbnQtZmFtaWx5OiAiQXJpYWwiOycgdGV4dExlbmd0aD0nMTU1Ljg4cHgnIGxlbmd0aEFkanVzdD0nc3BhY2luZ0FuZEdseXBocyc+cGVyIDEsMDAwIHBvcHVsYXRpb24vbWVtYmVyczwvdGV4dD4KPHJlY3QgeD0nMTU5LjAzJyB5PScyODMuODcnIHdpZHRoPSczNTcuMjYnIGhlaWdodD0nMjIuMTUnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDEuMTY7IHN0cm9rZTogbm9uZTsgZmlsbDogI0ZGRkZGRjsnIC8+CjxyZWN0IHg9JzE2NS4wMScgeT0nMjg5Ljg1JyB3aWR0aD0nMjMuMDQnIGhlaWdodD0nMTAuMjAnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDEuMTY7IHN0cm9rZTogbm9uZTsgZmlsbDogI0ZGRkZGRjsnIC8+CjxyZWN0IHg9JzE2NS43OCcgeT0nMjkwLjYyJyB3aWR0aD0nMjEuNDknIGhlaWdodD0nOC42NScgc3R5bGU9J3N0cm9rZS13aWR0aDogMS4xNjsgc3Ryb2tlOiBub25lOyBzdHJva2UtbGluZWNhcDogYnV0dDsgc3Ryb2tlLWxpbmVqb2luOiBtaXRlcjsgZmlsbDogI0M5QTA0RjsnIC8+CjxyZWN0IHg9JzQwMS44MicgeT0nMjg5Ljg1JyB3aWR0aD0nMjMuMDQnIGhlaWdodD0nMTAuMjAnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDEuMTY7IHN0cm9rZTogbm9uZTsgZmlsbDogI0ZGRkZGRjsnIC8+CjxyZWN0IHg9JzQwMi41OScgeT0nMjkwLjYyJyB3aWR0aD0nMjEuNDknIGhlaWdodD0nOC42NScgc3R5bGU9J3N0cm9rZS13aWR0aDogMS4xNjsgc3Ryb2tlOiBub25lOyBzdHJva2UtbGluZWNhcDogYnV0dDsgc3Ryb2tlLWxpbmVqb2luOiBtaXRlcjsgZmlsbDogIzFFM0E1RjsnIC8+Cjx0ZXh0IHg9JzE5NC4wMycgeT0nMjk4Ljg5JyBzdHlsZT0nZm9udC1zaXplOiAxMS4wMHB4OyBmb250LWZhbWlseTogIkFyaWFsIjsnIHRleHRMZW5ndGg9JzIwMS44MXB4JyBsZW5ndGhBZGp1c3Q9J3NwYWNpbmdBbmRHbHlwaHMnPkNvbW11bml0eSBoZWFydCBwcmV2YWxlbmNlIChSaXNrZXNkYXMpPC90ZXh0Pgo8dGV4dCB4PSc0MzAuODQnIHk9JzI5OC44OScgc3R5bGU9J2ZvbnQtc2l6ZTogMTEuMDBweDsgZm9udC1mYW1pbHk6ICJBcmlhbCI7JyB0ZXh0TGVuZ3RoPSc3OS40OHB4JyBsZW5ndGhBZGp1c3Q9J3NwYWNpbmdBbmRHbHlwaHMnPkpLTi1zZXJ2ZWQgQU1JPC90ZXh0Pgo8L2c+CjwvZz4KPC9zdmc+Cg==",
+128
+],
+[
+"corded contact before; the link is recorded for ",
+"</td>\n<td style=\"text-align: left;\">Agrees</td>\n",
+"fewer than 10 inpatient episodes in any year",
+128
+],
+[
+"ation recorded for 14.1%; 17.5% in Java against ",
+" in Maluku and Papua; 4.6% at 75 and older</td>\n",
+"4.1% in Kalimantan, and fewer than 10 episodes",
+128
+],
+[
+"rojection of JKN members)\"><img role=\"img\" src=\"",
+"\" class=\"img-fluid quarto-figure quarto-figure-c",
+"data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0nVVRGLTgnID8+CjxzdmcgeG1sbnM9J2h0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnJyB4bWxuczp4bGluaz0naHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluaycgd2lkdGg9JzU3Ni4wMHB0JyBoZWlnaHQ9JzIzMC40MHB0JyB2aWV3Qm94PScwIDAgNTc2LjAwIDIzMC40MCc+CjxnIGNsYXNzPSdzdmdsaXRlJz4KPGRlZnM+CiAgPHN0eWxlIHR5cGU9J3RleHQvY3NzJz48IVtDREFUQVsKICAgIC5zdmdsaXRlIGxpbmUsIC5zdmdsaXRlIHBvbHlsaW5lLCAuc3ZnbGl0ZSBwb2x5Z29uLCAuc3ZnbGl0ZSBwYXRoLCAuc3ZnbGl0ZSByZWN0LCAuc3ZnbGl0ZSBjaXJjbGUgewogICAgICBmaWxsOiBub25lOwogICAgICBzdHJva2U6ICMwMDAwMDA7CiAgICAgIHN0cm9rZS1saW5lY2FwOiByb3VuZDsKICAgICAgc3Ryb2tlLWxpbmVqb2luOiByb3VuZDsKICAgICAgc3Ryb2tlLW1pdGVybGltaXQ6IDEwLjAwOwogICAgfQogICAgLnN2Z2xpdGUgdGV4dCB7CiAgICAgIHdoaXRlLXNwYWNlOiBwcmU7CiAgICB9CiAgICAuc3ZnbGl0ZSBnLmdseXBoZ3JvdXAgcGF0aCB7CiAgICAgIGZpbGw6IGluaGVyaXQ7CiAgICAgIHN0cm9rZTogbm9uZTsKICAgIH0KICBdXT48L3N0eWxlPgo8L2RlZnM+CjxyZWN0IHdpZHRoPScxMDAlJyBoZWlnaHQ9JzEwMCUnIHN0eWxlPSdzdHJva2U6IG5vbmU7IGZpbGw6ICNGRkZGRkY7Jy8+CjxkZWZzPgogIDxjbGlwUGF0aCBpZD0nY3BNQzR3TUh3MU56WXVNREI4TUM0d01Id3lNekF1TkRBPSc+CiAgICA8cmVjdCB4PScwLjAwJyB5PScwLjAwJyB3aWR0aD0nNTc2LjAwJyBoZWlnaHQ9JzIzMC40MCcgLz4KICA8L2NsaXBQYXRoPgo8L2RlZnM+CjxnIGNsaXAtcGF0aD0ndXJsKCNjcE1DNHdNSHcxTnpZdU1EQjhNQzR3TUh3eU16QXVOREE9KSc+CjxyZWN0IHg9JzAuMDAnIHk9Jy0wLjAwMDAwMDAwMDAwMDA1Nycgd2lkdGg9JzU3Ni4wMCcgaGVpZ2h0PScyMzAuNDAnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDEuMTY7IHN0cm9rZTogbm9uZTsgZmlsbDogI0ZGRkZGRjsnIC8+CjwvZz4KPGRlZnM+CiAgPGNsaXBQYXRoIGlkPSdjcE9DNDVOM3cxTlRndU1EZDhOUzQ1T0h3eE9UVXVNakk9Jz4KICAgIDxyZWN0IHg9JzguOTcnIHk9JzUuOTgnIHdpZHRoPSc1NDkuMTAnIGhlaWdodD0nMTg5LjI0JyAvPgogIDwvY2xpcFBhdGg+CjwvZGVmcz4KPGcgY2xpcC1wYXRoPSd1cmwoI2NwT0M0NU4zdzFOVGd1TURkOE5TNDVPSHd4T1RVdU1qST0pJz4KPHJlY3QgeD0nOC45NycgeT0nNS45OCcgd2lkdGg9JzU0OS4xMCcgaGVpZ2h0PScxODkuMjQnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDEuMTY7IHN0cm9rZTogbm9uZTsgZmlsbDogI0ZGRkZGRjsnIC8+CjxyZWN0IHg9JzguOTcnIHk9JzYxLjE3JyB3aWR0aD0nMzU5LjY2JyBoZWlnaHQ9Jzc4Ljg1JyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAxLjE2OyBzdHJva2U6IG5vbmU7IHN0cm9rZS1saW5lY2FwOiBidXR0OyBzdHJva2UtbGluZWpvaW46IG1pdGVyOyBmaWxsOiAjMUUzQTVGOycgLz4KPHJlY3QgeD0nMzY4LjYzJyB5PSc2MS4xNycgd2lkdGg9JzE4OS40NCcgaGVpZ2h0PSc3OC44NScgc3R5bGU9J3N0cm9rZS13aWR0aDogMS4xNjsgc3Ryb2tlOiBub25lOyBzdHJva2UtbGluZWNhcDogYnV0dDsgc3Ryb2tlLWxpbmVqb2luOiBtaXRlcjsgZmlsbDogI0M5QTA0RjsnIC8+Cjx0ZXh0IHg9JzE4OC44MCcgeT0nMTA0LjI2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBzdHlsZT0nZm9udC1zaXplOiAxMC4yNHB4OyBmb250LXdlaWdodDogYm9sZDtmaWxsOiAjRkZGRkZGOyBmb250LWZhbWlseTogIkFyaWFsIjsnIHRleHRMZW5ndGg9JzU4LjAwcHgnIGxlbmd0aEFkanVzdD0nc3BhY2luZ0FuZEdseXBocyc+TWFsZTogNjUuNSU8L3RleHQ+Cjx0ZXh0IHg9JzQ2My4zNScgeT0nMTA0LjI2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBzdHlsZT0nZm9udC1zaXplOiAxMC4yNHB4OyBmb250LXdlaWdodDogYm9sZDtmaWxsOiAjRkZGRkZGOyBmb250LWZhbWlseTogIkFyaWFsIjsnIHRleHRMZW5ndGg9JzcwLjUwcHgnIGxlbmd0aEFkanVzdD0nc3BhY2luZ0FuZEdseXBocyc+RmVtYWxlOiAzNC41JTwvdGV4dD4KPC9nPgo8ZyBjbGlwLXBhdGg9J3VybCgjY3BNQzR3TUh3MU56WXVNREI4TUM0d01Id3lNekF1TkRBPSknPgo8cG9seWxpbmUgcG9pbnRzPSc4Ljk3LDE5NS4yMiA4Ljk3LDUuOTggJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAwLjc1OyBzdHJva2UtbGluZWNhcDogc3F1YXJlOycgLz4KPHBvbHlsaW5lIHBvaW50cz0nNS45OCwxMDAuNjAgOC45NywxMDAuNjAgJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAwLjY0OyBzdHJva2UtbGluZWNhcDogYnV0dDsnIC8+Cjxwb2x5bGluZSBwb2ludHM9JzguOTcsMTk1LjIyIDU1OC4wNywxOTUuMjIgJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAwLjc1OyBzdHJva2UtbGluZWNhcDogc3F1YXJlOycgLz4KPHBvbHlsaW5lIHBvaW50cz0nOC45NywxOTguMjEgOC45NywxOTUuMjIgJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAwLjY0OyBzdHJva2UtbGluZWNhcDogYnV0dDsnIC8+Cjxwb2x5bGluZSBwb2ludHM9JzE0Ni4yNCwxOTguMjEgMTQ2LjI0LDE5NS4yMiAnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDAuNjQ7IHN0cm9rZS1saW5lY2FwOiBidXR0OycgLz4KPHBvbHlsaW5lIHBvaW50cz0nMjgzLjUyLDE5OC4yMSAyODMuNTIsMTk1LjIyICcgc3R5bGU9J3N0cm9rZS13aWR0aDogMC42NDsgc3Ryb2tlLWxpbmVjYXA6IGJ1dHQ7JyAvPgo8cG9seWxpbmUgcG9pbnRzPSc0MjAuNzksMTk4LjIxIDQyMC43OSwxOTUuMjIgJyBzdHlsZT0nc3Ryb2tlLXdpZHRoOiAwLjY0OyBzdHJva2UtbGluZWNhcDogYnV0dDsnIC8+Cjxwb2x5bGluZSBwb2ludHM9JzU1OC4wNywxOTguMjEgNTU4LjA3LDE5NS4yMiAnIHN0eWxlPSdzdHJva2Utd2lkdGg6IDAuNjQ7IHN0cm9rZS1saW5lY2FwOiBidXR0OycgLz4KPHRleHQgeD0nOC45NycgeT0nMjA4LjQ3JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBzdHlsZT0nZm9udC1zaXplOiAxMS4wMHB4OyBmb250LWZhbWlseTogIkFyaWFsIjsnIHRleHRMZW5ndGg9JzE1LjkxcHgnIGxlbmd0aEFkanVzdD0nc3BhY2luZ0FuZEdseXBocyc+MCU8L3RleHQ+Cjx0ZXh0IHg9JzE0Ni4yNCcgeT0nMjA4LjQ3JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBzdHlsZT0nZm9udC1zaXplOiAxMS4wMHB4OyBmb250LWZhbWlseTogIkFyaWFsIjsnIHRleHRMZW5ndGg9JzIyLjAzcHgnIGxlbmd0aEFkanVzdD0nc3BhY2luZ0FuZEdseXBocyc+MjUlPC90ZXh0Pgo8dGV4dCB4PScyODMuNTInIHk9JzIwOC40NycgdGV4dC1hbmNob3I9J21pZGRsZScgc3R5bGU9J2ZvbnQtc2l6ZTogMTEuMDBweDsgZm9udC1mYW1pbHk6ICJBcmlhbCI7JyB0ZXh0TGVuZ3RoPScyMi4wM3B4JyBsZW5ndGhBZGp1c3Q9J3NwYWNpbmdBbmRHbHlwaHMnPjUwJTwvdGV4dD4KPHRleHQgeD0nNDIwLjc5JyB5PScyMDguNDcnIHRleHQtYW5jaG9yPSdtaWRkbGUnIHN0eWxlPSdmb250LXNpemU6IDExLjAwcHg7IGZvbnQtZmFtaWx5OiAiQXJpYWwiOycgdGV4dExlbmd0aD0nMjIuMDNweCcgbGVuZ3RoQWRqdXN0PSdzcGFjaW5nQW5kR2x5cGhzJz43NSU8L3RleHQ+Cjx0ZXh0IHg9JzU1OC4wNycgeT0nMjA4LjQ3JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBzdHlsZT0nZm9udC1zaXplOiAxMS4wMHB4OyBmb250LWZhbWlseTogIkFyaWFsIjsnIHRleHRMZW5ndGg9JzI4LjE2cHgnIGxlbmd0aEFkanVzdD0nc3BhY2luZ0FuZEdseXBocyc+MTAwJTwvdGV4dD4KPHRleHQgeD0nMjgzLjUyJyB5PScyMjIuMDEnIHRleHQtYW5jaG9yPSdtaWRkbGUnIHN0eWxlPSdmb250LXNpemU6IDExLjUwcHg7IGZvbnQtZmFtaWx5OiAiQXJpYWwiOycgdGV4dExlbmd0aD0nMzAuNjdweCcgbGVuZ3RoQWRqdXN0PSdzcGFjaW5nQW5kR2x5cGhzJz5TaGFyZTwvdGV4dD4KPC9nPgo8L2c+Cjwvc3ZnPgo=",
+128
+],
+[
+"0-Day Mortality by Age. Unit: Inpatient episodes",
+"\n</figcaption>\n<div aria-describedby=\"tbl-c46-ca",
+". Counts under 10 are shown as &lt;10 and values derived from them as n&lt;10; a further cell is withheld where it would reveal one.",
+128
+],
+[
+"r\" headers=\"Age group\">55-64</td>\n<td class=\"gt_row gt_right\" headers=\"Inpatient episodes\">1,770</td>\n<td class=\"gt_row gt_right\" headers=\"Deaths &lt;=30 days\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"30-day mortality (%)\" style=\"background-color: #DBB19C; color: #000000\">",
+"withheld",
+128
+],
+[
+"yle=\"background-color: #DBB19C; color: #000000\">",
+"</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row ",
+"withheld",
+128
+],
+[
+"0-Day Mortality by Sex. Unit: Inpatient episodes",
+"\n</figcaption>\n<div aria-describedby=\"tbl-c47-ca",
+". Counts under 10 are shown as &lt;10 and values derived from them as n&lt;10; a further cell is withheld where it would reveal one.",
+128
+],
+[
+"\"gt_row gt_right\" headers=\"Deaths &lt;=30 days\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"30-da",
+"withheld",
+128
+],
+[
+"yle=\"background-color: #8F3B17; color: #FFFFFF\">",
+"</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row ",
+"withheld",
+128
+],
+[
+"right gt_striped\" headers=\"Deaths &lt;=30 days\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"withheld",
+128
+],
+[
+"yle=\"background-color: #F6E7DC; color: #000000\">",
+"</td>\n</tr>\n</tbody><tfoot>\n<tr class=\"gt_source",
+"withheld",
+128
+],
+[
+"eveal a hidden count by subtraction as withheld.",
+"</figcaption>\n<div aria-describedby=\"tbl-c62-cap",
+" PCI and CABG are shown together because CABG records fewer than 10 episodes; their count, mean and total equal the row with revascularisation of Table 47, and their median is not available.\n",
+128
+],
+[
+"h>\n</tr>\n</thead>\n<tbody class=\"gt_table_body\">\n",
+"<tr class=\"even\">\n<td class=\"gt_row gt_left gt_s",
+"",
+1024
+],
+[
+"_row gt_left gt_striped\" headers=\"modality\">PCI ",
+")</td>\n<td class=\"gt_row gt_right gt_striped\" he",
+"or CABG (revascularisation",
+128
+],
+[
+"ss=\"gt_row gt_right gt_striped\" headers=\"n_inp\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"751",
+128
+],
+[
+"yle=\"background-color: #D6E3EF; color: #000000\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"41,651,530",
+128
+],
+[
+"_row gt_right gt_striped\" headers=\"median_cost\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"not available",
+128
+],
+[
+"gt_row gt_right gt_striped\" headers=\"total_bil\">",
+"</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row g",
+"3,199",
+128
+],
+[
+"td>\n<td class=\"gt_row gt_right\" headers=\"n_inp\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"mean_",
+"215",
+128
+],
+[
+"by Ward Class (SES proxy). Unit: Unique patients",
+"\n</figcaption>\n<div aria-describedby=\"tbl-c73-ca",
+". Counts under 10 are shown as &lt;10 and values derived from them as n&lt;10; a further cell is withheld where it would reveal one.",
+128
+],
+[
+"0\">15.3</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"kelas_lab\">Unknown</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"wt\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"pct\" style=\"background-color: #EEF3F8; color: #000000\">",
+"n&lt;10",
+128
+],
+[
+"yle=\"background-color: #EEF3F8; color: #000000\">",
+"</td>\n</tr>\n</tbody><tfoot>\n<tr class=\"gt_source",
+"n&lt;10",
+128
+],
+[
+"icator\">Episodes with diagnostic catheterisation",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+" and no intervention",
+128
+],
+[
+"ss=\"gt_row gt_right gt_striped\" headers=\"Value\">",
+"</td>\n</tr>\n</tbody><tfoot>\n<tr class=\"gt_source",
+"215",
+128
+],
+[
+"scharge. Unit: Patients; per cent alive (95% CI)",
+"\n</figcaption>\n<div aria-describedby=\"tbl-k03c-c",
+". The last column pools 2017 to 2019, because single years would reveal fewer than 10 deaths without a death year.",
+128
+],
+[
+"_striped\" headers=\"Five years on, %\">67.1 (55.9 to 76.1)</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Hospital deaths with a death year in the file, %\">",
+"</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_right\" headers=\"Discharge year\">2018</td>\n<td class=\"gt_row gt_right\" headers=\"Patients (sample)\">296</td>\n<td",
+"83.5 (2017-2019 pooled)",
+128
+],
+[
+"spital deaths with a death year in the file, %\">",
+"</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row ",
+"83.5 (2017-2019 pooled)",
+128
+],
+[
+"spital deaths with a death year in the file, %\">",
+"</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row g",
+"83.5 (2017-2019 pooled)",
+128
+],
+[
+"t AMI Admission. Unit: Patients discharged alive",
+"\n</figcaption>\n<div aria-describedby=\"tbl-k09c-c",
+". Counts under 10 are shown as &lt;10 and values derived from them as n&lt;10; a further cell is withheld where it would reveal one.",
+128
+],
+[
+"eaders=\"Island group  Group\">Maluku</td>\n<td class=\"gt_row gt_right\" headers=\"Island group  n\">46</td>\n<td class=\"gt_row gt_right\" headers=\"Island group  re30\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Island group  re365\">39.9 (22.1 to 60.8)</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"",
+"n&lt;10",
+128
+],
+[
+"_right gt_striped\" headers=\"Island group  re30\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+". Unit: Patients alive and still members on day ",
+"\n</figcaption>\n<div aria-describedby=\"tbl-k10b-c",
+"30. Follow-up in primary care is shown with or without a hospital clinic visit (any visit less hospital clinic only), without an interval, because primary care alone rests on fewer than 10 patients in most groups. Papua is withheld (n&lt;10).",
+128
+],
+[
+">\n<th id=\"both\" class=\"gt_col_heading gt_columns_bottom_border gt_right\" data-quarto-table-cell-role=\"th\" style=\"color: #FFFFFF; font-weight: bold\" scope=\"col\">",
+", %</th>\n<th id=\"hosp_only\" class=\"gt_col_heading gt_columns_bottom_border gt_right\" data-quarto-table-cell-role=\"th\" style=\"color: #FFFFFF; font-weight: bold\" ",
+"Primary care, with or without the hospital clinic",
+128
+],
+[
+" bold\" scope=\"col\">Hospital clinic only, %</th>\n",
+"<th id=\"none\" class=\"gt_col_heading gt_columns_b",
+"",
+512
+],
+[
+" class=\"gt_group_heading_row odd\">\n<td colspan=\"",
+"\" id=\"All patients\" class=\"gt_group_heading\" dat",
+"6",
+128
+],
+[
+"=\"gt_row gt_right\" headers=\"All patients  both\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"All p",
+"41.9",
+128
+],
+[
+"</td>\n<td class=\"gt_row gt_right\" headers=\"All patients  hosp_only\">41.4 (38.1 to 44.8)</td>\n",
+"<td class=\"gt_row gt_right\" headers=\"All patients  none\">16.7 (13.7 to 20.1)</td>\n</tr>\n<tr class=\"gt_group_heading_row odd\">\n<td colspan=\"",
+"",
+256
+],
+[
+" class=\"gt_group_heading_row odd\">\n<td colspan=\"",
+"\" id=\"Membership segment\" class=\"gt_group_headin",
+"6",
+128
+],
+[
+" gt_striped\" headers=\"Membership segment  both\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"43.6",
+128
+],
+[
+"</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Membership segment  hosp_only\">41.3 (35.8 to 47.0)</td>\n",
+"<td class=\"gt_row gt_right gt_striped\" headers=\"Membership segment  none\">15.1 (10.7 to 20.9)</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"Me",
+"",
+256
+],
+[
+"ow gt_right\" headers=\"Membership segment  both\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Membe",
+"43.3",
+128
+],
+[
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Membership segment  hosp_only\">41.5 (35.9 to 47.4)</td>\n",
+"<td class=\"gt_row gt_right\" headers=\"Membership segment  none\">15.2 (11.1 to 20.4)</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"M",
+"",
+256
+],
+[
+" gt_striped\" headers=\"Membership segment  both\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"35.9",
+128
+],
+[
+"</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Membership segment  hosp_only\">39.8 (32.0 to 48.1)</td>\n",
+"<td class=\"gt_row gt_right gt_striped\" headers=\"Membership segment  none\">24.3 (17.9 to 32.1)</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"Me",
+"",
+256
+],
+[
+"ow gt_right\" headers=\"Membership segment  both\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Membe",
+"38.1",
+128
+],
+[
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Membership segment  hosp_only\">42.8 (34.2 to 51.8)</td>\n",
+"<td class=\"gt_row gt_right\" headers=\"Membership segment  none\">19.1 (11.1 to 30.9)</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"M",
+"",
+256
+],
+[
+" gt_striped\" headers=\"Membership segment  both\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"50.4",
+128
+],
+[
+"</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Membership segment  hosp_only\">40.1 (29.1 to 52.3)</td>\n",
+"<td class=\"gt_row gt_right gt_striped\" headers=\"Membership segment  none\">9.5 (5.1 to 17.1)</td>\n</tr>\n<tr class=\"gt_group_heading_row odd\">\n<td colspan=\"",
+"",
+256
+],
+[
+" class=\"gt_group_heading_row odd\">\n<td colspan=\"",
+"\" id=\"Age band\" class=\"gt_group_heading\" data-qu",
+"6",
+128
+],
+[
+"lass=\"gt_row gt_right\" headers=\"Age band  both\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Age b",
+"44.8",
+128
+],
+[
+"=\"Age band  hosp_only\">41.0 (30.9 to 51.9)</td>\n",
+"<td class=\"gt_row gt_right\" headers=\"Age band  n",
+"",
+256
+],
+[
+"w gt_right gt_striped\" headers=\"Age band  both\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"44.0",
+128
+],
+[
+"</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Age band  hosp_only\">38.7 (33.0 to 44.7)</td>\n",
+"<td class=\"gt_row gt_right gt_striped\" headers=\"Age band  none\">17.3 (11.5 to 25.2)</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left\" headers=\"Age band  G",
+"",
+256
+],
+[
+"lass=\"gt_row gt_right\" headers=\"Age band  both\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Age b",
+"41.7",
+128
+],
+[
+"=\"Age band  hosp_only\">45.5 (39.7 to 51.5)</td>\n",
+"<td class=\"gt_row gt_right\" headers=\"Age band  n",
+"",
+256
+],
+[
+"w gt_right gt_striped\" headers=\"Age band  both\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"41.5",
+128
+],
+[
+"</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Age band  hosp_only\">43.3 (36.1 to 50.9)</td>\n",
+"<td class=\"gt_row gt_right gt_striped\" headers=\"Age band  none\">15.2 (11.1 to 20.5)</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left\" headers=\"Age band  G",
+"",
+256
+],
+[
+"lass=\"gt_row gt_right\" headers=\"Age band  both\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Age b",
+"33.6",
+128
+],
+[
+"=\"Age band  hosp_only\">34.3 (24.6 to 45.4)</td>\n",
+"<td class=\"gt_row gt_right\" headers=\"Age band  n",
+"",
+256
+],
+[
+" class=\"gt_group_heading_row odd\">\n<td colspan=\"",
+"\" id=\"Island group\" class=\"gt_group_heading\" dat",
+"6",
+128
+],
+[
+"_right gt_striped\" headers=\"Island group  both\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"47.3",
+128
+],
+[
+"</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Island group  hosp_only\">36.1 (25.7 to 48.1)</td>\n",
+"<td class=\"gt_row gt_right gt_striped\" headers=\"Island group  none\">16.6 (8.5 to 29.8)</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"Island gr",
+"",
+256
+],
+[
+"=\"gt_row gt_right\" headers=\"Island group  both\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Islan",
+"41.1",
+128
+],
+[
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Island group  hosp_only\">44.8 (40.6 to 49.2)</td>\n",
+"<td class=\"gt_row gt_right\" headers=\"Island group  none\">14.1 (11.4 to 17.4)</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"Island ",
+"",
+256
+],
+[
+"_right gt_striped\" headers=\"Island group  both\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"28.2",
+128
+],
+[
+"</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Island group  hosp_only\">40.4 (28.4 to 53.7)</td>\n",
+"<td class=\"gt_row gt_right gt_striped\" headers=\"Island group  none\">31.4 (17.4 to 49.9)</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left\" headers=\"Island g",
+"",
+256
+],
+[
+"=\"gt_row gt_right\" headers=\"Island group  both\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Islan",
+"23.1",
+128
+],
+[
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Island group  hosp_only\">24.9 (11.9 to 44.8)</td>\n",
+"<td class=\"gt_row gt_right\" headers=\"Island group  none\">52.0 (31.7 to 71.7)</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"Island ",
+"",
+256
+],
+[
+"ight gt_striped\" headers=\"Island group  op_any\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"_right gt_striped\" headers=\"Island group  both\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Island group  hosp_only\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Island group  none\">",
+"n&lt;10",
+256
+],
+[
+"_right gt_striped\" headers=\"Island group  none\">",
+"</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row g",
+"n&lt;10",
+128
+],
+[
+"=\"gt_row gt_right\" headers=\"Island group  both\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Islan",
+"41.1",
+128
+],
+[
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Island group  hosp_only\">43.7 (31.5 to 56.7)</td>\n",
+"<td class=\"gt_row gt_right\" headers=\"Island group  none\">15.2 (9.1 to 24.5)</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"Island g",
+"",
+256
+],
+[
+"_right gt_striped\" headers=\"Island group  both\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"47.6",
+128
+],
+[
+"</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Island group  hosp_only\">33.1 (26.5 to 40.4)</td>\n",
+"<td class=\"gt_row gt_right gt_striped\" headers=\"Island group  none\">19.3 (11.4 to 30.6)</td>\n</tr>\n<tr class=\"gt_group_heading_row odd\">\n<td colspan=\"",
+"",
+256
+],
+[
+" class=\"gt_group_heading_row odd\">\n<td colspan=\"",
+"\" id=\"Year of discharge\" class=\"gt_group_heading",
+"6",
+128
+],
+[
+"row gt_right\" headers=\"Year of discharge  both\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Year ",
+"13.8",
+128
+],
+[
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Year of discharge  hosp_only\">50.7 (43.1 to 58.3)</td>\n",
+"<td class=\"gt_row gt_right\" headers=\"Year of discharge  none\">35.5 (28.6 to 43.0)</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"Yea",
+"",
+256
+],
+[
+"t gt_striped\" headers=\"Year of discharge  both\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"34.2",
+128
+],
+[
+"</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Year of discharge  hosp_only\">47.8 (37.1 to 58.7)</td>\n",
+"<td class=\"gt_row gt_right gt_striped\" headers=\"Year of discharge  none\">18.0 (10.9 to 28.3)</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left\" headers=\"Ye",
+"",
+256
+],
+[
+"row gt_right\" headers=\"Year of discharge  both\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Year ",
+"45.2",
+128
+],
+[
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Year of discharge  hosp_only\">38.1 (29.3 to 47.9)</td>\n",
+"<td class=\"gt_row gt_right\" headers=\"Year of discharge  none\">16.7 (10.9 to 24.8)</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"Yea",
+"",
+256
+],
+[
+"t gt_striped\" headers=\"Year of discharge  both\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"50.1",
+128
+],
+[
+"</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Year of discharge  hosp_only\">38.9 (30.3 to 48.3)</td>\n",
+"<td class=\"gt_row gt_right gt_striped\" headers=\"Year of discharge  none\">11.0 (6.8 to 17.4)</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left\" headers=\"Yea",
+"",
+256
+],
+[
+"row gt_right\" headers=\"Year of discharge  both\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Year ",
+"45.8",
+128
+],
+[
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Year of discharge  hosp_only\">42.5 (32.4 to 53.2)</td>\n",
+"<td class=\"gt_row gt_right\" headers=\"Year of discharge  none\">11.7 (5.1 to 24.6)</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"Year",
+"",
+256
+],
+[
+"t gt_striped\" headers=\"Year of discharge  both\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"48.0",
+128
+],
+[
+"</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Year of discharge  hosp_only\">31.6 (22.1 to 43.0)</td>\n",
+"<td class=\"gt_row gt_right gt_striped\" headers=\"Year of discharge  none\">20.4 (7.7 to 43.9)</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left\" headers=\"Yea",
+"",
+256
+],
+[
+"row gt_right\" headers=\"Year of discharge  both\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Year ",
+"46.9",
+128
+],
+[
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Year of discharge  hosp_only\">39.1 (30.5 to 48.4)</td>\n",
+"<td class=\"gt_row gt_right\" headers=\"Year of discharge  none\">14.0 (8.2 to 23.0)</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"Year",
+"",
+256
+],
+[
+"t gt_striped\" headers=\"Year of discharge  both\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"50.6",
+128
+],
+[
+"</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Year of discharge  hosp_only\">40.9 (33.8 to 48.5)</td>\n",
+"<td class=\"gt_row gt_right gt_striped\" headers=\"Year of discharge  none\">8.5 (5.3 to 13.4)</td>\n</tr>\n</tbody><tfoot>\n<tr class=\"gt_sourcenotes odd\">\n<td colspa",
+"",
+256
+],
+[
+"t>\n<tr class=\"gt_sourcenotes odd\">\n<td colspan=\"",
+"\" class=\"gt_sourcenote\">Source: BPJS Kesehatan S",
+"6",
+128
+],
+[
+" Live Discharge. Unit: Patients discharged alive",
+"\n</figcaption>\n<div aria-describedby=\"tbl-k11-ca",
+". Counts under 10 are shown as &lt;10 and values derived from them as n&lt;10; a further cell is withheld where it would reveal one.",
+128
+],
+[
+" gt_left\" headers=\"place\">Chronic-disease programme test (PRB)</td>\n<td class=\"gt_row gt_right\" headers=\"time\">7</td>\n<td class=\"gt_row gt_right\" headers=\"cum\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"at_risk\">2,964</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"place\">Chronic-disease pro",
+"n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"lo\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"hi\">n&lt;10",
+256
+],
+[
+"lass=\"gt_row gt_right gt_striped\" headers=\"cum\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"class=\"gt_row gt_right gt_striped\" headers=\"lo\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"class=\"gt_row gt_right gt_striped\" headers=\"hi\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"</td>\n<td class=\"gt_row gt_right\" headers=\"cum\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"at_ri",
+"n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"lo\">n&lt;10</td>\n<td class=\"gt_row gt_right\" headers=\"hi\">n&lt;10",
+256
+],
+[
+"lass=\"gt_row gt_right gt_striped\" headers=\"cum\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"class=\"gt_row gt_right gt_striped\" headers=\"lo\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"class=\"gt_row gt_right gt_striped\" headers=\"hi\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"rst and Repeat. Unit: Admissions; value (95% CI)",
+"\n</figcaption>\n<div aria-describedby=\"tbl-k13d-c",
+". Counts under 10 are shown as &lt;10 and values derived from them as n&lt;10; a further cell is withheld where it would reveal one.",
+128
+],
+[
+"aders=\"Sampled deaths, stay of 30 days or less\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Died ",
+"withheld",
+128
+],
+[
+"ions\">Repeat admission</td>\n<td class=\"gt_row gt_right\" headers=\"Sampled\">48</td>\n<td class=\"gt_row gt_right\" headers=\"Sampled deaths, stay of 30 days or less\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Died in hospital, stay of 30 days or less, %\">",
+"&lt;10",
+128
+],
+[
+"=\"Died in hospital, stay of 30 days or less, %\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Died ",
+"n&lt;10",
+128
+],
+[
+"_right\" headers=\"Died in hospital, any stay, %\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Readm",
+"n&lt;10",
+128
+],
+[
+"t_right\" headers=\"Readmitted within 30 days, %\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Repea",
+"n&lt;10",
+128
+],
+[
+"aders=\"Sampled deaths, stay of 30 days or less\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"withheld",
+128
+],
+[
+"</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Sampled\">22</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Sampled deaths, stay of 30 days or less\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Died in hospital, stay of 30 days or less, %\"></td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Died i",
+"&lt;10",
+128
+],
+[
+"aders=\"Sampled deaths, stay of 30 days or less\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Died ",
+"withheld",
+128
+],
+[
+"ions\">Repeat admission</td>\n<td class=\"gt_row gt_right\" headers=\"Sampled\">27</td>\n<td class=\"gt_row gt_right\" headers=\"Sampled deaths, stay of 30 days or less\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Died in hospital, stay of 30 days or less, %\"></td>\n<td class=\"gt_row gt_right\" headers=\"Died in hospital, any stay, ",
+"&lt;10",
+128
+],
+[
+"aders=\"Sampled deaths, stay of 30 days or less\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"withheld",
+128
+],
+[
+"</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Sampled\">60</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Sampled deaths, stay of 30 days or less\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Died in hospital, stay of 30 days or less, %\">",
+"&lt;10",
+128
+],
+[
+"=\"Died in hospital, stay of 30 days or less, %\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"triped\" headers=\"Died in hospital, any stay, %\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"striped\" headers=\"Readmitted within 30 days, %\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"aders=\"Sampled deaths, stay of 30 days or less\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Died ",
+"withheld",
+128
+],
+[
+"ions\">Repeat admission</td>\n<td class=\"gt_row gt_right\" headers=\"Sampled\">42</td>\n<td class=\"gt_row gt_right\" headers=\"Sampled deaths, stay of 30 days or less\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Died in hospital, stay of 30 days or less, %\">",
+"&lt;10",
+128
+],
+[
+"=\"Died in hospital, stay of 30 days or less, %\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Died ",
+"n&lt;10",
+128
+],
+[
+"_right\" headers=\"Died in hospital, any stay, %\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Readm",
+"n&lt;10",
+128
+],
+[
+"t_right\" headers=\"Readmitted within 30 days, %\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Repea",
+"n&lt;10",
+128
+],
+[
+"aders=\"Sampled deaths, stay of 30 days or less\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"withheld",
+128
+],
+[
+"</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Sampled\">47</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Sampled deaths, stay of 30 days or less\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Died in hospital, stay of 30 days or less, %\">",
+"&lt;10",
+128
+],
+[
+"=\"Died in hospital, stay of 30 days or less, %\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"triped\" headers=\"Died in hospital, any stay, %\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"striped\" headers=\"Readmitted within 30 days, %\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"aders=\"Sampled deaths, stay of 30 days or less\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Died ",
+"withheld",
+128
+],
+[
+"ons\">Repeat admission</td>\n<td class=\"gt_row gt_right\" headers=\"Sampled\">100</td>\n<td class=\"gt_row gt_right\" headers=\"Sampled deaths, stay of 30 days or less\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Died in hospital, stay of 30 days or less, %\">",
+"&lt;10",
+128
+],
+[
+"=\"Died in hospital, stay of 30 days or less, %\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Died ",
+"n&lt;10",
+128
+],
+[
+"_right\" headers=\"Died in hospital, any stay, %\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Readm",
+"n&lt;10",
+128
+],
+[
+"t_right\" headers=\"Readmitted within 30 days, %\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Repea",
+"n&lt;10",
+128
+],
+[
+"missions\">All admissions</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Sampled\">281</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Sampled deaths\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Died in hospital, stay of 30 days or less, %\">3.7 (1.6 to 8.3)</td>\n<td class=\"gt_row gt_right gt_striped\"",
+"withheld",
+128
+],
+[
+"w gt_right gt_striped\" headers=\"Sampled deaths\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"&lt;10",
+128
+],
+[
+"lass=\"gt_row gt_right\" headers=\"Sampled deaths\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Died ",
+"withheld",
+128
+],
+[
+"lass=\"gt_row gt_right\" headers=\"Sampled deaths\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Died ",
+"&lt;10",
+128
+],
+[
+"=\"Died in hospital, stay of 30 days or less, %\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Readm",
+"n&lt;10",
+128
+],
+[
+"w gt_left\" headers=\"Admissions\">All admissions</td>\n<td class=\"gt_row gt_right\" headers=\"Sampled\">843</td>\n<td class=\"gt_row gt_right\" headers=\"Sampled deaths\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Died in hospital, stay of 30 days or less, %\">11.0 (5.9 to 19.6)</td>\n<td class=\"gt_row gt_right\" headers=\"Readmitted",
+"withheld",
+128
+],
+[
+"lass=\"gt_row gt_right\" headers=\"Sampled deaths\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Died ",
+"&lt;10",
+128
+],
+[
+"=\"Died in hospital, stay of 30 days or less, %\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Readm",
+"n&lt;10",
+128
+],
+[
+"w gt_right gt_striped\" headers=\"Sampled deaths\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"withheld",
+128
+],
+[
+"w gt_right gt_striped\" headers=\"Sampled deaths\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"&lt;10",
+128
+],
+[
+"=\"Died in hospital, stay of 30 days or less, %\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"ence intervals from the survey design, weighted.",
+"</td>\n</tr>\n</tfoot>\n\n</table>\n\n</div>\n</div>\n<d",
+" Counts under 10 are shown as &lt;10 and values derived from them as n&lt;10; a further cell is withheld where it would reveal one.",
+128
+],
+[
+"ients and Outcomes. Unit: First admissions 2018-",
+"\n</figcaption>\n<div aria-describedby=\"tbl-l04r-c",
+"2023. Counts under 10 are shown as &lt;10 and values derived from them as n&lt;10; a further cell is withheld where it would reveal one.",
+128
+],
+[
+"lass=\"gt_row gt_right\" headers=\"mean_age\">61.2</td>\n<td class=\"gt_row gt_right\" headers=\"htn_pct\">59.5</td>\n<td class=\"gt_row gt_right\" headers=\"cond_last_pct\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"mort30\">9.7 (4.5 to 19.7)</td>\n<td class=\"gt_row gt_right\" headers=\"surv1\">77.3 (59.7 to 87.9)</td>\n<td class=\"gt_row",
+"n&lt;10",
+128
+],
+[
+">\n<td class=\"gt_row gt_right\" headers=\"htn_pct\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"cond_",
+"n&lt;10",
+128
+],
+[
+"class=\"gt_row gt_right\" headers=\"cond_last_pct\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"mort3",
+"n&lt;10",
+128
+],
+[
+"d>\n<td class=\"gt_row gt_right\" headers=\"mort30\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"surv1",
+"n&lt;10",
+128
+],
+[
+"td>\n<td class=\"gt_row gt_right\" headers=\"surv1\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"re30\"",
+"n&lt;10",
+128
+],
+[
+"/td>\n<td class=\"gt_row gt_right\" headers=\"re30\">",
+"</td>\n</tr>\n</tbody><tfoot>\n<tr class=\"gt_source",
+"n&lt;10",
+128
+],
+[
+"it: First admissions, weighted per cent (95% CI)",
+"\n</figcaption>\n<div aria-describedby=\"tbl-l04t-c",
+". Pathways E and F are shown together, without an interval, because pathway F rests on fewer than 10 admissions in every year.",
+128
+],
+[
+"color: #FFFFFF; font-weight: bold\" scope=\"col\">E",
+" closure</th>\n</tr>\n</thead>\n<tbody class=\"gt_ta",
+" or F. Referred by primary care or other",
+512
+],
+[
+" gt_left\" headers=\"E. Referred by primary care\">",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_rig",
+"19.4</td>\n",
+256
+],
+[
+"_striped\" headers=\"E. Referred by primary care\">",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_righ",
+"21.1</td>\n",
+256
+],
+[
+"left\" headers=\"E. Referred by primary care\">20.1",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_rig",
+"</td>\n",
+256
+],
+[
+"_striped\" headers=\"E. Referred by primary care\">",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_righ",
+"20.1</td>\n",
+256
+],
+[
+" gt_left\" headers=\"E. Referred by primary care\">",
+"</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_rig",
+"18.9</td>\n",
+256
+],
+[
+"iped\" headers=\"E. Referred by primary care\">25.5",
+"</tr>\n</tbody><tfoot>\n<tr class=\"gt_sourcenotes ",
+"</td>\n",
+256
+],
+[
+"t>\n<tr class=\"gt_sourcenotes odd\">\n<td colspan=\"",
+"\" class=\"gt_sourcenote\">Source: BPJS Kesehatan S",
+"6",
+128
+],
+[
+"\"Pathway\">D. Risk managed, control lapsed</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"q_rel\">2</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"n\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"pct\">",
+"withheld",
+128
+],
+[
+"lass=\"gt_row gt_right gt_striped\" headers=\"pct\">",
+"</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row g",
+"withheld",
+128
+],
+[
+">3</td>\n<td class=\"gt_row gt_right\" headers=\"n\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"pct\">",
+"&lt;10",
+128
+],
+[
+"</td>\n<td class=\"gt_row gt_right\" headers=\"pct\">",
+"</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row ",
+"n&lt;10",
+128
+],
+[
+"riped\" headers=\"Pathway\">F. Other closure</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"q_rel\">1</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"n\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"pct\">",
+"&lt;10",
+128
+],
+[
+"lass=\"gt_row gt_right gt_striped\" headers=\"pct\">",
+"</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row g",
+"n&lt;10",
+128
+],
+[
+">2</td>\n<td class=\"gt_row gt_right\" headers=\"n\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"pct\">",
+"&lt;10",
+128
+],
+[
+"</td>\n<td class=\"gt_row gt_right\" headers=\"pct\">",
+"</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row ",
+"n&lt;10",
+128
+],
+[
+" class=\"gt_row gt_right gt_striped\" headers=\"n\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"&lt;10",
+128
+],
+[
+"lass=\"gt_row gt_right gt_striped\" headers=\"pct\">",
+"</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row g",
+"n&lt;10",
+128
+],
+[
+">4</td>\n<td class=\"gt_row gt_right\" headers=\"n\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"pct\">",
+"&lt;10",
+128
+],
+[
+"</td>\n<td class=\"gt_row gt_right\" headers=\"pct\">",
+"</td>\n</tr>\n</tbody><tfoot>\n<tr class=\"gt_source",
+"n&lt;10",
+128
+],
+[
+"ted visit in three or four of the four quarters.",
+"</td>\n</tr>\n</tfoot>\n\n</table>\n\n</div>\n</div>\n</",
+" Counts under 10 are shown as &lt;10 and values derived from them as n&lt;10; a further cell is withheld where it would reveal one.",
+128
+],
+[
+"ns 2016-2023; rates 2017-2023; estimate (95% CI)",
+"\n</figcaption>\n<div aria-describedby=\"tbl-m01-ca",
+". Counts under 10 are shown as &lt;10 and values derived from them as n&lt;10; a further cell is withheld where it would reveal one.",
+128
+],
+[
+"=\"gt_row gt_right gt_striped\" headers=\"Island group  back_any30\">46.3 (34.2 to 58.8)</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Island group  revasc\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Island group  los_mean\">3.9</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"Island group  mort30\">6.9",
+"n&lt;10",
+128
+],
+[
+"gt_row gt_right\" headers=\"Island group  revasc\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Islan",
+"n&lt;10",
+128
+],
+[
+"=\"gt_row gt_right\" headers=\"Island group  re30\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Islan",
+"n&lt;10",
+128
+],
+[
+"gt_row gt_right\" headers=\"Island group  revasc\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Islan",
+"n&lt;10",
+128
+],
+[
+"_right gt_striped\" headers=\"Island group  re30\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"ight gt_striped\" headers=\"Island group  revasc\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"ight gt_striped\" headers=\"Island group  mort30\">",
+"</td>\n<td class=\"gt_row gt_right gt_striped\" hea",
+"n&lt;10",
+128
+],
+[
+"right gt_striped\" headers=\"Island group  surv1\">",
+"</td>\n</tr>\n</tbody><tfoot>\n<tr class=\"gt_source",
+"n&lt;10",
+128
+],
+[
+" Patients who died at the first admission, 2016-",
+"\n</figcaption>\n<div aria-describedby=\"tbl-m09-ca",
+"2023. The four segments other than the centrally subsidised segment are shown together, because single segments would reveal fewer than 10 deaths without a death year.",
+128
+],
+[
+"ow gt_left\" headers=\"Membership segment  group\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Membe",
+"Other segments",
+128
+],
+[
+" gt_right\" headers=\"Membership segment  deaths\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Membe",
+"255",
+128
+],
+[
+"\" headers=\"Membership segment  with_death_year\">",
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Membe",
+"245",
+128
+],
+[
+"</td>\n<td class=\"gt_row gt_right\" headers=\"Membership segment  pct\">",
+"</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"Membership segment  group\">Subsidised, central</td>\n<td class=\"gt_row gt_right gt_striped\"",
+"96.1</td>\n",
+2048
+],
+[
+"ed\" headers=\"Membership segment  pct\">71.8</td>\n",
+"</tr>\n<tr class=\"gt_group_heading_row odd\">\n<td ",
+"",
+1024
+],
+[
+"100,000 adult members (95% CI) [sample patients]",
+"\n</figcaption>\n<div aria-describedby=\"tbl-n02-ca",
+". Counts under 10 are shown as &lt;10 and values derived from them as n&lt;10; a further cell is withheld where it would reveal one.",
+128
+],
+[
+".3 to 31.3) [111]</td>\n</tr>\n<tr class=\"odd\">\n<td class=\"gt_row gt_center\" headers=\"group\">Subsidised, regional</td>\n<td class=\"gt_row gt_right\" headers=\"2017\">",
+"]</td>\n<td class=\"gt_row gt_right\" headers=\"2018\">14.6 (5.9 to 23.2) [",
+"n&lt;10 [&lt;10",
+128
+],
+[
+"ow gt_right\" headers=\"2018\">14.6 (5.9 to 23.2) [",
+"]</td>\n<td class=\"gt_row gt_right\" headers=\"2019",
+"withheld",
+128
+],
+[
+"y Segment in Two Periods. Unit: First admissions",
+"\n</figcaption>\n<div aria-describedby=\"tbl-n07-ca",
+". Counts under 10 are shown as &lt;10 and values derived from them as n&lt;10; a further cell is withheld where it would reveal one.",
+128
+],
+[
+"ass=\"gt_row gt_center\" headers=\"segment\">Subsidised, regional</td>\n<td class=\"gt_row gt_right\" headers=\"n\">48</td>\n<td class=\"gt_row gt_right\" headers=\"mort30\">",
+"</td>\n</tr>\n<tr class=\"even\">\n<td class=\"gt_row gt_left gt_striped\" headers=\"period\">2022 to 2023</td>\n<td class=\"gt_row gt_center gt_striped\" headers=\"segment\"",
+"n&lt;10",
+128
+],
+[
+"headers=\"segment\">Subsidised, regional</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"n\">120</td>\n<td class=\"gt_row gt_right gt_striped\" headers=\"mort30\">",
+"</td>\n</tr>\n</tbody><tfoot>\n<tr class=\"gt_sourcenotes odd\">\n<td colspan=\"4\" class=\"gt_sourcenote\">Source: BPJS Kesehatan Sample Data, regular sample (households",
+"n&lt;10",
+128
+]
+]
+}

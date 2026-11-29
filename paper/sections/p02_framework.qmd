@@ -1,0 +1,60 @@
+# Conceptual framework and hypotheses {#sec-framework}
+
+Claims record a person with a heart attack only after the person reaches hospital, the hospital bills JKN and the diagnosis is coded (@fig-framework). Claims therefore reflect four factors: how many people with a heart attack reach hospital, the services patients use, hospital coding and billing, and what claims leave out. The hypotheses specify the patterns expected in claims if the care pathway in @sec-intro-disease plausibly describes care, and where each pattern would appear (@tbl-hypotheses). The hypotheses were written after earlier results from the same data had been seen and organise the eight research questions. The paper states the timing to avoid presenting the hypotheses as stated in advance. Each hypothesis describes an association in claims and makes no claim about cause.
+
+```{r}
+#| label: fig-framework
+#| fig-cap: "**Conceptual framework: the care pathway of a person with a heart attack in JKN, what claims record at each step and what lies outside claims.** The diagram is conceptual and no arrow was estimated. The upper row is the care pathway, the dashed lines lead to what claims record at the step, and the hypotheses H1 to H7 above each step are stated in @tbl-hypotheses. Source: framework developed for this paper from the literature cited in @sec-introduction."
+#| fig-width: 8
+#| fig-height: 5
+# Conceptual diagram of the care pathway and of what claims record at each step. Reads nothing from the data; writes outputs/tables/framework_fig1.csv.
+f_framework()
+```
+
+**The number served should move with access to hospital care and service disruption (H1).** A patient appears in the claims only after reaching a hospital as a JKN member and receiving a diagnosis. The number of patients should therefore rise faster than membership while access to hospital care expands and should fall when services are disrupted. A fall is expected in 2020 and 2021, when admissions for acute coronary syndromes fell by `r N$mafham_fall$text` in England and by `r N$derosa_fall$text` in a week of the first wave in Italy [@mafham2020; @derosa2020], and when cardiovascular claims fell in Indonesia [@nugraheni2023].
+
+**Most patients are expected to arrive through the emergency department, so the referral record should be sparse (H2).** A heart attack is an emergency. Most first admissions should therefore have no recorded referral from primary care, and primary care should record few heart attacks.
+
+**Hospital care should concentrate in hospitals with cardiology capacity and in Java (H3).** Primary angioplasty requires a catheterisation laboratory, and the delay to treatment matters for survival [@keeley2003; @deluca2004]. Revascularisation should therefore be recorded for a minority of admissions and should be rarer in the eastern islands and in the oldest patients.
+
+**H4 proposes that death in hospital rises with age and severity and patients who receive revascularisation die less often.** Older patients and patients with severe illness should die more often. A lower death rate among patients with revascularisation is expected as an association, because patients too ill for the procedure are in the group without revascularisation. Early return to care after discharge should be common at the hospital clinic and rare in primary care, and claims should record readmission within 30 days for a minority of patients [@dharmarajan2013].
+
+**Spending should concentrate in inpatient care, in revascularisation and among a few patients (H5).** Inpatient episodes should account for most of the verified amount of hospital claims, episodes with revascularisation should cost more than episodes without revascularisation, and a small share of patients should account for a large share of the amount.
+
+**Care is expected to be unequal by membership segment and place (H6).** Access to care depends on approachability, availability, affordability and the ability of people to seek and reach care [@levesque2013]. Members of the subsidised segments should therefore be served and admitted less often than other members, and island groups with few hospitals should show lower served rates. A lower served rate may also reflect lower need or later arrival, and claims cannot separate need from access [@hart1971].
+
+**Claims should capture a small part of the community with heart disease (H7).** A national survey reports heart disease among adults who never reach a hospital. The number of patients served by JKN should therefore stay far below the survey prevalence of heart disease, and the ratio of the two should differ by province.
+
+```{r}
+#| label: tbl-hypotheses
+#| tbl-cap: "Hypotheses, expected patterns in claims, where each pattern is read in the paper, and the data that would show the pattern more directly"
+# Table of the seven hypotheses: expected pattern, where it is read in the paper, and the data not yet available. Reads nothing from the data.
+tab(data.frame(
+  Hypothesis = c("H1. The number served moves with access to hospital care and with disruption of services",
+                 "H2. Most patients arrive through the emergency department, so the referral record is thin",
+                 "H3. Hospital care concentrates in hospitals with cardiology capacity and in Java",
+                 "H4. Death in hospital rises with age and severity, and patients with revascularisation die less often",
+                 "H5. Spending concentrates in inpatient care, in revascularisation and in few patients",
+                 "H6. Care is unequal by membership segment and by place",
+                 "H7. Claims reach a small part of the community with heart disease"),
+  `Expected pattern in claims` = c(
+    "The number of patients rises faster than membership, with a fall in 2020 and 2021 and a recovery afterwards",
+    "Most first admissions carry no recorded referral from primary care; few heart attacks are coded in primary care",
+    "Revascularisation recorded for a minority of admissions, rarer in the eastern islands and in the oldest patients",
+    "Higher death rates with age and severity; lower death rates with revascularisation, read as an association; early return to the hospital clinic",
+    "Inpatient episodes carry most of the amount; episodes with revascularisation cost more; a small share of patients carries a large share",
+    "Lower served rates and admission rates in the subsidised segments and in the island groups with few hospitals",
+    "A number of patients far below the survey prevalence of heart disease, and a ratio that differs by province"),
+  `Where the pattern is read` = c("@sec-rq1", "@sec-rq3", "@sec-rq4", "@sec-rq4 and @sec-rq5", "@sec-rq6", "@sec-rq7", "@sec-rq8"),
+  `Data not yet available that would show the pattern` = c(
+    "Time of symptom onset and arrival, and admissions that JKN did not pay",
+    "Mode of arrival (ambulance or own transport) and the first hospital reached",
+    "Distance to the nearest catheterisation laboratory, and procedure codes in place of package descriptions",
+    "Type of infarction (ST-elevation or not), troponin and door-to-balloon time",
+    "Spending outside hospital claims, including medicines under capitation",
+    "Household wealth of each patient and the distance to the nearest hospital",
+    "A survey that follows the same adults into the claims"),
+  check.names = FALSE))
+```
+
+*Note.* H1 to H7 follow the order of the care pathway in @fig-framework. *Source:* this study.

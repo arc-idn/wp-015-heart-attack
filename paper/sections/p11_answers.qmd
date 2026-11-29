@@ -1,0 +1,17 @@
+# Answers to the research questions {#sec-answers}
+
+**RQ1. JKN served `r N$y2024$text` patients in 2024, `r N$fold_24_17$text` times the number of 2017.** The rate per 100,000 members rose from `r N$rate2017$text` to `r N$rate2024$text`, with a fall in 2020 and 2021 (@sec-rq1).
+
+**RQ2. The patients are mostly men aged 40 to 74, concentrated in Java and in the non-worker and self-paying segments.** Of the patients, `r N$male_pct$text` were men, `r N$age_40_74$text` were aged 40 to 74, and `r N$isl_java$text` were in Java (@sec-rq2).
+
+**RQ3. Most patients reach hospital as emergencies, and primary care records few heart attacks.** `r N$route_none$text` of the first admissions have no recorded contact in the month before, and a third followed a year without primary care (@sec-rq3).
+
+**RQ4. Care is mostly outpatient by volume, severe in `r N$sev_sev$text` of the inpatient episodes, and revascularisation is recorded for `r N$rv_all$text`.** Claims record three or more other conditions for one in three patients (@sec-rq4).
+
+**RQ5. About one in nine inpatient episodes ends in death in hospital, and recorded survival is `r N$km1_p$text` one year after the discharge year.** Most returns to care occur at the hospital clinic, and outcomes show no clear change over the years (@sec-rq5).
+
+**RQ6. Spending of the verified amount reached IDR `r N$cost24$text` trillion in 2024.** Inpatient claims carry `r N$cost_inp_share$text`, and the highest 5% of patients carry `r N$par5$text` (@sec-rq6).
+
+**RQ7. Care is unequal by segment and island group.** The served rate per 100,000 members is `r N$seg_nonworker$text` in the non-worker segment and `r N$seg_apbd$text` in the regionally subsidised segment, and early death is highest in the centrally subsidised segment (@sec-rq7).
+
+**RQ8. The patients served are a small fraction of the adults who report heart disease.** In an indicative comparison, the survey figure is `r N$rk_ratio$text` times the cumulative served figure (@sec-rq8).

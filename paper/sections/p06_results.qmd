@@ -1,0 +1,775 @@
+# Results {#sec-results}
+
+## The patients served at a glance {#sec-overview}
+
+**JKN served `r N$y2024$text` patients for acute myocardial infarction in 2024 (weighted), with revascularisation recorded in one in seven admissions.** The weighted number of patients served rose from `r N$y2017$text` in 2017 to `r N$y2024$text` in 2024 (@tbl-headline). Among admissions, `r N$rv_all$text` have a recorded percutaneous coronary intervention or bypass surgery, while `r N$cfr_all$text` end in death in hospital. The verified amount of hospital claims reached IDR `r N$cost24$text` trillion in 2024.
+
+```{r}
+#| label: tbl-headline
+#| tbl-cap: "Headline figures of the paper"
+# Headline table of the paper: one line for each research question. Reads the register of numbers (R/26_numbers.R).
+tab(data.frame(
+  Indicator = c("Patients served in 2024 (weighted)", "Patients served in 2017 (weighted)", "Served rate per 100,000 JKN members, 2024",
+                "Patients in the sample, 2017-2024", "Patients who were ever admitted", "Patients with three or more other recorded conditions",
+                "Inpatient episodes with a recorded revascularisation", "Death in hospital, per inpatient episode",
+                "Alive one year after the discharge year of a first admission", "Readmitted within 30 days of discharge, any cause",
+                "Verified amount of hospital claims, 2024", "Share of the amount carried by the highest 5% of patients",
+                "Served rate per 100,000 members, non-worker segment against regionally subsidised segment", "Heart disease reported by adults in the community, per 1,000"),
+  Value = c(N$y2024$text, N$y2017$text, N$rate2024$text, N$n_pts$text, N$cov_inp$text, N$co_3plus$text, N$rv_all$text, N$cfr_all$text, N$km1_p$text,
+            N$k_re30_p$text, paste0("IDR ", N$cost24$text, " trillion"), N$par5$text, paste0(N$seg_nonworker$text, " against ", N$seg_apbd$text), N$rk_nat$text),
+  check.names = FALSE))
+```
+
+*Note.* Patients are unique persons, weighted using PSTV15. Survival and readmission describe adults' first admissions. FKL48 gives the verified amount of hospital claims. *Source:* BPJS Kesehatan Sample Data (regular sample, 2017 to 2024), Riskesdas 2018 and the present study.
+
+## RQ1: How many people did JKN serve for acute myocardial infarction each year, and how did the number change? {#sec-rq1}
+
+### Patients served per year {#sec-rq1-trend}
+
+**The weighted number of patients served rose `r N$fold_24_17$text`-fold from 2017 to 2024, despite falling in 2020 and 2021.** The number reached `r N$y2019$text` in 2019, then fell to `r N$y2020$text` in 2020 and `r N$y2021$text` in 2021, declines of `r N$fall_2020$text` and `r N$fall_2021$text` against 2019 (@fig-c08). The number recovered to `r N$y2023$text` in 2023 and `r N$y2024$text` in 2024, leaving the 2024 number `r N$gain_24_19$text` higher than the 2019 number. The sample counted `r N$raw17$text` patients in 2017 and `r N$raw24$text` in 2024, while `r N$pct_i22$text` of the sample's patients carry a code for subsequent infarction. The fall in 2020 and 2021 coincides with the pandemic years, when admissions for acute coronary syndromes also fell abroad [@mafham2020; @derosa2020].
+
+```{r}
+#| label: fig-c08
+#| fig-cap: !expr 'paste0("**JKN-Served AMI Patients per Year, by Type.** ", "Unit: unique patients. ", "Weighted unique patients with at least one claim in the year, by type of infarction. ", (CAP))'
+#| fig-width: 12
+#| fig-height: 5.5
+# Pillar A, Total by year: figure of A$year; reads A (built by R/01_clean.R, 02_tables.R, 03_published.R from
+# data/); writes outputs/tables/A1_year_type.csv
+yt <- A$year |>
+  mutate(`Acute MI (I21)` = wt - wt_recur, `Subsequent MI (I22)` = wt_recur) |>
+  select(yr, `Acute MI (I21)`, `Subsequent MI (I22)`) |>
+  tidyr::pivot_longer(-yr, names_to = "type", values_to = "wt") |>
+  mutate(type = factor(type, levels = names(TYPE_COLS))) |>
+  wcsv("A1_year_type")
+ytot <- A$year
+ggplot(yt, aes(yr, wt, fill = type)) +
+  geom_col(width = .72) +
+  geom_text(data = ytot, aes(yr, wt, label = label_number(scale_cut = cut_short_scale())(wt)), vjust = -0.5, size = 2.7, color = NAVY2, fontface = "bold", inherit.aes = FALSE) +
+  scale_fill_manual(values = TYPE_COLS, name = NULL) +
+  yrx() +
+  scale_y_continuous(labels = label_number(scale_cut = cut_short_scale()), expand = expansion(mult = c(0, .1))) +
+  labs(
+    title = "JKN-Served AMI Patients per Year, by Type · Unit: unique patients",
+    subtitle = "Weighted unique patients. The trend rises sharply (especially since 2022), reflecting ageing, risk-factor burden, and expanded JKN referral access.",
+    x = NULL, y = "Patients (weighted)", caption = CAP
+  ) +
+  th()
+```
+
+**The rate per 100,000 members rose from `r N$rate2017$text` in 2017 to `r N$rate2024$text` in 2024 because the number of patients grew faster than membership.** The served rate fell from `r N$rate2019$text` in 2019 to `r N$rate2021$text` in 2021, then rose to `r N$rate2023$text` in 2023 (@fig-c10). JKN membership grew `r N$mem_fold$text`-fold from 2017 to 2024, while the number of patients grew `r N$fold_24_17$text`-fold. Patient numbers therefore grew faster than membership.
+
+```{r}
+#| label: fig-c10
+#| fig-cap: !expr 'paste0("**JKN-Served AMI Rate per 100,000 Members per Year.** ", "Unit: unique patients. ", "Weighted patients per year divided by the national number of JKN members (DJSN). The fall in 2020 and 2021 coincides with the pandemic years. ", (CAP))'
+#| fig-width: 12
+#| fig-height: 5
+# Pillar A, Served rate per 100k JKN (by year): figure of A$prev_rate; reads A (built by R/01_clean.R,
+# 02_tables.R, 03_published.R from data/); writes outputs/tables/A2_prev_rate.csv
+pr <- A$prev_rate |>
+  filter(!is.na(per100k)) |>
+  wcsv("A2_prev_rate")
+ggplot(pr, aes(yr, per100k)) +
+  geom_line(linewidth = 1, color = NAVY) +
+  geom_point(size = 2.3, color = NAVY) +
+  geom_text(aes(label = formatC(per100k, format = "f", digits = 1)), vjust = -0.9, size = 3, color = NAVY2, fontface = "bold") +
+  yrx() +
+  scale_y_continuous(limits = c(0, NA), expand = expansion(mult = c(0, .16))) +
+  labs(
+    title = "JKN-Served AMI Rate per 100,000 Members per Year · Unit: unique patients",
+    subtitle = "Weighted AMI patients per year divided by national JKN members (DJSN denominator). Note: the 2020-2021 dip relates to the COVID-19 pandemic (deferred care).",
+    x = NULL, y = "AMI served per 100,000 members", caption = CAP
+  ) +
+  th()
+```
+
+**Many patients have a first claim in the sample each year.** Of the `r N$y2024$text` patients served in 2024, `r N$new24$text` (`r N$new24_share$text`) had no earlier claim for infarction in the sample (@fig-c12). The rate of first claims per 100,000 members fell from `r N$inc2017$text` in 2017 to `r N$inc2021$text` in 2021, then rose to `r N$inc2024$text` in 2024. The series starts in 2017, so every patient counted in 2017 is new in the series. A first claim in the series does not identify a patient's first heart attack.
+
+```{r}
+#| label: fig-c12
+#| fig-cap: !expr 'paste0("**Served AMI Incidence (New Patients) per 100,000 Members per Year.** ", "Unit: new unique patients. ", "Patients with their first claim in the series in the given year, divided by the national number of JKN members; every patient of 2017 counts as new. ", (CAP))'
+#| fig-width: 12
+#| fig-height: 5
+# Pillar A, Served incidence (new patients per year): figure of A$incidence; reads A (built by R/01_clean.R,
+# 02_tables.R, 03_published.R from data/); writes outputs/tables/A3_incidence.csv
+inc <- A$incidence |>
+  filter(!is.na(per100k)) |>
+  wcsv("A3_incidence")
+ggplot(inc, aes(yr, per100k)) +
+  geom_col(width = .7, fill = ORANGE) +
+  geom_text(aes(label = formatC(per100k, format = "f", digits = 1)), vjust = -0.5, size = 2.9, color = NAVY2, fontface = "bold") +
+  yrx() +
+  scale_y_continuous(limits = c(0, NA), expand = expansion(mult = c(0, .14))) +
+  labs(
+    title = "Served AMI Incidence (New Patients) per 100,000 Members per Year · Unit: new unique patients",
+    subtitle = "Patients with their first AMI claim in the given year (first year observed >= 2016), divided by national JKN members.",
+    x = NULL, y = "New AMI patients per 100,000 members", caption = CAP
+  ) +
+  th()
+```
+
+## RQ2: Who are the patients? {#sec-rq2}
+
+### Age and sex {#sec-rq2-agesex}
+
+**Most patients are men aged 40 to 74 years.** Patients aged 40 to 74 account for `r N$age_40_74$text`, patients under 40 for `r N$age_u40$text`, and patients aged 75 and older for `r N$age_75$text` (@fig-c13). Men make up `r N$male_pct$text` of patients and `r N$gp_male$text` of all members, with representation indices of `r N$repr_male$text` for men and `r N$repr_female$text` for women (@fig-c15). The share of women among patients rises with age, from `r N$fem_u40_share$text` under 40 to `r N$fem_5564_share$text` at 55 to 64 and `r N$fem_75_share$text` at 75 and older. The share of patients aged 75 and older was `r N$age75_2017$text` in 2017 and `r N$age75_2024$text` in 2024.
+
+```{r}
+#| label: fig-c13
+#| fig-cap: !expr 'paste0("**Age Composition of Served AMI Patients per Year.** ", "Unit: unique patients. ", "Share of patients by age group in each year. ", (CAP))'
+#| fig-width: 12
+#| fig-height: 5.5
+# Pillar A, Age by year: figure of A$year_age; reads A (built by R/01_clean.R, 02_tables.R, 03_published.R from
+# data/); writes outputs/tables/A4_year_age.csv
+ya <- A$year_age |>
+  mutate(ageband = factor(ageband, levels = ABLAB)) |>
+  wcsv("A4_year_age")
+ggplot(ya, aes(yr, wt, fill = ageband)) +
+  geom_col(width = .72, position = "fill") +
+  scale_fill_manual(values = ABAND_COLS, name = NULL) +
+  yrx() +
+  scale_y_continuous(labels = percent, expand = c(0, 0)) +
+  guides(fill = guide_legend(nrow = 1)) +
+  labs(
+    title = "Age Composition of Served AMI Patients per Year · Unit: unique patients",
+    subtitle = "Share of patients by age group each year. Burden is concentrated at ages 55-74, with the elderly (75+) share rising as the population ages.",
+    x = NULL, y = "Share", caption = CAP
+  ) +
+  th()
+```
+
+```{r}
+#| label: fig-c15
+#| fig-cap: !expr 'paste0("**Age-Sex Pyramid of Served AMI Patients.** ", "Unit: unique patients. ", "Weighted unique patients by age group and sex. ", (CAP))'
+#| fig-width: 11
+#| fig-height: 5.5
+# Pillar A, Age-sex pyramid: figure of A$pyramid; reads A (built by R/01_clean.R, 02_tables.R, 03_published.R
+# from data/); writes outputs/tables/A5_pyramid.csv
+py <- A$pyramid |>
+  mutate(ageband = factor(ageband, levels = ABLAB), ws = ifelse(sex_lab == "Laki-laki", -wt, wt), sex_lab = enlab(sex_lab)) |>
+  wcsv("A5_pyramid")
+mx <- max(py$wt)
+ggplot(py, aes(ws, ageband, fill = sex_lab)) +
+  geom_col(width = .85) +
+  scale_fill_manual(values = c("Male" = NAVY, "Female" = AMBER), name = NULL) +
+  scale_x_continuous(labels = function(x) label_number(scale_cut = cut_short_scale())(abs(x)), limits = c(-mx, mx)) +
+  labs(
+    title = "Age-Sex Pyramid of Served AMI Patients · Unit: unique patients",
+    subtitle = "Weighted unique patients. AMI is strongly dominated by middle-aged men; women catch up at older ages (post-menopausal).",
+    x = "Patients (weighted)", y = "Age group", caption = CAP
+  ) +
+  th()
+```
+
+### Membership, ward class and place {#sec-rq2-place}
+
+**Patients differ from all members in age, membership segment and island group.** People under 40 make up `r N$pat_u40$text` of patients and `r N$pop_u40$text` of all members, while the shares at ages 55 to 64 are `r N$pat_55_64$text` and `r N$pop_55_64$text`, respectively (@tbl-c07). The non-worker segment accounts for `r N$pat_nonworker$text` of patients and `r N$pop_nonworker$text` of members, the self-paying segment for `r N$pat_pbpu$text` and `r N$pop_pbpu$text`, and the two subsidised segments together for `r N$pat_pbi$text` and `r N$pop_pbi$text`, respectively. The shares for class I wards are `r N$pat_class1$text` of patients and `r N$pop_class1$text` of members.
+
+```{r}
+#| label: tbl-c07
+#| tbl-cap: "AMI Patient Characteristics vs General JKN Population. Unit: Unique patients (%, weighted)"
+# Foundation, Table 1: Patient characteristics (Outpatient / Inpatient / Overall / General Population) (F6):
+# table of A$table1, A$table1_n; reads A (built by R/01_clean.R, 02_tables.R, 03_published.R from data/); writes
+# outputs/tables/F6_table1.csv
+t1 <- A$table1 |>
+  mutate(char = enchar(char), level = enlab(level)) |>
+  wcsv("F6_table1")
+gt::gt(t1, groupname_col = "char") |>
+  gt::cols_label(level = "Category", RJTL = "Outpatient %", RITL = "Inpatient %", Overall = "Overall %", GeneralPop = "General Pop %") |>
+  gt::fmt_number(columns = c(RJTL, RITL, Overall, GeneralPop), decimals = 1) |>
+  gt::sub_missing(columns = everything(), missing_text = "-") |>
+  gt::data_color(columns = Overall, colors = scales::col_numeric(SEQ, domain = NULL)) |>
+  gt::tab_source_note(gt::md(paste0(
+    CAP,
+    " | N: outpatient=", fmt(A$table1_n$raw[A$table1_n$kolom == "RJTL"]),
+    ", inpatient=", fmt(A$table1_n$raw[A$table1_n$kolom == "RITL"]),
+    ", overall=", fmt(A$table1_n$raw[A$table1_n$kolom == "Overall"]),
+    ", general population (sample)=", fmt(A$table1_n$raw[A$table1_n$kolom == "GenPop"]),
+    " | column % computed within each characteristic"
+  ))) |>
+  gfmt()
+```
+
+**Java holds most patients, and Java's three most populous provinces hold half of the patients.** Java has `r N$isl_java$text` of patients and `r N$pop_java$text` of members, while Maluku and Papua have `r N$isl_mp$text` of patients and `r N$pop_mp$text` of members (@fig-c18). Central Java, West Java and East Java account for `r N$prov_top3$text` of the weighted patients (@tbl-c19). Patients live in `r N$prov_n$text` provinces.
+
+```{r}
+#| label: fig-c18
+#| fig-cap: !expr 'paste0("**Distribution of Served AMI Patients by Island.** ", "Unit: unique patients. ", "Weighted unique patients by island group. ", (CAP))'
+#| fig-width: 11
+#| fig-height: 4.6
+# Pillar A, Geography (island & province): figure of A$geo_island; reads A (built by R/01_clean.R, 02_tables.R,
+# 03_published.R from data/); writes outputs/tables/A7_geo_island.csv
+gi <- A$geo_island |>
+  mutate(island = enlab(island), island = fct_reorder(island, wt)) |>
+  wcsv("A7_geo_island")
+ggplot(gi, aes(wt, island, fill = island)) +
+  geom_col(width = .7) +
+  geom_text(aes(label = paste0(fmt(wt), " (", pc1(pct), ")")), hjust = -0.04, size = 3, color = NAVY2, fontface = "bold") +
+  scale_fill_manual(values = ISL_COLS, guide = "none") +
+  scale_x_continuous(labels = label_number(scale_cut = cut_short_scale()), expand = expansion(mult = c(0, .24))) +
+  labs(
+    title = "Distribution of Served AMI Patients by Island · Unit: unique patients",
+    subtitle = "Weighted unique patients. Absolute burden follows population (Java-Sumatra).", x = "Patients (weighted)", y = NULL, caption = CAP
+  ) +
+  th()
+```
+
+## RQ3: How do patients reach hospital, and what care in primary care comes before the admission? {#sec-rq3}
+
+### Primary care codes few heart attacks {#sec-rq3-primary}
+
+**Primary care records few heart attacks, and most patients reach hospital care as emergencies.** Over ten years, the sample records `r N$n_fktp_ami$text` primary-care contacts coded I21 or I22, compared with `r N$n_fktp_ihd$text` contacts with any code from I20 to I25, `r N$fktp_ratio$text` times as many (@fig-c20). Of the patients, `r N$cov_inp$text` were ever admitted, while `r N$cov_out$text` appear only in hospital outpatient care (@tbl-c22).
+
+```{r}
+#| label: fig-c20
+#| fig-cap: !expr 'paste0("**AMI (I21/I22) Contacts at FKTP per Year.** ", "Unit: contacts (sample). ", (paste0("Contacts coded I21 or I22 in primary care, sample counts; ", fmt(A$fktp_note$n), " contacts in 2015-2024, against ", fmt(A$fktp_ihd$n), " contacts coded with any code from I20 to I25.")), " ", (CAP))'
+#| fig-width: 12
+#| fig-height: 5
+# Pillar B, AMI contacts at FKTP per year: figure of A$fktp_ihd, A$fktp_note, A$fktp_year; reads A (built by
+# R/01_clean.R, 02_tables.R, 03_published.R from data/); writes outputs/tables/B1_fktp_year.csv
+fy <- A$fktp_year |> wcsv("B1_fktp_year")
+ggplot(fy, aes(yr, n)) +
+  geom_col(width = .7, fill = GREEN) +
+  geom_text(aes(label = fmt(n)), vjust = -0.5, size = 2.9, color = NAVY2, fontface = "bold") +
+  yrx() +
+  scale_y_continuous(limits = c(0, NA), expand = expansion(mult = c(0, .14))) +
+  labs(
+    title = "AMI (I21/I22) Contacts at FKTP per Year · Unit: contacts (sample)",
+    subtitle = sprintf("Total %s AMI-coded FKTP contacts (2015-2024). Low because AMI is an emergency that goes straight to the FKRTL/ED; for comparison, chronic ischaemic I20-I25 contacts at FKTP = %s.", fmt(A$fktp_note$n), fmt(A$fktp_ihd$n)),
+    x = NULL, y = "AMI FKTP contacts (sample)", caption = CAP
+  ) +
+  th()
+```
+
+### The record of referral {#sec-rq3-referral}
+
+**Referral records are sparse, and almost all recorded referrals for admissions come from other hospitals.** Of the inpatient episodes with a recorded referrer, `r N$ref_hosp$text` name a hospital and `r N$ref_puskesmas$text` name a community health centre (@fig-c34). The share of claims with a primary-care referral number was `r N$link_2018$text` in 2018, `r N$link_2020$text` in 2020 and `r N$link_2024$text` in 2024 (@fig-c36). Almost all links were in outpatient claims. The share of inpatient episodes with a link never reached 1%, while the share of outpatient claims with a link was `r N$gate_out_2018$text` in 2018 and `r N$gate_out_2023$text` in 2023 (@fig-c37). The field therefore measures referral-number recording. The low share for admissions leaves referral status uncertain.
+
+```{r}
+#| label: fig-c34
+#| fig-cap: !expr 'paste0("**Referring Facility Type for AMI Inpatient Care (FKL28).** ", "Unit: inpatient episodes. ", "Facilities named as the referrer of the inpatient episode. ", (CAP))'
+#| fig-width: 11
+#| fig-height: 4.6
+# Pillar D, Referrer type: figure of A$referrer_type; reads A (built by R/01_clean.R, 02_tables.R,
+# 03_published.R from data/); writes outputs/tables/D1_referrer_type.csv
+rt <- A$referrer_type |>
+  filter(raw > 0) |>
+  mutate(perujuk = enlab(perujuk)) |>
+  sdc_fold("raw", "perujuk", "pct") |>   # rule of 10: referrer types under 10 fold into the smallest larger type
+  mutate(perujuk = fct_reorder(perujuk, raw)) |>
+  head(8) |>
+  wcsv("D1_referrer_type")
+ggplot(rt, aes(raw, perujuk, fill = perujuk)) +
+  geom_col(width = .68) +
+  geom_text(aes(label = paste0(fmt(raw), " (", pc1(pct), ")")), hjust = -0.04, size = 3, color = NAVY2, fontface = "bold") +
+  scale_fill_manual(values = setNames(ARCBR[seq_len(nrow(rt))], rev(levels(rt$perujuk)[levels(rt$perujuk) %in% rt$perujuk])), guide = "none") +
+  scale_x_continuous(labels = label_number(scale_cut = cut_short_scale()), expand = expansion(mult = c(0, .22))) +
+  labs(
+    title = "Referring Facility Type for AMI Inpatient Care (FKL28) · Unit: inpatient episodes",
+    subtitle = "Facilities that referred AMI patients to the treating hospital. Puskesmas & other hospitals = tiered pathway.",
+    x = "Inpatient episodes (sample)", y = NULL, caption = CAP
+  ) +
+  th()
+```
+
+```{r}
+#| label: fig-c36
+#| fig-cap: !expr 'paste0("**AMI Claims with an FKTP Referral Link (FKP02) per Year.** ", "Unit: claims. ", "Share of claims that carry a referral number from primary care (field FKP02), by year; the field is partly recorded from 2018. ", (CAP))'
+#| fig-width: 12
+#| fig-height: 4.6
+# Pillar D, Referral via FKTP per year: figure of A$referral_rate_year; reads A (built by R/01_clean.R,
+# 02_tables.R, 03_published.R from data/); writes outputs/tables/D3_referral_rate.csv
+rr <- A$referral_rate_year |>
+  filter(!is.na(pct_via_fktp)) |>
+  wcsv("D3_referral_rate")
+ggplot(rr, aes(yr, pct_via_fktp)) +
+  geom_line(linewidth = 1, color = TEAL) +
+  geom_point(size = 2.1, color = TEAL) +
+  geom_text(aes(label = pc1(pct_via_fktp)), vjust = -0.9, size = 2.9, color = NAVY2, fontface = "bold") +
+  yrx() +
+  scale_y_continuous(limits = c(0, NA), expand = expansion(mult = c(0, .16))) +
+  labs(
+    title = "AMI Claims with an FKTP Referral Link (FKP02) per Year · Unit: claims",
+    subtitle = "Only partially populated (~2018-2023); AMI often enters directly via the ED without tiered referral (emergency).",
+    x = NULL, y = "% claims with FKTP link", caption = CAP
+  ) +
+  th()
+```
+
+```{r}
+#| label: fig-c37
+#| fig-cap: !expr 'paste0("**Recorded Referral Link (FKP02) by Care Setting.** ", "Unit: FKRTL episodes. ", "Share of hospital episodes that carry a referral number, by setting. ", (CAP))'
+#| fig-width: 12
+#| fig-height: 4.6
+# Pillar D, Referral gate by setting (outpatient vs inpatient) (D1): figure of A$ref_gate; reads A (built by
+# R/01_clean.R, 02_tables.R, 03_published.R from data/); writes outputs/tables/D4_ref_gate_setting.csv
+rg <- A$ref_gate |>
+  dplyr::filter(!is.na(pct_gate)) |>
+  mutate(lvl = recode(lvl, out = "Outpatient (RJTL)", inp = "Inpatient (RITL)")) |>
+  wcsv("D4_ref_gate_setting")
+ggplot(rg, aes(yr, pct_gate, color = lvl, group = lvl)) +
+  geom_line(linewidth = 1) +
+  geom_point(size = 2) +
+  geom_text(aes(label = formatC(pct_gate, format = "f", digits = 0)), vjust = -0.7, size = 2.7, color = NAVY2) +
+  scale_color_manual(values = c("Outpatient (RJTL)" = TEAL, "Inpatient (RITL)" = RED), name = NULL) +
+  yrx() +
+  scale_y_continuous(limits = c(0, 100), expand = expansion(mult = c(0, .08))) +
+  labs(
+    title = "Recorded Referral Link (FKP02) by Care Setting · Unit: FKRTL episodes",
+    subtitle = "% of episodes carrying an FKP02 referral number, split outpatient vs inpatient. AMI outpatient care more often passes through the referral gate; inpatient care mostly enters directly/emergency via the ED (link near zero), consistent with the time-critical nature of AMI.",
+    x = NULL, y = "% episodes with referral link", caption = CAP
+  ) +
+  th()
+```
+
+**Most referrals stay within the district, and most members register with a facility in the district of residence.** Of the `r N$ref_geo_n$text` inpatient episodes with a referrer, `r N$cross_share$text` crossed a district or a province, and `r N$cross_prov_share$text` crossed a province (@tbl-c35). Among members in the membership file, `r N$mf_same_kab$text` register with a facility in the district of residence and `r N$mf_same_prov$text` with a facility in the province of residence (@tbl-c39).
+
+### The route into the first admission {#sec-rq3-route}
+
+**More than half of first admissions have no recorded contact in the month before admission.** Of the `r N$route_n$text` first admissions discharged in 2017 to 2023, `r N$route_none$text` (95% CI `r N$route_none_lo$text` to `r N$route_none_hi$text`) had no primary-care visit and no hospital outpatient claim in the month before (@fig-l02). A hospital clinic visit in the month before was recorded for `r N$route_clinic$text`, a primary-care visit without referral for `r N$route_pc$text`, and a referral from primary care in the week before for `r N$route_ref$text` (`r N$route_ref_n$text` admissions). Among admissions with a primary-care referral, `r N$route_key_n$text` have a recorded referral number, so referral identification relies on the visit. Death within 30 days was `r N$route_none_mort$text` after admission with no recorded contact and `r N$route_ref_mort$text` after referral from primary care (@tbl-l03).
+
+```{r}
+#| label: fig-l02
+#| fig-cap: !expr 'paste0("**The Route into a First AMI Admission, JKN Indonesia, Discharges 2017-2023.** ", "Unit: first admissions. ", (paste(O_CAP, "|", CI_NOTE, "Classified in order: an FKTP visit with FKP13 = 2 (referred onward) from 7 days before to the arrival day; else a hospital outpatient claim 1-30 days before; else an FKTP visit 1-30 days before; else none. 2016 is left out because the FKTP tables hold fewer visits before 2017. Island groups of fewer than 30 admissions are not shown.")))'
+#| fig-width: 9
+#| fig-height: 4.2
+# Figure: O$route, O$route_island. Unit: first AMI admissions discharged 2017-2023, weighted.
+ROUTES <- O$route$route
+ROUTE_SHORT <- c("Primary-care referral, week before", "Hospital clinic, month before", "Primary care, not referred", "No recorded contact, month before")
+rt <- O$route |> dplyr::transmute(route, cat = factor(ROUTE_SHORT[match(route, ROUTES)], levels = rev(ROUTE_SHORT)), est = pct, lo, hi,
+                                  fill = ifelse(route == ROUTES[4], ARC_RUST, NAVY)) |> wcsv("L2_route")
+p1 <- ci_bars(rt, "All first admissions", "Per cent of first admissions")
+ri <- O$route_island |>
+  dplyr::filter(route == ROUTES[4], n_group >= 30) |>
+  dplyr::transmute(cat = forcats::fct_reorder(island, pct), est = pct, lo, hi, n_group) |>
+  wcsv("L3_route_island")
+p2 <- ci_bars(ri, "No recorded contact, by island group", "Per cent of first admissions", fill = ARC_RUST, xmax = 90)
+(p1 | p2) + pw_ann(
+  title = "Figure L.2: The Route into a First AMI Admission, JKN Indonesia, Discharges 2017-2023 · Unit: first admissions",
+  caption = paste(O_CAP, "|", CI_NOTE, "Classified in order: an FKTP visit with FKP13 = 2 (referred onward) from 7 days before to the arrival day; else a hospital outpatient claim 1-30 days before; else an FKTP visit 1-30 days before; else none. 2016 is left out because the FKTP tables hold fewer visits before 2017. Island groups of fewer than 30 admissions are not shown.")
+) & theme(plot.title = element_text(face = "bold", size = 11), plot.caption = element_text(size = 7.5, colour = ARC_MUTED, hjust = 0))
+```
+
+### Primary care in the year before the admission {#sec-rq3-pathways}
+
+**A third of first admissions followed a year with no primary care at all.** Among the `r N$path_n$text` first admissions of 2018 to 2023 with active membership in the year before, `r N$path_A$text` had no primary-care visit, `r N$path_B$text` had visits without a recorded cardiometabolic risk, and `r N$path_managed$text` had a recorded risk managed in primary care or a referral from primary care; among managed-risk or referral admissions, `r N$path_C$text` had a control in the last 90 days, `r N$path_D$text` had a lapsed control and `r N$path_E$text` were referred (@fig-l04q). The six pathways follow the institute's analysis of ambulatory care sensitive conditions. The analysis excludes `r N$path_left$text` first admissions because the member had no active membership in the preceding year. @fig-l04s shows the pathway before admission alongside status one year later. The share with no primary care differs by membership segment and island group (@fig-l04u).
+
+```{r}
+#| label: fig-l04q
+#| fig-cap: !expr 'paste0("**Primary Care in the Year before a First AMI Admission, Six Pathways, JKN Indonesia, 2018-2023.** ", "Unit: first admissions. ", (paste(P_CAP, "|", CI_NOTE)))'
+#| fig-width: 9
+#| fig-height: 4.2
+# Figure L.2b | Share of first AMI admissions in each pathway, with 95% confidence intervals (survey design).
+pd <- P$path_dist |> dplyr::filter(dimension == "all", code %in% LETTERS[1:6]) |>
+  dplyr::transmute(cat = factor(PLAB[code], levels = rev(PLAB)), est = pct, lo, hi, fill = PCOL[code]) |> wcsv("L2b_pathways")
+ci_bars(pd, "Figure L.2b: Primary Care in the Year before a First AMI Admission, Six Pathways, JKN Indonesia, 2018-2023 · Unit: first admissions",
+        "Per cent of first admissions", size = 3) + labs(caption = paste(P_CAP, "|", CI_NOTE))
+```
+
+```{r}
+#| label: fig-l04s
+#| fig-cap: !expr 'paste0("**From Primary Care before a First AMI Admission to the Year after, JKN Indonesia, 2018-2023.** ", "Unit: first admissions. ", (paste(P_CAP, "| Last column from the membership file; follow-up ended = membership lapsed alive before the end of the next year. The flows are associations, not the effect of primary care.")))'
+#| fig-width: 10
+#| fig-height: 5.6
+# Figure L.2c | The pathway before the admission, the outcome of the first admission and the status at the end of the year
+# after the discharge year, as an alluvial diagram (band height = weighted patients; deaths in hospital carried into the
+# last column, so every column holds every patient).
+# short pathway names, so the left labels fit beside the first column
+PLAB_S <- c(A = "A. No primary care", B = "B. Risk not recorded", C = "C. Control within 90 days", D = "D. Control lapsed",
+            E = "E. Referred onward", F = "F. Other closure")
+f3 <- P$path_flow3 |> dplyr::mutate(path = factor(PLAB_S[code], levels = PLAB_S),
+  stay = factor(stay, levels = c("Died in hospital", "Discharged alive")),
+  end = factor(end, levels = c("Died in hospital", "Died by the end of the next year", "Follow-up ended", "Alive at the end of the next year"))) |>
+  wcsv("L2c_pathway_flow")
+ggplot(f3, aes(axis1 = path, axis2 = stay, axis3 = end, y = w / 1000)) +
+  ggalluvial::geom_alluvium(aes(fill = code), width = 1 / 9, alpha = .45, knot.pos = .35) +
+  ggalluvial::geom_stratum(width = 1 / 9, fill = "white", colour = NAVY) +
+  ggrepel::geom_text_repel(stat = ggalluvial::StatStratum, aes(label = ifelse(after_stat(x) == 1, sprintf("%s, %s%%", after_stat(stratum), o1(100 * after_stat(prop))), "")),
+            size = 2.8, colour = NAVY, direction = "y", nudge_x = -.14, hjust = 1, xlim = c(-Inf, .88), segment.colour = "#9AA6B6", min.segment.length = 0, seed = 1) +
+  ggrepel::geom_text_repel(stat = ggalluvial::StatStratum, aes(label = ifelse(after_stat(x) > 1, sprintf("%s, %s%%", after_stat(stratum), o1(100 * after_stat(prop))), "")),
+            size = 2.8, colour = NAVY, direction = "y", nudge_x = .14, hjust = 0, segment.colour = "#9AA6B6", min.segment.length = 0, seed = 1) +
+  scale_fill_manual(values = PCOL, guide = "none") +
+  scale_x_discrete(limits = c("Year before", "First admission", "End of next year"), expand = c(.6, .5)) +
+  labs(title = "Figure L.2c: From Primary Care before a First AMI Admission to the Year after, JKN Indonesia, 2018-2023 · Unit: first admissions",
+       x = NULL, y = "Weighted patients, thousand",
+       caption = paste(P_CAP, "| Last column from the membership file; follow-up ended = membership lapsed alive before the end of the next year. The flows are associations, not the effect of primary care.")) +
+  th()
+```
+
+```{r}
+#| label: fig-l04u
+#| fig-cap: !expr 'paste0("**No Primary Care in the Year before a First AMI Admission by Membership Segment and Island Group, JKN Indonesia, 2018-2023.** ", "Unit: first admissions. ", (paste(P_CAP, "|", CI_NOTE, "Segment at the discharge year. Maluku rests on 30 admissions and Papua is not shown (fewer than 30).")))'
+#| fig-width: 10
+#| fig-height: 4.8
+# Figure L.2d | No primary care in the year (pathway A) by membership segment and island group, with 95% confidence
+# intervals (R/11_pathway.R); groups resting on fewer than 30 admissions are not shown.
+pa1 <- P$path_dist |> dplyr::filter(dimension == "segment", code == "A") |>
+  dplyr::transmute(cat = forcats::fct_reorder(glab("segment", group), pct), est = pct, lo, hi) |> wcsv("L2d_pathway_segment")
+pa2 <- P$path_dist |> dplyr::filter(dimension == "island", code == "A") |>
+  dplyr::transmute(cat = forcats::fct_reorder(group, pct), est = pct, lo, hi) |> wcsv("L2d_pathway_island")
+(ci_bars(pa1, "Membership segment", "Per cent with no primary care in the year", fill = "#475569", xmax = 90) |
+   ci_bars(pa2, "Island group", "Per cent with no primary care in the year", fill = "#475569", xmax = 90)) + pw_ann(
+  title = "Figure L.2d: No Primary Care in the Year before a First AMI Admission by Membership Segment and Island Group, JKN Indonesia, 2018-2023 · Unit: first admissions",
+  caption = paste(P_CAP, "|", CI_NOTE, "Segment at the discharge year. Maluku rests on 30 admissions and Papua is not shown (fewer than 30).")
+) & theme(plot.title = element_text(face = "bold", size = 11), plot.caption = element_text(size = 7.5, colour = ARC_MUTED, hjust = 0))
+```
+
+### The wider coronary population {#sec-rq3-context}
+
+**Most people have their first record of coronary disease in hospital; the first record of high blood pressure is in primary care.** The institute's cardiovascular analysis supplies the figures as published, without intervals. The first record appears in primary care for `r N$pf_ihd_pc$text` of people with coronary disease, compared with `r N$pf_ht_pc$text` of people with high blood pressure. Of the people with coronary disease first seen in primary care, `r N$pf_ihd_ref$text` were referred to hospital at the first visit, compared with `r N$pf_ht_ref$text` of people with high blood pressure (@fig-l05). The flow of coronary disease shows `r N$pf_ihd_hosp$text` of the people first seen in hospital. @fig-l06 shows later contacts among people first seen in each place. Heart attack belongs to the coronary group, and the admissions analysed represent the acute part of the flow.
+
+```{r}
+#| label: fig-l05
+#| fig-cap: "**Where the First Record of the Disease Sits, and Who Is Referred at Once, by Disease Family, JKN Indonesia, 2021-2022.** Unit: people. Source: published input, Cardiometabolic Care 70-70-70 District Index analysis, published as shares without intervals | BPJS Kesehatan Sample Data, adults whose first cardiometabolic record falls in 2021 or 2022, weighted PSTV15 | Coronary disease = I20-I25, the family that contains AMI. The second bar is a share of the first, not of everyone."
+#| fig-width: 9
+#| fig-height: 4
+# Figure: O$pub_flow_condition (published input). Unit: adults with a first record of the disease family in 2021-2022, weighted.
+FAM <- c(ht = "High blood pressure", ihd = "Coronary disease", hf = "Heart failure", cv = "Cerebrovascular disease")
+fc <- O$pub_flow_condition |>
+  dplyr::filter(group %in% names(FAM)) |>
+  dplyr::transmute(fam = FAM[group], group, pc_first, ref0_of_pc) |>
+  wcsv("L6_first_record_family")
+fcl <- tidyr::pivot_longer(fc, c(pc_first, ref0_of_pc), names_to = "m", values_to = "pct") |>
+  dplyr::mutate(m = factor(ifelse(m == "pc_first", "First record is in primary care", "Of those, referred to hospital at the first visit"), levels = c("Of those, referred to hospital at the first visit", "First record is in primary care")),
+                fam = factor(fam, levels = rev(FAM)))
+ggplot(fcl, aes(pct, fam, fill = m)) +
+  geom_col(position = position_dodge(width = .72), width = .66) +
+  geom_text(aes(label = o1(pct)), position = position_dodge(width = .72), hjust = -0.15, size = 3, colour = NAVY) +
+  scale_fill_manual(values = c("First record is in primary care" = NAVY, "Of those, referred to hospital at the first visit" = ARC_GOLD), name = NULL, breaks = c("First record is in primary care", "Of those, referred to hospital at the first visit")) +
+  scale_x_continuous(limits = c(0, 100), expand = expansion(mult = c(0, 0))) +
+  labs(
+    title = "Figure L.3: Where the First Record of the Disease Sits, and Who Is Referred at Once, by Disease Family, JKN Indonesia, 2021-2022 · Unit: people",
+    x = "Per cent", y = NULL,
+    caption = "Source: published input, Cardiometabolic Care 70-70-70 District Index analysis, published as shares without intervals | BPJS Kesehatan Sample Data, adults whose first cardiometabolic record falls in 2021 or 2022, weighted PSTV15 | Coronary disease = I20-I25, the family that contains AMI. The second bar is a share of the first, not of everyone."
+  ) +
+  th()
+```
+
+```{r}
+#| label: fig-l06
+#| fig-cap: "**Where Coronary Disease Patients Are First Seen and What Follows, JKN Indonesia, 2021-2024.** Unit: people. Source: published input, Cardiometabolic Care 70-70-70 District Index analysis, published as weighted counts without intervals | BPJS Kesehatan Sample Data, adults with a first coronary record (I20-I25) in 2021 or 2022, followed 24 months, weighted PSTV15 | Node height is people; the flow is one way. Patients first seen in primary care who reached hospital follow the same paths after hospital; the Cardiometabolic Care analysis shows them in four columns."
+#| fig-width: 9
+#| fig-height: 5
+# Figure: O$pub_flow_nodes (published input), coronary panel, drawn as a three-column flow. Unit: people, weighted.
+fn <- O$pub_flow_nodes[O$pub_flow_nodes$panel == "ihd", ]
+W <- function(...) sum(fn$weighted[fn$node %in% c(...)])
+tot <- W("all")
+lev2 <- data.frame(
+  parent = c("pc", "pc", "pc", "h", "h", "h", "h"),
+  label = c("Referred, reached hospital", "Referred, no hospital claim", "Stayed in primary care", "Back in primary care", "Hospital care only", "No further contact", "Died"),
+  w = c(W("pc_ref0", "pc_hlater") - W("pc_ref0.nohosp"), W("pc_ref0.nohosp"), W("pc_only"),
+        W("h_adm.back", "h_op.back"), W("h_adm.hosp", "h_op.hosp"), W("h_adm.none", "h_op.none"), W("h_adm.died", "h_op.died"))
+)
+lev1 <- data.frame(id = c("pc", "h"), label = c("First seen in primary care", "First seen in hospital"), w = c(W("pc"), W("h")))
+stopifnot(abs(sum(lev2$w[lev2$parent == "pc"]) - lev1$w[1]) < 1e-6 * tot, abs(sum(lev2$w[lev2$parent == "h"]) - lev1$w[2]) < 1e-6 * tot)
+gapf <- 0.03 * tot
+stack <- function(w, gap) {
+  top <- cumsum(c(0, head(w + gap, -1)))
+  data.frame(y0 = top, y1 = top + w)
+}
+s0 <- data.frame(y0 = 0, y1 = tot)
+s1 <- cbind(lev1, stack(lev1$w, gapf * 2))
+s2 <- cbind(lev2, stack(lev2$w, gapf))
+ribbon <- function(xa, ya0, ya1, xb, yb0, yb1, id) {
+  t <- seq(0, 1, length.out = 40)
+  s <- 3 * t^2 - 2 * t^3
+  data.frame(id = id, x = c(xa + (xb - xa) * t, rev(xa + (xb - xa) * t)), y = c(ya0 + (yb0 - ya0) * s, rev(ya1 + (yb1 - ya1) * s)))
+}
+X <- c(0, 1, 2)
+nw <- 0.04
+rb <- list()
+o <- 0
+for (i in 1:2) {
+  rb[[length(rb) + 1]] <- ribbon(X[1] + nw, o, o + s1$w[i], X[2] - nw, s1$y0[i], s1$y1[i], paste0("a", i))
+  o <- o + s1$w[i]
+}
+for (p in 1:2) {
+  kids <- which(s2$parent == s1$id[p])
+  o <- s1$y0[p]
+  for (k in kids) {
+    rb[[length(rb) + 1]] <- ribbon(X[2] + nw, o, o + s2$w[k], X[3] - nw, s2$y0[k], s2$y1[k], paste0("b", k))
+    o <- o + s2$w[k]
+  }
+}
+rbd <- do.call(rbind, rb)
+rbd$col <- ifelse(substr(rbd$id, 1, 1) == "a", ifelse(rbd$id == "a1", "pc", "h"), s2$parent[as.integer(substring(rbd$id, 2))])
+lab_n <- function(w) sprintf("%s (%s%%)", o0(w), o1(100 * w / tot))
+fl_tab <- rbind(
+  data.frame(column = "First record", node = "All coronary disease patients", people = tot, pct = 100),
+  data.frame(column = "First seen in", node = s1$label, people = s1$w, pct = 100 * s1$w / tot),
+  data.frame(column = "Within 24 months", node = s2$label, people = s2$w, pct = 100 * s2$w / tot)
+) |> wcsv("L7_flow_coronary")
+ggplot() +
+  geom_polygon(data = rbd, aes(x, y, group = id, fill = col), alpha = .35) +
+  geom_rect(data = s0, aes(xmin = X[1] - nw, xmax = X[1] + nw, ymin = y0, ymax = y1), fill = NAVY) +
+  geom_rect(data = s1, aes(xmin = X[2] - nw, xmax = X[2] + nw, ymin = y0, ymax = y1), fill = c(NAVY, ARC_RUST)) +
+  geom_rect(data = s2, aes(xmin = X[3] - nw, xmax = X[3] + nw, ymin = y0, ymax = y1), fill = ifelse(s2$parent == "pc", NAVY, ARC_RUST)) +
+  annotate("text", x = X[1] - nw - 0.03, y = tot / 2, label = paste0("First coronary record\n", o0(tot), " people"), hjust = 1, size = 3.1, colour = NAVY) +
+  geom_text(data = s1, aes(x = X[2] - nw - 0.03, y = (y0 + y1) / 2, label = paste0(label, "\n", lab_n(w))), hjust = 1, size = 3, colour = NAVY) +
+  geom_text(data = s2, aes(x = X[3] + nw + 0.03, y = (y0 + y1) / 2, label = paste0(label, ", ", lab_n(w))), hjust = 0, size = 3, colour = NAVY) +
+  scale_fill_manual(values = c(pc = NAVY, h = ARC_RUST), guide = "none") +
+  scale_y_reverse() +
+  scale_x_continuous(limits = c(-0.75, 3.15), breaks = X, labels = c("First record", "First seen in", "Within 24 months")) +
+  labs(
+    title = "Figure L.4: Where Coronary Disease Patients Are First Seen and What Follows, JKN Indonesia, 2021-2024 · Unit: people",
+    x = NULL, y = NULL,
+    caption = "Source: published input, Cardiometabolic Care 70-70-70 District Index analysis, published as weighted counts without intervals | BPJS Kesehatan Sample Data, adults with a first coronary record (I20-I25) in 2021 or 2022, followed 24 months, weighted PSTV15 | Node height is people; the flow is one way. Patients first seen in primary care who reached hospital follow the same paths after hospital; the Cardiometabolic Care analysis shows them in four columns."
+  ) +
+  th() + theme(axis.line.y = element_blank(), axis.text.y = element_blank(), axis.ticks = element_blank(), axis.line.x = element_blank())
+```
+
+## RQ4: What care do patients receive in hospital, and which other conditions do patients carry? {#sec-rq4}
+
+### Care level, severity and length of stay {#sec-rq4-level}
+
+**Outpatient claims make up three in four weighted claims and grew faster than inpatient claims.** Outpatient claims make up `r N$rj_visit_share$text` of weighted claims. The weighted number of outpatient claims in 2024 was `r N$rj_fold$text` times the 2017 number, compared with `r N$ri_fold$text` times for inpatient claims (@fig-c24).
+
+```{r}
+#| label: fig-c24
+#| fig-cap: !expr 'paste0("**AMI Visit Volume by Care Level per Year.** ", "Unit: visits. ", "Weighted visits by care level and year. ", (CAP))'
+#| fig-width: 12
+#| fig-height: 5
+# Pillar C, Outpatient vs inpatient trend: figure of A$care_year; reads A (built by R/01_clean.R, 02_tables.R,
+# 03_published.R from data/); writes outputs/tables/C2_care_year.csv
+cy2 <- A$care_year |>
+  mutate(level = ifelse(lvl == "RI", "Inpatient", "Outpatient")) |>
+  wcsv("C2_care_year")
+ggplot(cy2, aes(yr, wt, color = level)) +
+  geom_line(linewidth = 1) +
+  geom_point(size = 1.9) +
+  scale_color_manual(values = c("Inpatient" = NAVY, "Outpatient" = BLUE), name = NULL) +
+  yrx() +
+  scale_y_continuous(labels = label_number(scale_cut = cut_short_scale()), limits = c(0, NA), expand = expansion(mult = c(.02, .12))) +
+  guides(color = guide_legend(nrow = 1)) +
+  labs(
+    title = "AMI Visit Volume by Care Level per Year · Unit: visits",
+    subtitle = "Weighted visits. Outpatient care (post-AMI follow-up, secondary prevention) grows fastest as survivors accumulate.",
+    x = NULL, y = "Visits (weighted)", caption = CAP
+  ) +
+  th()
+```
+
+**Severe cases make up `r N$sev_sev$text` of inpatient episodes, and stays are short.** Package severity is mild in `r N$sev_mild$text`, moderate in `r N$sev_mod$text` and severe in `r N$sev_sev$text` of episodes (@fig-c25). Stays lasted a median of `r N$los_med$text` days and a mean of `r N$los_mean$text` days. Mean stay fell from `r N$los_17$text` days in 2017 to `r N$los_24$text` days in 2024 (@fig-c27 and @fig-c28). A shorter stay may reflect faster care or earlier death, so the analysis considers stays alongside death in hospital (@sec-rq5).
+
+```{r}
+#| label: fig-c25
+#| fig-cap: !expr 'paste0("**AMI Inpatient Severity Level (FKL23).** ", "Unit: inpatient episodes. ", "INA-CBG severity level: 2=Mild, 3=Moderate, 4=Severe (value 1 = outpatient marker, does not appear in inpatient). ", (CAP))'
+#| fig-width: 11
+#| fig-height: 4.6
+# Pillar C, Distribution: figure of A$sev_fkl23; reads A (built by R/01_clean.R, 02_tables.R, 03_published.R
+# from data/); writes outputs/tables/C3_sev_fkl23.csv
+sv <- A$sev_fkl23 |>
+  mutate(pct = round(100 * wt / sum(wt), 1), severity = enlab(severity)) |>
+  wcsv("C3_sev_fkl23")
+ggplot(sv, aes(x = pct, y = "", fill = severity)) +
+  geom_col(width = .5) +
+  geom_text(aes(label = ifelse(pct >= 4, pc1(pct), "")), position = position_stack(vjust = .5), color = "white", size = 3.4, fontface = "bold") +
+  scale_fill_manual(values = SEV_COLS, name = NULL) +
+  scale_x_continuous(labels = percent_format(scale = 1), expand = c(0, 0)) +
+  guides(fill = guide_legend(nrow = 1)) +
+  labs(
+    title = "AMI Inpatient Severity Level (FKL23) · Unit: inpatient episodes",
+    subtitle = "INA-CBG severity level: 2=Mild, 3=Moderate, 4=Severe (value 1 = outpatient marker, does not appear in inpatient).",
+    x = "Share of episodes", y = NULL, caption = CAP
+  ) +
+  th() +
+  theme(axis.text.y = element_blank())
+```
+
+```{r}
+#| label: fig-c27
+#| fig-cap: !expr 'paste0("**Median AMI Inpatient Length of Stay (LOS) by Age Group.** ", "Unit: inpatient episodes. ", (sprintf("Median (bars) with interquartile range (Q1-Q3), days. Overall median LOS %s days.", A$los_overall$median_los)), " ", (CAP))'
+#| fig-width: 11
+#| fig-height: 5
+# Pillar C, LOS by age: figure of A$los_band, A$los_overall; reads A (built by R/01_clean.R, 02_tables.R,
+# 03_published.R from data/); writes outputs/tables/C4_los_band.csv
+lb <- A$los_band |>
+  mutate(ageband = factor(ageband, levels = ABLAB)) |>
+  filter(!is.na(ageband)) |>
+  arrange(ageband) |>
+  wcsv("C4_los_band")
+ggplot(lb, aes(ageband, median_los, fill = ageband)) +
+  geom_col(width = .65) +
+  geom_errorbar(aes(ymin = q1, ymax = q3), width = .2, color = NAVY2) +
+  geom_text(aes(label = median_los), vjust = -0.6, size = 3.2, color = NAVY2, fontface = "bold") +
+  scale_fill_manual(values = ABAND_COLS, guide = "none") +
+  scale_y_continuous(limits = c(0, NA), expand = expansion(mult = c(0, .14))) +
+  labs(
+    title = "Median AMI Inpatient Length of Stay (LOS) by Age Group · Unit: inpatient episodes",
+    subtitle = sprintf("Median (bars) with interquartile range (Q1-Q3), days. Overall median LOS %s days.", A$los_overall$median_los),
+    x = NULL, y = "Median LOS (days)", caption = CAP
+  ) +
+  th()
+```
+
+```{r}
+#| label: fig-c28
+#| fig-cap: !expr 'paste0("**Trend in Mean AMI Inpatient Length of Stay (LOS) per Year.** ", "Unit: inpatient episodes. ", "Mean inpatient days per episode by year of admission. ", (CAP))'
+#| fig-width: 12
+#| fig-height: 5
+# Pillar C, LOS by year & by type: figure of A$los_year; reads A (built by R/01_clean.R, 02_tables.R,
+# 03_published.R from data/)
+lyf <- A$los_year |> filter(!is.na(mean_los))
+ggplot(lyf, aes(yr, mean_los)) +
+  geom_line(linewidth = 1, color = TEAL) +
+  geom_point(size = 2.4, color = TEAL) +
+  geom_text(aes(label = sprintf("%.1f", mean_los)), vjust = -0.9, size = 2.9, color = NAVY2, fontface = "bold") +
+  yrx() +
+  scale_y_continuous(limits = c(0, NA), expand = expansion(mult = c(0, .16))) +
+  labs(
+    title = "Trend in Mean AMI Inpatient Length of Stay (LOS) per Year · Unit: inpatient episodes",
+    subtitle = "Mean inpatient days per AMI episode. A decline from ~5 days (2017) to ~4 days marks improving acute-care efficiency (faster reperfusion pathways, early-discharge protocols).",
+    x = NULL, y = "Mean LOS (days)", caption = CAP
+  ) +
+  th()
+```
+
+### Hospital class and ownership {#sec-rq4-class}
+
+**Class B and class C hospitals treat most admissions.** Of the inpatient episodes, `r N$cls_B$text` are in class B hospitals, `r N$cls_C$text` in class C, `r N$cls_A$text` in class A and `r N$cls_D$text` in class D, while `r N$own_pub$text` are in public hospitals and `r N$own_priv$text` in private hospitals (@fig-c31). The diagnoses most often coded alongside infarction on claims appear in @tbl-c33.
+
+```{r}
+#| label: fig-c31
+#| fig-cap: !expr 'paste0("**Hospital Class for AMI Inpatient Care.** ", "Unit: inpatient episodes. ", "Class of the treating hospital (field FKL09). ", (CAP))'
+#| fig-width: 11
+#| fig-height: 4.6
+# Pillar C, Hospital class & ownership: figure of A$kelas_rs; reads A (built by R/01_clean.R, 02_tables.R,
+# 03_published.R from data/); writes outputs/tables/C5_kelas_rs.csv
+kr <- A$kelas_rs |>
+  mutate(pct = round(100 * wt / sum(wt), 1), kelas_rs = enlab(kelas_rs), kelas_rs = fct_reorder(kelas_rs, wt)) |>
+  wcsv("C5_kelas_rs")
+ggplot(kr, aes(wt, kelas_rs)) +
+  geom_col(width = .65, fill = STEEL) +
+  geom_text(aes(label = paste0(fmt(wt), " (", pc1(pct), ")")), hjust = -0.04, size = 3, color = NAVY2, fontface = "bold") +
+  scale_x_continuous(labels = label_number(scale_cut = cut_short_scale()), expand = expansion(mult = c(0, .26))) +
+  labs(
+    title = "Hospital Class for AMI Inpatient Care · Unit: inpatient episodes",
+    subtitle = "Classification based on facility type (FKL09). AMI tends to be treated in high-class (A/B) hospitals with cardiology capacity.", x = "Episodes (weighted)", y = NULL, caption = CAP
+  ) +
+  th()
+```
+
+### Other conditions {#sec-rq4-comorbid}
+
+**Patients have other cardiometabolic conditions, and one in three has three or more.** Claims record hypertension for `r N$co_ht$text` of patients, heart failure for `r N$co_hf$text`, diabetes for `r N$co_dm$text`, dyslipidaemia for `r N$co_dys$text`, chronic respiratory disease for `r N$co_resp$text`, chronic kidney disease for `r N$co_ckd$text` and stroke for `r N$co_stroke$text` (@fig-c51). No other condition is recorded for `r N$co_none$text` of patients, while three or more are recorded for `r N$co_3plus$text` (@fig-c53). The analysis identifies conditions from all claims for each patient. Counts are lower bounds because only conditions named in a claim enter the count.
+
+```{r}
+#| label: fig-c51
+#| fig-cap: !expr 'paste0("**Cardiometabolic Comorbidity in AMI Patients (FKL15A + SDX).** ", "Unit: unique patients. ", "Share of patients with another diagnosis in any claim of 2017-2024; secondary coding is incomplete, so the share is a lower bound. ", (CAP))'
+#| fig-width: 12
+#| fig-height: 5
+# Pillar G, Comorbidity profile: figure of A$comorbid; reads A (built by R/01_clean.R, 02_tables.R,
+# 03_published.R from data/); writes outputs/tables/G1_comorbid.csv
+cb <- A$comorbid |>
+  mutate(komorbid = enlab(komorbid), komorbid = fct_reorder(komorbid, n_pts)) |>
+  wcsv("G1_comorbid")
+ggplot(cb, aes(pct, komorbid, fill = komorbid)) +
+  geom_col(width = .72) +
+  geom_text(aes(label = paste0(pc1(pct), " (", fmt(n_pts), ")")), hjust = -0.03, size = 3, color = NAVY2, fontface = "bold") +
+  scale_fill_manual(values = setNames(rep(ARCBR, 3)[seq_len(nrow(cb))], levels(cb$komorbid)), guide = "none") +
+  scale_x_continuous(labels = percent_format(scale = 1), expand = expansion(mult = c(0, .2)), limits = c(0, NA)) +
+  labs(
+    title = "Cardiometabolic Comorbidity in AMI Patients (FKL15A + SDX) · Unit: unique patients",
+    subtitle = "Percent of AMI patients with an accompanying diagnosis across all 2017-2024 claims (scope: any-claim; a lower bound due to secondary coding).",
+    x = "% of AMI patients", y = NULL, caption = CAP
+  ) +
+  th()
+```
+
+```{r}
+#| label: fig-c53
+#| fig-cap: !expr 'paste0("**Number of Cardiometabolic Comorbidities per AMI Patient.** ", "Unit: unique patients. ", "Count of five core conditions (diabetes, hypertension, chronic kidney disease, heart failure and dyslipidaemia). ", (CAP))'
+#| fig-width: 10
+#| fig-height: 4.4
+# Pillar G, Number of comorbidities per patient: figure of A$comorbid_count; reads A (built by R/01_clean.R,
+# 02_tables.R, 03_published.R from data/); writes outputs/tables/G2_comorbid_count.csv
+cc <- A$comorbid_count |>
+  mutate(n_komorbid = factor(n_komorbid, levels = c("0", "1", "2", "3+"))) |>
+  wcsv("G2_comorbid_count")
+ggplot(cc, aes(n_komorbid, pct, fill = n_komorbid)) +
+  geom_col(width = .65) +
+  geom_text(aes(label = paste0(pc1(pct))), vjust = -0.4, size = 3.2, color = NAVY2, fontface = "bold") +
+  scale_fill_manual(values = c("0" = GREEN, "1" = AMBER, "2" = ORANGE, "3+" = RED), guide = "none") +
+  scale_y_continuous(limits = c(0, NA), expand = expansion(mult = c(0, .16))) +
+  labs(
+    title = "Number of Cardiometabolic Comorbidities per AMI Patient · Unit: unique patients",
+    subtitle = "Counted from 5 core conditions (DM, hypertension, CKD, heart failure, dyslipidaemia). Most AMI patients carry >=1 comorbidity.",
+    x = "Number of comorbidities", y = "% of patients", caption = CAP
+  ) +
+  th()
+```
+
+### Revascularisation {#sec-rq4-revasc}
+
+**A percutaneous coronary intervention or bypass is recorded for `r N$rv_all$text` of inpatient episodes.** Package descriptions name a percutaneous procedure in `r N$rv_pci$text` episodes, bypass surgery in `r N$rv_cabg$text` episodes, catheterisation without intervention in `r N$rv_cath$text` episodes and intensive care in `r N$rv_icu$text` episodes (@tbl-c90). Counts include only packages naming the procedure, so the counts are lower bounds. The counts of bypass surgery and intensive care are too small to interpret. The recorded share rose from `r N$rv_17$text` in 2017 to `r N$rv_21$text` in 2021 and `r N$rv_24$text` in 2024 (@fig-c83).
+
+```{r}
+#| label: fig-c83
+#| fig-cap: !expr 'paste0("**Revascularisation Rate (PCI/CABG) in AMI Inpatient Care per Year.** ", "Unit: inpatient episodes. ", "Share of inpatient episodes with a recorded percutaneous coronary intervention or bypass, by year of admission. ", (CAP))'
+#| fig-width: 12
+#| fig-height: 5
+# Pillar J, Revascularisation trend per year: figure of A$revasc_year; reads A (built by R/01_clean.R,
+# 02_tables.R, 03_published.R from data/); writes outputs/tables/X1_revasc_year.csv
+rvy <- A$revasc_year |> wcsv("X1_revasc_year")
+ggplot(rvy, aes(yr, revasc_pct)) +
+  geom_line(linewidth = 1, color = PURPLE) +
+  geom_point(size = 2.2, color = PURPLE) +
+  geom_text(aes(label = pc1(revasc_pct)), vjust = -0.9, size = 2.9, color = NAVY2, fontface = "bold") +
+  yrx() +
+  scale_y_continuous(limits = c(0, NA), expand = expansion(mult = c(0, .16))) +
+  labs(
+    title = "Revascularisation Rate (PCI/CABG) in AMI Inpatient Care per Year · Unit: inpatient episodes",
+    subtitle = "% of AMI inpatient episodes with PCI or CABG (via INA-CBG). The upward trend marks cath-lab expansion, but remains low.",
+    x = NULL, y = "% of episodes with revascularisation", caption = CAP
+  ) +
+  th()
+```
+
+**Revascularisation is recorded less often for older patients, patients in the subsidised segments and patients outside Java.** The recorded share is `r N$rv_4054$text` at ages 40 to 54, `r N$rv_6574$text` at ages 65 to 74 and `r N$rv_75$text` at ages 75 years and older (@fig-c85). By island group, the share is `r N$rv_java$text` in Java, `r N$rv_sul$text` in Sulawesi, `r N$rv_kal$text` in Kalimantan and `r N$rv_mp$text` in Maluku and Papua (@fig-c86). Subsidised members have a share of `r N$rv_pbi$text`, compared with `r N$rv_nonpbi$text` for other members (@tbl-c87). The differences describe recorded procedures, not need. The claims do not record distance to a catheterisation laboratory.
+
+```{r}
+#| label: fig-c85
+#| fig-cap: !expr 'paste0("**AMI Revascularisation Rate by Age.** ", "Unit: inpatient episodes. ", "Share of inpatient episodes with a recorded revascularisation, by age group. ", (CAP))'
+#| fig-width: 12
+#| fig-height: 5
+# Pillar J, Revascularisation by age: figure of A$revasc_age; reads A (built by R/01_clean.R, 02_tables.R,
+# 03_published.R from data/); writes outputs/tables/X2_revasc_age.csv
+rva <- A$revasc_age |>
+  mutate(ageband = factor(ageband, levels = ABLAB)) |>
+  filter(!is.na(ageband)) |>
+  arrange(ageband) |>
+  wcsv("X2_revasc_age")
+ggplot(rva, aes(ageband, revasc_pct, fill = ageband)) +
+  geom_col(width = .7) +
+  geom_text(aes(label = pc1(revasc_pct)), vjust = -0.4, size = 3.2, color = NAVY2, fontface = "bold") +
+  scale_fill_manual(values = ABAND_COLS, guide = "none") +
+  scale_y_continuous(limits = c(0, NA), expand = expansion(mult = c(0, .16))) +
+  labs(
+    title = "AMI Revascularisation Rate by Age · Unit: inpatient episodes",
+    subtitle = "The elderly tend to be revascularised less often (complexity, comorbidity, conservative preference), yet their fatality is highest.",
+    x = "Age group", y = "% of episodes with revascularisation", caption = CAP
+  ) +
+  th()
+```
+
+```{r}
+#| label: fig-c86
+#| fig-cap: !expr 'paste0("**AMI Revascularisation Rate by Island.** ", "Unit: inpatient episodes. ", "Share of inpatient episodes with a recorded revascularisation, by island group. ", (CAP))'
+#| fig-width: 12
+#| fig-height: 5
+# Pillar J, Revascularisation by region & segment (access equity): figure of A$revasc_island; reads A (built by
+# R/01_clean.R, 02_tables.R, 03_published.R from data/); writes outputs/tables/X3_revasc_island.csv
+rvi <- A$revasc_island |>
+  mutate(island = enlab(island), island = fct_reorder(island, revasc_pct)) |>
+  wcsv("X3_revasc_island")
+ggplot(rvi, aes(revasc_pct, island, fill = island)) +
+  geom_col(width = .65) +
+  geom_text(aes(label = pc1(revasc_pct)), hjust = -0.05, size = 3, color = NAVY2, fontface = "bold") +
+  scale_fill_manual(values = ISL_COLS, guide = "none") +
+  scale_x_continuous(expand = expansion(mult = c(0, .16)), limits = c(0, NA)) +
+  labs(
+    title = "AMI Revascularisation Rate by Island · Unit: inpatient episodes",
+    subtitle = "A gap in interventional-cardiology access across regions, concentrated in Java.",
+    x = "% of episodes with revascularisation", y = NULL, caption = CAP
+  ) +
+  th()
+```

@@ -1,0 +1,172 @@
+# Data {#sec-data}
+
+## Sources {#sec-sources}
+
+The regular sample of the BPJS Kesehatan Sample Data provides data on patients, claims, membership and weights (@tbl-sources). The regular sample is a one per cent sample of households drawn from all JKN members. Because the same households appear each year, the sample describes trends over time and rates per member. The 2018 national survey (Riskesdas) provides the community prevalence of heart disease [@riskesdas2018].
+
+```{r}
+#| label: tbl-sources
+#| tbl-cap: "Data sources"
+# Table of the data sources, what each holds and how the paper uses it. Reads the register of numbers (R/26_numbers.R).
+tab(data.frame(
+  Source = c("Hospital (FKRTL) claims of candidate patients", "Primary-care (FKTP) claims", "Membership of JKN, regular sample",
+             "National JKN membership 2015-2024 (DJSN)", "Riskesdas 2018", "Published tables of the earlier cardiovascular outcome analysis"),
+  `Content` = c(paste0(N$n_cand$text, " hospital claims, 2015-2024, with any code from I20 to I25 in a diagnosis field and with the claimed and the verified amount"),
+                "Dates and diagnosis codes of primary-care claims with a code from I20 to I25, 2015-2024",
+                paste0(N$n_members_rows$text, " membership rows, with year of birth, sex, segment, province and the year of death"),
+                "One total of members for each year",
+                paste0("Heart disease diagnosed by a doctor, ", N$rk_n$text, " adults, weighted"),
+                "Survival, death, readmission and flow for other cardiovascular conditions"),
+  `How it is used` = c("Patients and claims per year, groups, geography, hospital care, comorbidity, spending, outcomes after a first admission, route into care",
+                       "Primary-care contacts with a heart attack code and primary care before the admission",
+                       "Demographics of patients, the comparison population and the denominators of rates",
+                       "Denominator of the rate per 100,000 members",
+                       "Prevalence of heart disease in the community",
+                       "Comparison conditions in the outcome figures"),
+  check.names = FALSE))
+```
+
+*Note.* Rows are sample records and are not weighted. The analysis uses the same extract of raw rows throughout. *Source:* this study.
+
+## Cohort and case definition {#sec-cohort}
+
+**A heart attack patient is a member of the regular sample with at least one hospital claim coded for acute or subsequent myocardial infarction.** The tenth revision of the International Classification of Diseases assigns I21 to acute myocardial infarction and I22 to subsequent myocardial infarction. A claim qualifies when the code appears as the admission diagnosis (field FKL15A) or among the secondary diagnoses (field SDX). The paper excludes a claim linked to the code only through a follow-up contact (code Z09). Patients with at least one claim coded I22 count as patients with subsequent infarction, while all other patients count as patients with acute infarction. The three-character code does not distinguish ST-elevation from non-ST-elevation infarction, so the paper combines both. The wider group of ischaemic heart disease (I20 to I25) provides context only (@fig-c05).
+
+```{r}
+#| label: fig-c05
+#| fig-cap: !expr 'paste0("**Ischaemic Heart Disease (I20-I25) Served by JKN, by Code.** ", "Unit: claims (weighted). ", "AMI (I21 and I22) is the acute part of the ischaemic spectrum; chronic ischaemic disease (I25) and angina (I20) are far larger in volume. ", (CAP))'
+#| fig-width: 12
+#| fig-height: 5
+# Foundation, Context: AMI within the ischaemic heart disease spectrum (I20-I25): figure of A$ihd_context; reads
+# A (built by R/01_clean.R, 02_tables.R, 03_published.R from data/); writes outputs/tables/F0_ihd_context.csv
+ic <- A$ihd_context |>
+  filter(nchar(icd3) == 3) |>
+  mutate(lab = paste0(icd3, ": ", substr(disease, 1, 40)), lab = fct_reorder(lab, wt)) |>
+  wcsv("F0_ihd_context")
+ggplot(ic, aes(wt, lab, fill = ifelse(icd3 %in% c("I21", "I22"), "AMI (report focus)", "Other ischaemic (context)"))) +
+  geom_col(width = .7) +
+  geom_text(aes(label = fmt(wt)), hjust = -0.05, size = 2.9, color = NAVY2, fontface = "bold") +
+  scale_fill_manual(values = c("AMI (report focus)" = RED, "Other ischaemic (context)" = BLUE), name = NULL) +
+  scale_x_continuous(labels = label_number(scale_cut = cut_short_scale()), expand = expansion(mult = c(0, .18))) +
+  labs(
+    title = "Ischaemic Heart Disease (I20-I25) Served by JKN, by Code · Unit: claims (weighted)",
+    subtitle = "AMI (I21/I22) is the fatal acute tip of the ischaemic spectrum; I25 (chronic ischaemic) & I20 (angina) are far larger in volume.",
+    x = "Claims (weighted)", y = NULL, caption = CAP
+  ) +
+  th()
+```
+
+**The cohort comprises `r N$n_pts$text` members with `r N$n_claims$text` claims from 2017 to 2024.** The series starts in 2017. In the sample, `r N$n_pre15$text` claims in 2015 and `r N$n_pre16$text` claims in 2016 carry the code in a secondary diagnosis only because the admission diagnosis is empty in both years. For the same reason, the case-definition rule excludes the 2015 and 2016 claims (@sec-held). @tbl-c04 shows how the cohort was drawn from the claims extract.
+
+```{r}
+#| label: tbl-c04
+#| tbl-cap: "Construction of the JKN-Served AMI Cohort. Unit: Patients/claims. BPJS regular sample 2017-2024, FKRTL."
+# Foundation, Cohort flow: table of A$cohort; reads A (built by R/01_clean.R, 02_tables.R, 03_published.R from
+# data/); writes outputs/tables/F0_cohort.csv
+co <- A$cohort
+flow <- data.frame(
+  Indicator = c(
+    "FKRTL AMI claims (I21/I22 in FKL15A or SDX)", "Unique patients (sample)",
+    "Unique patients (weighted, national projection)", "Patients ever admitted (%)",
+    "Patients with subsequent MI/I22 (%)", "Patients undergoing revascularisation (%)"
+  ),
+  Nilai = c(fmt(co$rows), fmt(co$raw_pt), fmt(co$wt_pt), pc1(co$pct_ever_inpatient), pc1(co$pct_recur), pc1(co$pct_revasc))
+) |> wcsv("F0_cohort")
+gt::gt(flow) |>
+  gt::tab_source_note(gt::md(CAP)) |>
+  gfmt()
+```
+
+**The paper counts three units and names the unit in each exhibit.** Patients are unique persons counted once for measures of burden, demographics, geography and equity. Claims are counted per service, so one patient may contribute multiple claims. Claims measure volume of use, spending and diagnoses. Inpatient episodes group the claims of one hospital stay. The paper uses inpatient episodes to measure length of stay, severity, death in hospital and revascularisation.
+
+**The chapters on outcomes use a narrower cohort of first admissions.** The outcome cohort comprises adults aged 18 years and over whose first inpatient episode since 2015 carried a code for acute or subsequent myocardial infarction in the admission diagnosis (FKL15A) or the second admission field (FKL16). Discharges occurred from 2016 to 2023, with follow-up through 2024. @tbl-k01 shows how the outcome cohort was selected. The outcome cohort retains `r N$n_k_cohort$text` patients, representing `r N$n_k_wt$text` members after weighting. The cohorts differ in definition and unit. Each exhibit names the cohort.
+
+```{r}
+#| label: tbl-k01
+#| tbl-cap: "From AMI Inpatient Episodes to the First-Admission Cohort. Unit: Episodes, then people"
+# Table: O$cohort. Unit: people (sample counts) at each step of the index-admission rule.
+kc <- O$cohort |> wcsv("K0_cohort")
+gt::gt(kc) |>
+  gt::cols_label(step = "Step", people = "People (sample)") |>
+  gt::fmt_number(columns = people, decimals = 0, use_seps = TRUE) |>
+  gt::tab_source_note(gt::md(paste(O_CAP, "| An episode = claims of one person with the same arrival and discharge dates, stay 0-365 days. 2015 is a look-back year: a person whose first AMI episode falls in 2015 is left out. Age = year of admission minus year of birth."))) |>
+  gfmt()
+```
+
+## What the data checks found {#sec-data-checks}
+
+**The sample reproduces the earlier published outcome figures.** The first-admission cohort returns the figures of the national cardiovascular outcome analysis for heart attack (@tbl-k08), and the figures of the chapter on hospital care and of the chapter on outcomes agree after the differences of definition are named (@tbl-k07).
+
+**The death record in the membership file is incomplete in the early years.** The membership file records deaths by year only. Among patients who died at the first admission, the share with a year of death in the file rose from `r N$dr_2016$text` in 2016 to `r N$dr_2020$text` from 2020 (@tbl-k05). The decline in recorded survival from earlier to later cohorts therefore partly reflects more complete recording of deaths.
+
+**Few inpatient claims record a referral from primary care.** The referral field is filled for `r N$link_2018$text` of claims in 2018 and `r N$link_2024$text` in 2024, with almost all filled fields in outpatient claims (@fig-c36 and @fig-c37).
+
+```{r}
+#| label: tbl-k07
+#| tbl-cap: "Outcome Measures of Pillar F against Pillar K. Unit: Per cent"
+# Table: A (Pillar F) against O (Pillar K). Unit: as stated in each row.
+rc <- data.frame(
+  Measure = c(
+    "In-hospital fatality, every AMI inpatient episode (Pillar F)", "In-hospital death within 30 days of stay, every episode (Pillar F)",
+    "AMI readmission within 30 days, every discharge (Pillar F)", "Death in hospital within 30 days, first admission (Pillar K)",
+    "Any-cause readmission within 30 days of a live discharge (Pillar K)", "AMI readmission within 90 days of a live discharge (Pillar K)"
+  ),
+  Unit = c("Inpatient episodes, unweighted", "Inpatient episodes, unweighted", "Discharges, unweighted", "Patients, weighted", "Patients discharged alive, weighted", "Patients discharged alive, weighted"),
+  Definition = c(
+    "I21/I22 in FKL15A or SDX, 2017-2024; FKL14 = 3", "As above, stay of 30 days or less", "A new AMI inpatient episode within 30 days of an AMI discharge",
+    "First AMI episode (FKL15A or FKL16) since 2015, discharged 2016-2023", "Any later inpatient episode, any diagnosis", "A later episode with AMI on the admission diagnosis"
+  ),
+  Value = c(
+    o2(A$cfr_overall$cfr_pct), o2(A$mort30$m30_pct), o1(A$readmit$readmit30_pct),
+    oSci("all", "All patients", "mort30"), oSci("all", "All patients", "re30"), oSci("all", "All patients", "re90_same")
+  )
+) |> wcsv("K7_reconciliation")
+gt::gt(rc) |>
+  gt::cols_label(Value = "Per cent (95% CI)") |>
+  gt::cols_align(align = "right", columns = Value) |>
+  gt::tab_source_note(gt::md(paste(CAP, "| Pillar F counts episodes of the claim-level definition and includes admissions in which AMI is a secondary diagnosis; Pillar K counts each person once, at the first admission for AMI itself. The Pillar F readmission counts only an AMI episode after an AMI episode. Intervals for Pillar K only:", CI_NOTE))) |>
+  gfmt()
+```
+
+```{r}
+#| label: tbl-k08
+#| tbl-cap: "Published Cardiovascular Outcome Figures for AMI, Recalculated in This Paper. Unit: As stated"
+# Table: O against the published cardiovascular outcome engine and NCD-E-20 (published inputs). Unit: as stated.
+pe <- O$pub_strata[O$pub_strata$condition == "ami", ]
+pb <- O$pub_back[O$pub_back$group == "ami", ]
+pk_ <- O$pub_km[O$pub_km$group == "ami", ]
+pbv <- function(k, t) pb$cum[pb$outcome == k & pb$time == t]
+bnv <- function(k, t) O$back_ncde20_method$cum[O$back_ncde20_method$outcome == k & O$back_ncde20_method$time == t]
+xc <- data.frame(
+  Figure = c(
+    "First admissions (sample)", "Death in hospital within 30 days, %", "Any-cause readmission within 30 days, %", "AMI readmission within 90 days, %",
+    "Admission claim naming a primary-care facility, %", "Mean stay, days", "Alive at year 1, %", "Alive at year 6, %",
+    "Seen in primary care within 30 days, %", "Seen at a hospital clinic within 30 days, %", "Admissions per 100,000 adult members, Papua 2017-2023 (svyratio)"
+  ),
+  Published = c(pe$n, pe$mort30, pe$re30, pe$re90_same, pe$via_fktp, pe$los_mean, 100 * pk_$S[pk_$time == 1], 100 * pk_$S[pk_$time == 6], pbv("fktp_any", 30), pbv("hosp_op", 30), O$ratio_check$svyratio),
+  This_folder = c(O$index$n, oS("all", "All patients", "mort30"), oS("all", "All patients", "re30"), oS("all", "All patients", "re90_same"), oS("all", "All patients", "via_fktp"), oS("all", "All patients", "los_mean"), oKM(1), oKM(6), bnv("fktp_any", 30), bnv("hosp_op", 30), O$ratio_check$closed_form)
+) |> wcsv("K8_reproduction_check")
+gt::gt(xc) |>
+  gt::cols_label(Figure = "Figure", Published = "Published (or svyratio)", This_folder = "This paper") |>
+  gt::fmt_number(columns = -Figure, decimals = 2) |>
+  gt::cols_align(align = "right", columns = -Figure) |>
+  gt::tab_source_note(gt::md(paste(
+    "Published: the national cardiovascular outcome analysis and the Cardiometabolic Care analysis.",
+    sprintf("The return-to-care rows use the Cardiometabolic Care analysis cohort before removing %s patients with a death year recorded before the admission; Pillar K removes them.", sdc_text("excluded_death_before", O$meta$excluded_death_before, as.character(O$meta$excluded_death_before))),
+    "Last row: the rate computed by the svyratio function of the survey package on all member-years of one island group against the closed form used for every rate in this paper (standard errors also equal)."
+  ))) |>
+  gfmt()
+```
+
+```{r}
+#| label: tbl-k05
+#| tbl-cap: "How Completely the Membership File Records Deaths, by Year. Unit: Patients who died at the first admission"
+# Table: O$death_record. Unit: patients who died in hospital at the first admission.
+dr <- O$death_record |> wcsv("K4_death_record")
+gt::gt(dr) |>
+  gt::cols_label(year = "Discharge year", deaths = "Died in hospital (sample)", with_death_year = "With a death year in the membership file", pct = "Per cent recorded") |>
+  gt::fmt_number(columns = pct, decimals = 1) |>
+  gt::cols_align(align = "right", columns = -year) |>
+  gt::tab_source_note(gt::md(paste(O_CAP, "| A death year counts when it falls in the discharge year or the next. Deaths outside hospital can only be seen through this field."))) |>
+  gfmt()
+```

@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this paper, its code or its tables, please cite the working paper as below."
+type: software
+title: "Heart Attack in Indonesia’s National Health Insurance (JKN), 2017-2024"
+version: "1"
+date-released: 2026-11-29
+url: "https://arcinstitute.or.id/working-papers/15/"
+repository-code: "https://github.com/arc-idn/wp-015-heart-attack"
+license:
+  - CC-BY-4.0
+  - MIT
+authors:
+  - name: "ARC Research Center, Non-Communicable Diseases"
+abstract: "Acute myocardial infarction, commonly called a heart attack, is a time-critical emergency. Primary angioplasty lowers the risk of short-term death compared with thrombolytic therapy (Keeley et al., 2003). The national health insurance scheme, Jaminan Kesehatan Nasional (JKN), is the world’s largest single-payer scheme (Agustina et al., 2019). Little is known from JKN claims about how many people the scheme serves for heart attack, how patients reach and use hospital care, what happens after an admission, what the claims cost and whether care is equal. The analysis described heart attack in JKN claims from 2017 to 2024. Eight questions covered the number of patients served and how the number changed, patient profiles, routes into hospital, hospital care, the period after a first admission, spending, equality and comparison with the community."
+keywords:
+  - "JKN Services"
+  - "myocardial infarction"
+  - "heart attack"
+  - "cardiology"
+  - "JKN"
+  - "cost"
+preferred-citation:
+  type: report
+  title: "Heart Attack in Indonesia’s National Health Insurance (JKN), 2017-2024"
+  authors:
+    - name: "ARC Research Center, Non-Communicable Diseases"
+  institution:
+    name: "ARC Institute"
+  collection-title: "ARC Working Papers"
+  number: "15"
+  volume: 1
+  issue: "2"
+  version: "1"
+  year: 2026
+  month: 11
+  date-published: 2026-11-29
+  url: "https://arcinstitute.or.id/working-papers/15/"
+  license: CC-BY-4.0

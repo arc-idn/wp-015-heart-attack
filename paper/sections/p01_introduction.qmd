@@ -1,0 +1,24 @@
+# Introduction {#sec-introduction}
+
+## Acute myocardial infarction and the national health insurance scheme {#sec-intro-disease}
+
+**Acute myocardial infarction, commonly called a heart attack, is a time-critical emergency. Quickly reopening the blocked coronary artery lowers the risk of death.** Ischaemic heart disease and stroke are the leading causes of death worldwide. Roth and colleagues reported that deaths from cardiovascular disease reached `r N$roth_deaths$text` million in 2019 [@roth2020]. The 2016 Global Burden of Disease study reported that disability-adjusted life years from noncommunicable diseases were rising in Indonesia [@mboi2018]. In ST-elevation myocardial infarction, a meta-analysis of `r N$keeley_trials$text` randomised trials with `r N$keeley_pts$text` patients found that primary angioplasty reduced short-term death to `r N$keeley_pci$text`, compared with `r N$keeley_lysis$text` with thrombolytic therapy [@keeley2003]. In a series of `r N$deluca_n$text` patients, each 30-minute delay to primary angioplasty was associated with a relative risk of `r N$deluca_rr$text` for death within one year [@deluca2004]. International guidelines therefore set time targets for reperfusion and subsequent care [@byrne2023].
+
+**The national health insurance scheme, *Jaminan Kesehatan Nasional* (JKN), is the world's largest single-payer scheme and the main payer of hospital care for heart attack in Indonesia.** The scheme started in 2014 and counted `r N$dsn_2024_m$text` million members at the end of 2024 (national totals of the Social Security Council, DJSN) [@agustina2019]. A member registers at one primary-care facility (*fasilitas kesehatan tingkat pertama*, FKTP), such as a community health centre (*puskesmas*) or a clinic. Hospital care (*fasilitas kesehatan rujukan tingkat lanjut*, FKRTL) follows a referral from the primary-care facility, except in an emergency. A heart attack is an emergency, so patients are expected to enter through a hospital emergency department and JKN's referral record is expected to be sparse.
+
+## What claims can show and what they cannot {#sec-intro-claims}
+
+**Claims describe the patients JKN serves in hospital, not the people who have a heart attack.** A claim exists only when a member reaches a hospital and the hospital bills JKN. A person who dies before reaching hospital leaves no claim. The number of patients served and the death rate in hospital are therefore lower bounds on the burden. Claims lack troponin results, electrocardiograms, the time of symptom onset and the time from arrival to reopening of the artery. The clinical definition of a heart attack therefore cannot be applied to claims, and claims cannot separate the two types of heart attack (ST-elevation and non-ST-elevation) [@thygesen2018]. The analysis identifies procedures from payment package descriptions, so procedures absent from the descriptions are missed. A study of United States Medicare claims found a positive predictive value of `r N$kiyota_ppv$text` when comparing a claims-based definition of acute myocardial infarction with the hospital record [@kiyota2004]. The JKN sample has no equivalent validation.
+
+**Eight research questions guide the analysis of BPJS Kesehatan Sample Data, a one per cent sample of households.**
+
+1. How many people did JKN serve for acute myocardial infarction each year, and how did the number change?
+2. Who are the patients?
+3. How do patients reach hospital, and what care in primary care comes before the admission?
+4. What care do patients receive in hospital, and which other conditions do patients carry?
+5. What happens to patients after a first admission?
+6. How much does JKN spend on hospital claims for acute myocardial infarction, and how is the spending distributed?
+7. Is care equal across membership segments, age groups, sexes and island groups?
+8. How do the patients served compare with the adults who report heart disease in the community?
+
+**Figures and tables from the same sample answer each question.** @sec-framework sets out the care pathway and seven hypotheses. @sec-data and @sec-methods describe the data and methods. @sec-results answers the questions in order. @sec-discussion compares the findings with the hypotheses and other studies. @sec-answers gives a short answer to each question.

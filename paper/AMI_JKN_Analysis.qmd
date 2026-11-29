@@ -1,0 +1,130 @@
+---
+title: "Heart Attack in Indonesia's National Health Insurance (JKN), 2017-2024"
+subtitle: "How many people JKN serves for heart attack, how patients reach and use hospital care, what happens after an admission, what the claims cost and whether care is equal"
+author: "ARC Research Center, Non-Communicable Diseases"
+date: "2026-11-28"
+date-format: "[Edition 10,] D MMMM YYYY"
+pagetitle: "Heart attack (acute myocardial infarction) in Indonesia's National Health Insurance (JKN), 2017-2024 | ARC Institute"
+---
+
+```{=html}
+<!--
+==============================================================================
+Heart attack (acute myocardial infarction) in Indonesia's National Health Insurance (JKN), 2017-2024  (canonical paper, English)
+
+HOW TO RUN IN RSTUDIO
+  1. Open "NCD-E-03.Rproj" (in the parent folder) in RStudio.
+  2. Open this file, analysis/AMI_JKN_Analysis.qmd, and press Render (or run quarto render AMI_JKN_Analysis.qmd in the analysis folder).
+     Output: analysis/AMI_JKN_Analysis-labels.html. The numbers behind every exhibit go to analysis/outputs/tables/, one workbook of them to
+     analysis/outputs/tables_ami_jkn.xlsx, and the register of every number in the text to analysis/outputs/_numbers.csv.
+     The render takes about six minutes and needs no database and no password.
+  The paper reads the raw rows that were copied once from the BPJS Kesehatan sample into analysis/data/ (R/00_extract.R and R/00b_extract_outcomes.R,
+  optional, need database read access and are run by an authorised person) and the Riskesdas variables kept in analysis/data/. Cleaning and every
+  table are computed in R at each render.
+
+FLOW
+  data/fkrtl_ami_candidates.rds, fkrtl_cohort_dx.rds, fktp_*_raw.rds, member_raw.rds, riskesdas_heart_raw.rds   raw rows of the sample (candidate claims,
+                                               diagnoses of the candidate patients, primary-care contacts, membership rows, survey variables)
+  data/member_status_raw.rds, fkrtl_cohort_claims_raw.rds, cohort_fktp_contacts_raw.rds                           rows for the outcome chapters (R/00b_extract_outcomes.R)
+  data/legacy_published_2026-07-03.csv         the printed values of objects whose calculation code was lost (R/03_published.R)
+  data/published_inputs/                       published tables of the national cardiovascular analysis, read as comparison
+  R/01_clean.R, 02_tables.R, 03_published.R    case definition, cleaning, demographics; tables of the chapters on burden, care and spending (list A)
+  R/04_outcomes.R, 11_pathway.R, 12_followup.R outcomes after a first admission, route into care, primary care before the admission, follow-up (lists O, P, FU)
+  R/20_setup.R                                 packages, options, ARC style (R/arc_style.R)
+  R/21_load.R, 22_house.R                      lists A, O, P, FU, chart colours, number formats, English labels, companion tables; charts without a title of their own
+  R/23_outcome_helpers.R, 24_prep.R            helpers of the outcome chapters and objects that several exhibits share
+  R/25_text_helpers.R, 26_numbers.R            number register of the text, table helper; every number quoted in the text, registered once
+  R/27_framework.R, 28_workbook.R, 29_revisions.R   the conceptual diagram; the companion workbook; rows of the revision history
+  sections/*.qmd                               the chapters of the paper
+  references.bib, R/apa.csl                    the sources and their style
+  outputs/                                     everything the render writes
+==============================================================================
+-->
+```
+
+```{r}
+#| label: setup
+#| include: false
+# Setup of the render: stops unless the render runs in the analysis folder (Quarto runs the chunks of a document in the folder of the document), then runs
+# the steps of the paper in order. Reads data/ and R/; writes outputs/.
+stopifnot(file.exists("AMI_JKN_Analysis.qmd"))
+source(file.path("R", "20_setup.R"))             # step 20: packages, options, ARC style
+source(file.path("R", "21_load.R"))              # step 21: lists A, O, P and FU, companion-table writer, colours, English labels
+source(file.path("R", "22_house.R"))             # step 22: charts without a title of their own
+source(file.path("R", "23_outcome_helpers.R"))   # step 23: helpers of the outcome chapters
+source(file.path("R", "24_prep.R"))              # step 24: objects that several exhibits share
+source(file.path("R", "25_text_helpers.R"))      # step 25: number register, table helper, run information
+source(file.path("R", "26_numbers.R"))           # step 26: every number quoted in the text, registered once
+source(file.path("R", "27_framework.R"))         # step 27: the conceptual diagram
+source(file.path("R", "28_workbook.R"))          # step 28: companion workbook
+.bib <- sub("^@[a-z]+\\{(.*),$", "\\1", grep("^@[a-z]+\\{", readLines("references.bib", warn = FALSE), value = TRUE))     # sources cited in the text
+.txt <- paste(unlist(lapply(c("AMI_JKN_Analysis.qmd", list.files("sections", full.names = TRUE)), readLines, warn = FALSE)), collapse = " ")
+N_REFS <- sum(vapply(.bib, function(k) grepl(paste0("@", k, "\\b"), .txt), logical(1)))
+knitr::opts_chunk$set(dev = "svglite", fig.ext = "svg", fig.align = "center", out.width = "100%")   # vector figures
+```
+
+::: {.edition-line}
+**Edition 10, 28 November 2026.**
+
+**Author and analysis:** ARC Research Center, Non-Communicable Diseases.
+:::
+
+# Abstract {.unnumbered}
+
+**Background.** Acute myocardial infarction, commonly called a heart attack, is a time-critical emergency. Primary angioplasty lowers the risk of short-term death compared with thrombolytic therapy [@keeley2003]. The national health insurance scheme, *Jaminan Kesehatan Nasional* (JKN), is the world's largest single-payer scheme [@agustina2019]. Little is known from JKN claims about how many people the scheme serves for heart attack, how patients reach and use hospital care, what happens after an admission, what the claims cost and whether care is equal. The analysis described heart attack in JKN claims from 2017 to 2024. Eight questions covered the number of patients served and how the number changed, patient profiles, routes into hospital, hospital care, the period after a first admission, spending, equality and comparison with the community.
+
+**Methods.** The analysis used the regular sample of BPJS Kesehatan Sample Data, a one per cent sample of households. The sample included `r N$n_pts$text` patients with `r N$n_claims$text` hospital claims coded I21 or I22 (ICD-10), weighted to the national projection. The analysis used raw claims and membership rows in the sample to calculate outcomes after a first admission, the route into care and admission rates, with 95% confidence intervals from the survey design. Spending was the verified amount of hospital claims. The 2018 national survey provided community prevalence. The descriptive analysis compares the exhibits with seven hypotheses.
+
+**Findings.** The weighted number of patients served rose from `r N$y2017$text` in 2017 to `r N$y2024$text` in 2024, after a fall of `r N$fall_2020$text` in 2020, and the served rate rose from `r N$rate2017$text` to `r N$rate2024$text` per 100,000 members. Men account for `r N$male_pct$text` of patients, and `r N$age_40_74$text` of patients are aged 40 to 74. Of the first admissions, `r N$route_none$text` had no recorded contact in the preceding month. Claims record revascularisation for `r N$rv_all$text` of inpatient episodes. Death in hospital ends `r N$cfr_all$text` of the inpatient episodes, `r N$km1$text` of the adults with a first admission were alive one year after the discharge year, and `r N$k_re30$text` were readmitted within 30 days. The verified amount of hospital claims reached IDR `r N$cost24$text` trillion in 2024, and the highest 5% of patients carry `r N$par5$text` of the amount. The served rate is `r N$seg_nonworker$text` per 100,000 members in the non-worker segment and `r N$seg_apbd$text` in the regionally subsidised segment, and the survey prevalence of heart disease is `r N$rk_ratio$text` times the cumulative served rate per 1,000 members.
+
+**Interpretation.** **JKN serves a rapidly growing number of patients for heart attack, mostly men aged 40 to 74. Claims record revascularisation for a minority of admissions, with a smaller share in the oldest patients, in the subsidised segments and outside Java.** People who die before reaching hospital leave no claim, so the number served is a lower bound on the burden. Death in hospital is a lower bound on death after a heart attack. Claims lack infarction type, time to treatment and procedure codes. Recorded survival is an upper bound because death records are incomplete in the early years. Four indicators would show whether care improves: the share of admissions with a recorded revascularisation by island group and segment, death in hospital within 30 days by age and severity, the share of discharged patients seen within 30 days, and the served rate by segment and island group.
+
+**Keywords:** acute myocardial infarction; national health insurance; claims data; revascularisation; hospital mortality; health care costs; health inequality; Indonesia; JKN
+
+{{< include sections/p01_introduction.qmd >}}
+
+{{< include sections/p02_framework.qmd >}}
+
+{{< include sections/p03_data.qmd >}}
+
+{{< include sections/p05_methods.qmd >}}
+
+{{< include sections/p06_results.qmd >}}
+
+{{< include sections/p07_results_b.qmd >}}
+
+{{< include sections/p08_discussion.qmd >}}
+
+{{< include sections/p09_data_required.qmd >}}
+
+{{< include sections/p11_answers.qmd >}}
+
+# References {.unnumbered}
+
+::: {#refs}
+:::
+
+{{< include sections/p10_appendix.qmd >}}
+
+{{< include sections/s_codemap.qmd >}}
+
+## A.6 Revision history {#sec-appendix-revisions .unnumbered}
+
+**The paper is revised in numbered editions, and the table lists what changed in each edition.** The numbers of figures and tables in the rows of the earlier editions are the numbers of those editions (Appendix A.4).
+
+```{r}
+#| label: revision-history
+#| results: asis
+#| echo: false
+# Revision history table. Editions 1 to 6 are as published; the row of edition 7 lists the changes of the text. Reads R/29_revisions.R; writes nothing.
+source(file.path("R", "29_revisions.R"))
+cat(paste(c("| Edition | Date | What changed |", "|---|---|---|", ROWS_OLD, row7, row8, row9, row10), collapse = "\n"), "\n")
+```
+
+```{r}
+#| label: write-outputs
+#| include: false
+# Closing steps: the register of every number quoted in the text (outputs/_numbers.csv) and the companion workbook (outputs/tables_ami_jkn.xlsx).
+write_numbers()
+write_workbook()
+```

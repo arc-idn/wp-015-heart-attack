@@ -1,0 +1,48 @@
+# Discussion {#sec-discussion}
+
+## Principal findings {#sec-principal}
+
+**JKN serves a fast-growing number of patients with acute myocardial infarction, mostly men aged 40 to 74, while few admissions record a revascularisation.** The weighted number of patients rose `r N$fold_24_17$text`-fold from 2017 to 2024 after a fall in 2020 and 2021, and the rate per 100,000 members rose from `r N$rate2017$text` to `r N$rate2024$text`. About one in nine inpatient episodes ends in death in hospital, and `r N$km6$text` of the first-admission cohort were alive six years after the discharge year. Spending reached a verified amount of IDR `r N$cost24$text` trillion in 2024, and episodes with recorded revascularisation account for about half of the inpatient amount. The served rate is `r N$seg_nonworker$text` per 100,000 members in the non-worker segment and `r N$seg_apbd$text` in the regionally subsidised segment. Patients served are a small fraction of adults reporting heart disease in the survey.
+
+## Reading the hypotheses {#sec-hypotheses-read}
+
+**The data agree with most of the seven hypotheses, and the exceptions mark where the claims are weakest.** @tbl-hypotheses-read compares each hypothesis with the evidence.
+
+```{r}
+#| label: tbl-hypotheses-read
+#| tbl-cap: "The hypotheses read against the evidence of the paper"
+# Table of the hypotheses read against the findings. Reads the register of numbers (R/26_numbers.R).
+tab(data.frame(
+  Hypothesis = c("H1. Number served moves with access and disruption", "H2. Referral record is thin", "H3. Care concentrates in cardiology hospitals and in Java",
+                 "H4. Death rises with age and severity; revascularisation goes with lower death", "H5. Spending concentrates", "H6. Care is unequal by segment and place",
+                 "H7. Claims reach a small part of the community"),
+  `What the evidence shows` = c(
+    paste0("Patients rose ", N$fold_24_17$text, "-fold against ", N$mem_fold$text, "-fold for membership; falls of ", N$fall_2020$text, " in 2020 and ", N$fall_2021$text, " in 2021"),
+    paste0(N$route_none$text, " of first admissions have no recorded contact before; the link is recorded for at most ", N$gate_inp_max$text, " of inpatient episodes"),
+    paste0("Revascularisation recorded for ", N$rv_all$text, "; ", N$rv_java$text, " in Java against ", N$rv_mp$text, " in Maluku and Papua; ", N$rv_75$text, " at 75 and older"),
+    paste0("Death in hospital ", N$cfr_4054$text, " at 40 to 54 and ", N$cfr_75$text, " at 75 and older; ", N$cfr_with_rv$text, " with and ", N$cfr_without_rv$text, " without revascularisation"),
+    paste0(N$cost_inp_share$text, " of the amount in inpatient care; the highest 5% of patients carry ", N$par5$text),
+    paste0("Served rate ", N$seg_nonworker$text, " against ", N$seg_apbd$text, " per 100,000 by segment; ", N$is_java$text, " against ", N$is_mp$text, " by island"),
+    paste0(N$served_cum$text, " per 1,000 members served against ", N$rk_nat$text, " per 1,000 in the survey")),
+  `Reading` = c("Agrees", "Agrees", "Agrees; the claims hold no distance to a catheterisation laboratory", "Agrees for age and severity; the lower death rate with revascularisation is an association",
+                "Agrees", "Agrees for segments and islands; need and access cannot be separated", "Agrees; the comparison is indicative"),
+  check.names = FALSE))
+```
+
+*Note.* Each reading describes an association in claims. *Source:* this study.
+
+## Comparison with other studies {#sec-comparison}
+
+**The death rate in hospital and the share with revascularisation use a different basis from figures in studies abroad, so the paper does not use the comparison to rank Indonesia.** For first admissions, the rate of death within 30 days (`r N$k_m30_all_p$text`) covers deaths in hospital only, whereas registries abroad count deaths after discharge. Primary angioplasty lowers short-term death compared with thrombolytic therapy in randomised trials, and a delay of 30 minutes was associated with a higher risk of death within one year [@keeley2003; @deluca2004]. The claims record neither the type of infarction nor the time to treatment, so the recorded share with revascularisation (`r N$rv_all$text`) cannot be read as a share of patients who needed the procedure. Among readmitted patients, most returned for a condition other than the infarction, a pattern that agrees with findings in United States claims [@dharmarajan2013]. The fall in the number of patients in 2020 and 2021 agrees in direction with the fall in admissions for acute coronary syndromes in England and Italy [@mafham2020; @derosa2020].
+
+**The rise of the number of patients in 2022 and 2023 is larger than the growth of membership, and the claims cannot explain the rise.** The weighted number of patients rose from `r N$y2021$text` in 2021 to `r N$y2024$text` in 2024, an increase by a factor of `r N$fold_24_21$text`, while membership rose by a much smaller factor. The rise may reflect more patients reaching hospital, more complete diagnostic coding, or a change in the claims entering the sample. No variable in the data can distinguish among the possible explanations.
+
+## Limitations {#sec-held}
+
+**The main limits are the definition of the case, the completeness of the death record, and the reading of procedures from package descriptions.** A case is a hospital claim with a code for infarction, and the code has not been checked against the hospital record in the sample [@kiyota2004]. The membership file has incomplete death records in the early years, so recorded survival is an upper bound and is overstated for early cohorts. Procedure estimates are lower bounds based on payment package descriptions. The case rule leaves out `r N$n_pre15$text` claims of 2015 and `r N$n_pre16$text` claims of 2016 because the admission diagnosis is empty in both years. The exclusion of follow-up contacts therefore cannot be evaluated, so the series starts in 2017. A change of the rule would add the claims of 2015 and 2016 and change every number of the first chapters. The paper therefore keeps the rule and reports the size of the effect in the appendix.
+
+**The concentration indices, the first table of characteristics, the table of the referral gate, the table of cost by procedure and the age-standardised ratio come from an earlier calculation of the same data.** The paper did not recompute the values. The paper lacks the standard population used for the age-standardised ratio.
+
+## Implications for JKN and for monitoring {#sec-implications}
+
+**The claims support four measures for monitoring heart attack care in JKN.** The first is the share of admissions with a recorded revascularisation by island group and membership segment, read together with the supply of catheterisation laboratories. The second is death in hospital within 30 days by age group and package severity, with the case rule stated. The third is the share of patients seen at a hospital clinic or in primary care within 30 days of discharge, read with readmission. The fourth is the served rate by segment and island group, read as use and not as need. Each measure needs the supply and clinical fields named in @sec-data-required to be read as quality of care.
